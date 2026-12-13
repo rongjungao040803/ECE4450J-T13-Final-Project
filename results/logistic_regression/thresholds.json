@@ -1,0 +1,206 @@
+{
+  "1": [
+    {
+      "target_known_acceptance": 0.9,
+      "novelty_threshold": 0.19724119036725418,
+      "observed_validation_acceptance": 0.9000152881822351
+    },
+    {
+      "target_known_acceptance": 0.95,
+      "novelty_threshold": 0.3342411575535841,
+      "observed_validation_acceptance": 0.9500076440911176
+    },
+    {
+      "target_known_acceptance": 0.98,
+      "novelty_threshold": 0.4337418582933013,
+      "observed_validation_acceptance": 0.9799724812719768
+    }
+  ],
+  "2": [
+    {
+      "target_known_acceptance": 0.9,
+      "novelty_threshold": 0.1890019483224353,
+      "observed_validation_acceptance": 0.8999103674932776
+    },
+    {
+      "target_known_acceptance": 0.95,
+      "novelty_threshold": 0.3424694169978509,
+      "observed_validation_acceptance": 0.9499551837466388
+    },
+    {
+      "target_known_acceptance": 0.98,
+      "novelty_threshold": 0.4309958054893086,
+      "observed_validation_acceptance": 0.9799820734986555
+    }
+  ],
+  "3": [
+    {
+      "target_known_acceptance": 0.9,
+      "novelty_threshold": 0.17240212905103497,
+      "observed_validation_acceptance": 0.9
+    },
+    {
+      "target_known_acceptance": 0.95,
+      "novelty_threshold": 0.32518973791937095,
+      "observed_validation_acceptance": 0.95
+    },
+    {
+      "target_known_acceptance": 0.98,
+      "novelty_threshold": 0.43704961035161494,
+      "observed_validation_acceptance": 0.9799410029498525
+    }
+  ],
+  "4": [
+    {
+      "target_known_acceptance": 0.9,
+      "novelty_threshold": 0.04633746494788579,
+      "observed_validation_acceptance": 0.8999073215940686
+    },
+    {
+      "target_known_acceptance": 0.95,
+      "novelty_threshold": 0.18488627723193177,
+      "observed_validation_acceptance": 0.9499536607970342
+    },
+    {
+      "target_known_acceptance": 0.98,
+      "novelty_threshold": 0.3775576671171488,
+      "observed_validation_acceptance": 0.9799196787148594
+    }
+  ],
+  "5": [
+    {
+      "target_known_acceptance": 0.9,
+      "novelty_threshold": 0.06256684215546321,
+      "observed_validation_acceptance": 0.899905422446406
+    },
+    {
+      "target_known_acceptance": 0.95,
+      "novelty_threshold": 0.19688754260905425,
+      "observed_validation_acceptance": 0.949873896595208
+    },
+    {
+      "target_known_acceptance": 0.98,
+      "novelty_threshold": 0.3659780309627562,
+      "observed_validation_acceptance": 0.9799810844892812
+    }
+  ],
+  "6": [
+    {
+      "target_known_acceptance": 0.9,
+      "novelty_threshold": 0.1346421697222862,
+      "observed_validation_acceptance": 0.8999055712936733
+    },
+    {
+      "target_known_acceptance": 0.95,
+      "novelty_threshold": 0.28346750912271257,
+      "observed_validation_acceptance": 0.9499527856468366
+    },
+    {
+      "target_known_acceptance": 0.98,
+      "novelty_threshold": 0.43245613698030966,
+      "observed_validation_acceptance": 0.9798552093169657
+    }
+  ],
+  "7": [
+    {
+      "target_known_acceptance": 0.9,
+      "novelty_threshold": 0.34096639596603356,
+      "observed_validation_acceptance": 0.9
+    },
+    {
+      "target_known_acceptance": 0.95,
+      "novelty_threshold": 0.4337795834845513,
+      "observed_validation_acceptance": 0.95
+    },
+    {
+      "target_known_acceptance": 0.98,
+      "novelty_threshold": 0.485388997026081,
+      "observed_validation_acceptance": 0.9799222797927462
+    }
+  ],
+  "8": [
+    {
+      "target_known_acceptance": 0.9,
+      "novelty_threshold": 0.19672318023272556,
+      "observed_validation_acceptance": 0.8999225206611571
+    },
+    {
+      "target_known_acceptance": 0.95,
+      "novelty_threshold": 0.33364859793408896,
+      "observed_validation_acceptance": 0.949896694214876
+    },
+    {
+      "target_known_acceptance": 0.98,
+      "novelty_threshold": 0.4492760341658314,
+      "observed_validation_acceptance": 0.9799845041322314
+    }
+  ],
+  "9": [
+    {
+      "target_known_acceptance": 0.9,
+      "novelty_threshold": 0.10315081727845982,
+      "observed_validation_acceptance": 0.8998959958398336
+    },
+    {
+      "target_known_acceptance": 0.95,
+      "novelty_threshold": 0.2507652797818147,
+      "observed_validation_acceptance": 0.9499479979199168
+    },
+    {
+      "target_known_acceptance": 0.98,
+      "novelty_threshold": 0.3951069595834562,
+      "observed_validation_acceptance": 0.9799791991679667
+    }
+  ],
+  "10": [
+    {
+      "target_known_acceptance": 0.9,
+      "novelty_threshold": 0.10104171856948158,
+      "observed_validation_acceptance": 0.8999610743479953
+    },
+    {
+      "target_known_acceptance": 0.95,
+      "novelty_threshold": 0.2578208602567576,
+      "observed_validation_acceptance": 0.9499156610873232
+    },
+    {
+      "target_known_acceptance": 0.98,
+      "novelty_threshold": 0.4153010346700248,
+      "observed_validation_acceptance": 0.9798884131309199
+    }
+  ],
+  "11": [
+    {
+      "target_known_acceptance": 0.9,
+      "novelty_threshold": 0.19779528248694384,
+      "observed_validation_acceptance": 0.8999609222352482
+    },
+    {
+      "target_known_acceptance": 0.95,
+      "novelty_threshold": 0.34125229842638666,
+      "observed_validation_acceptance": 0.949980461117624
+    },
+    {
+      "target_known_acceptance": 0.98,
+      "novelty_threshold": 0.45314628332819407,
+      "observed_validation_acceptance": 0.9799400807607138
+    }
+  ],
+  "12": [
+    {
+      "target_known_acceptance": 0.9,
+      "novelty_threshold": 0.19399272086327762,
+      "observed_validation_acceptance": 0.9
+    },
+    {
+      "target_known_acceptance": 0.95,
+      "novelty_threshold": 0.33412882158968105,
+      "observed_validation_acceptance": 0.949935149156939
+    },
+    {
+      "target_known_acceptance": 0.98,
+      "novelty_threshold": 0.43650420035818627,
+      "observed_validation_acceptance": 0.9798962386511024
+    }
+  ]
+}

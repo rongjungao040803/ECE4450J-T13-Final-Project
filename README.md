@@ -352,7 +352,7 @@ KMeans is used to represent regions of the known feature space. **Do not claim t
 ### 6.2 Fixed primary settings
 
 - Standardize features using a scaler fitted only on the current training fold.
-- Start with `n_clusters=2` within each known class.
+- Evaluate `n_clusters=1` and `n_clusters=3` within each known class as two pre-declared configurations. Use the same 3-fold subject splits and all three acceptance targets for both.
 - If a class has fewer samples than the requested number of clusters in a fold, reduce the cluster count to the available number of training samples and record it.
 - Use `random_state=42` and `n_init=10`.
 - Use a separate 11-class Logistic Regression classifier for Stage 2.
@@ -397,8 +397,13 @@ results/clustering/
 ├── thresholds.json
 ├── cluster_config.json
 ├── run_config.json
-└── method_notes.md
+├── method_notes.md
+└── models/
+    ├── k1/   # unknown_01.joblib through unknown_12.joblib
+    └── k3/   # unknown_01.joblib through unknown_12.joblib
 ```
+
+The Route B notebook saves both configurations in the shared result schema. The method identifiers are `clustering_k1` and `clustering_k3`. Each per-LOCO prediction CSV includes both configurations and all three acceptance targets.
 
 ---
 
@@ -944,8 +949,7 @@ python -m src.common.eda --data-dir data/raw/HAPT
 # 3. Run the Logistic Regression route
 python -m src.logistic_regression.run_loco --config configs/project.yaml
 
-# 4. Run the Clustering route
-python -m src.clustering.run_loco --config configs/project.yaml
+# 4. Run src/clustering/route_b.ipynb top to bottom in the ece4450j kernel
 
 # 5. Run the 11 x One-Class SVM route
 python -m src.one_class_svm.run_loco --config configs/project.yaml

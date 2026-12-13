@@ -1,0 +1,26 @@
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Dataset files
+data/raw/
+data/processed/
+
+# Environment variables and credentials
+.env
+.env.local
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini

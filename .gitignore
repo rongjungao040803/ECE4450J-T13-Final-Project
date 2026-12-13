@@ -23,3 +23,6 @@ data/raw/
 .DS_Store
 Thumbs.db
 Desktop.ini
+
+#test results
+results/one_class_svm_smoke_test/

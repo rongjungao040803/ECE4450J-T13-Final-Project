@@ -465,29 +465,29 @@ Do not tune on the final test set. Keep the primary setting and any additional s
 
 ### 7.3 TODO list
 
-- [ ] Create `src/one_class_svm/`.
-- [ ] Implement a shared, fold-fitted feature preprocessing pipeline.
-- [ ] For each LOCO run, remove the withheld class before any fitting.
-- [ ] Train exactly 11 One-Class SVM models, one per known class.
-- [ ] Verify that each One-Class SVM is fitted only with samples belonging to its own known class.
-- [ ] Use the RBF kernel and record `nu` and `gamma`.
-- [ ] Generate out-of-fold decision scores on known validation samples.
-- [ ] For each One-Class SVM, calculate the median and IQR of its decision scores on out-of-fold validation samples belonging to that model's class.
-- [ ] Normalize each class decision score using `(score - class_validation_median) / (class_validation_IQR + epsilon)`.
-- [ ] Define the novelty score as the negative of the largest normalized decision score across the 11 models. Larger values must mean “more unknown”.
-- [ ] Set the rejection threshold to the 95th percentile of known out-of-fold novelty scores for the primary comparison.
-- [ ] Calibrate the 90% and 98% operating points for Experiment 2.
-- [ ] At test time, calculate the score from all 11 One-Class SVM models.
-- [ ] If no known-class model reaches the acceptance threshold, output `Unknown`.
-- [ ] If multiple models accept, choose the class with the highest normalized decision score.
-- [ ] Refit the 11 models on all available training-subject samples from their respective known classes.
-- [ ] Run all 12 LOCO evaluations.
-- [ ] Save per-model thresholds or normalization statistics, the combined threshold, predictions, and scores.
-- [ ] Save per-class and overall metrics.
-- [ ] Record runtime and any convergence or numerical warnings.
-- [ ] Explain what happens when zero, one, or multiple One-Class SVMs accept a sample.
-- [ ] Discuss the effect of high dimensionality and limited samples in rare classes.
-- [ ] Record at least two representative errors, if available.
+- [x] Create `src/one_class_svm/`.
+- [x] Implement a shared, fold-fitted feature preprocessing pipeline.
+- [x] For each LOCO run, remove the withheld class before any fitting.
+- [x] Train exactly 11 One-Class SVM models, one per known class.
+- [x] Verify that each One-Class SVM is fitted only with samples belonging to its own known class.
+- [x] Use the RBF kernel and record `nu` and `gamma`.
+- [x] Generate out-of-fold decision scores on known validation samples.
+- [x] For each One-Class SVM, calculate the median and IQR of its decision scores on out-of-fold validation samples belonging to that model's class.
+- [x] Normalize each class decision score using `(score - class_validation_median) / (class_validation_IQR + epsilon)`.
+- [x] Define the novelty score as the negative of the largest normalized decision score across the 11 models. Larger values must mean “more unknown”.
+- [x] Set the rejection threshold to the 95th percentile of known out-of-fold novelty scores for the primary comparison.
+- [x] Calibrate the 90% and 98% operating points for Experiment 2.
+- [x] At test time, calculate the score from all 11 One-Class SVM models.
+- [x] If no known-class model reaches the acceptance threshold, output `Unknown`.
+- [x] If multiple models accept, choose the class with the highest normalized decision score.
+- [x] Refit the 11 models on all available training-subject samples from their respective known classes.
+- [x] Run all 12 LOCO evaluations.
+- [x] Save per-model thresholds or normalization statistics, the combined threshold, predictions, and scores.
+- [x] Save per-class and overall metrics.
+- [x] Record runtime and any convergence or numerical warnings.
+- [x] Explain what happens when zero, one, or multiple One-Class SVMs accept a sample.
+- [x] Discuss the effect of high dimensionality and limited samples in rare classes.
+- [x] Record at least two representative errors, if available.
 
 ### 7.4 Required outputs
 

@@ -1,0 +1,10 @@
+Part C preflight audit: PASSED
+Train windows: 7767
+Test windows: 3162
+Train subjects: 21
+Test subjects: 9
+LOCO tasks: 12
+Folds per LOCO: 3
+Withheld-class leakage: none detected
+Subject overlap within folds: none detected
+OOF validation coverage: each known training row appears exactly once per LOCO

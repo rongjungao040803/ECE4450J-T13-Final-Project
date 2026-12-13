@@ -1,0 +1,15 @@
+{
+  "selected_config": {
+    "model_config_id": "nu005_g05",
+    "nu": 0.05,
+    "gamma_multiplier": 0.5,
+    "score_aggregation": "max"
+  },
+  "primary_target": 0.95,
+  "selection_metric": "macro_pseudo_unknown_recall",
+  "tie_breaker": "macro_pseudo_unknown_auroc",
+  "selection_rule": "Average each pseudo-unknown activity across outer contexts, then macro-average across all 12 activities.",
+  "n_outer_pseudo_pairs_per_candidate": 132,
+  "official_test_used_for_selection": false,
+  "candidate_summary_file": "optimization_candidate_summary.csv"
+}

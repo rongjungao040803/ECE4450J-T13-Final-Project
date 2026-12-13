@@ -1,0 +1,6 @@
+{
+  "model_config_id": "nu005_g05",
+  "nu": 0.05,
+  "gamma_multiplier": 0.5,
+  "score_aggregation": "max"
+}

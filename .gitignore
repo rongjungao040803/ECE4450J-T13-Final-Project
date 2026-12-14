@@ -14,6 +14,7 @@ env/
 
 # Dataset files
 data/raw/
+data/preprocessed/
 
 # Environment variables and credentials
 .env
@@ -24,5 +25,19 @@ data/raw/
 Thumbs.db
 Desktop.ini
 
-#test results
+# IDE settings
+.vscode/
+.idea/
+
+# Test results
 results/one_class_svm_smoke_test/
+
+# Trained Route B models
+results/pooled_knn_lr/models/
+
+# Historical experiments
+results/archive/
+
+# Obsolete Route B figures
+figures/route_b_pooled_knn_lr_confusion_95.png
+figures/route_b_pooled_knn_lr_thresholds.png

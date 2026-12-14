@@ -1,0 +1,13 @@
+unknown_class_id,unknown_class_name,unknown_recall,most_common_incorrect_known_label,windows_assigned_to_that_label
+1,Walking,0.0,Walking-Upstairs,347
+2,Walking-Upstairs,0.040339702760084924,Walking,236
+3,Walking-Downstairs,0.002380952380952381,Walking-Upstairs,282
+4,Sitting,0.007874015748031496,Standing,493
+5,Standing,0.0035971223021582736,Sitting,546
+6,Laying,1.0,,0
+7,Stand-To-Sit,0.8260869565217391,Walking-Upstairs,2
+8,Sit-To-Stand,0.8,Stand-To-Sit,2
+9,Sit-To-Lie,0.4375,Stand-To-Lie,17
+10,Lie-To-Sit,0.56,Lie-To-Stand,11
+11,Stand-To-Lie,0.673469387755102,Sit-To-Lie,10
+12,Lie-To-Stand,0.37037037037037035,Lie-To-Sit,17

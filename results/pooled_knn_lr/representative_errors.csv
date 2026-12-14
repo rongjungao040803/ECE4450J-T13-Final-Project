@@ -1,0 +1,4 @@
+error_type,method,unknown_class_id,unknown_class_name,test_row_index,subject_id,true_activity_id,true_activity_name,evaluation_label,novelty_score,target_known_acceptance,rejection_threshold,was_rejected,predicted_label
+unknown_accepted,pooled_knn_lr,4,Sitting,24,2,4,Sitting,Unknown,-0.3865596980365799,0.95,2.336813250636818,False,Standing
+known_rejected,pooled_knn_lr,2,Walking-Upstairs,530,4,8,Sit-To-Stand,Sit-To-Stand,3.546460410086509,0.95,2.0494917970907656,True,Unknown
+accepted_known_misclassified,pooled_knn_lr,10,Lie-To-Sit,1185,10,4,Sitting,Sitting,-0.38074405441648296,0.95,1.8279152146543352,False,Standing

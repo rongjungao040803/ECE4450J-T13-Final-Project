@@ -1,0 +1,13 @@
+unknown_class_id,unknown_class_name,auxiliary,auxiliary_weight,rescue_strength,support_cutoff,neighbor_agreement,k,aggregation
+1,Walking,pca_density,1.0,0.5,1.2,True,21,kth
+2,Walking-Upstairs,pca_density,1.0,0.5,1.2,True,35,kth
+3,Walking-Downstairs,none,0.0,0.19,1.2,False,35,kth
+4,Sitting,pca_and_residual,0.65,0.19,1.2,True,35,kth
+5,Standing,none,0.0,0.34,0.95,False,9,mean
+6,Laying,pca_density,0.65,0.5,1.2,True,35,kth
+7,Stand-To-Sit,none,0.0,0.19,0.95,False,35,kth
+8,Sit-To-Stand,pca_density,1.0,0.34,1.2,True,35,kth
+9,Sit-To-Lie,pca_density,1.0,0.5,1.2,True,35,kth
+10,Lie-To-Sit,pca_and_residual,0.35,0.34,1.2,True,9,kth
+11,Stand-To-Lie,none,0.0,0.5,1.2,False,35,kth
+12,Lie-To-Stand,pca_density,0.35,0.5,1.2,True,3,kth

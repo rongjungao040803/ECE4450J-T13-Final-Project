@@ -1,0 +1,62 @@
+{
+  "1": {
+    "detector_selection_time_seconds": 6.9538237000015215,
+    "detector_calibration_and_refit_seconds": 3.3786206000004313,
+    "lr_train_time_seconds": 14.119845799999894
+  },
+  "2": {
+    "detector_selection_time_seconds": 7.163914499999009,
+    "detector_calibration_and_refit_seconds": 3.484038300000975,
+    "lr_train_time_seconds": 13.959113099997921
+  },
+  "3": {
+    "detector_selection_time_seconds": 6.762792049998097,
+    "detector_calibration_and_refit_seconds": 1.2148961999992025,
+    "lr_train_time_seconds": 13.895515899999737
+  },
+  "4": {
+    "detector_selection_time_seconds": 6.289133149997724,
+    "detector_calibration_and_refit_seconds": 3.29075229999944,
+    "lr_train_time_seconds": 8.899997700002132
+  },
+  "5": {
+    "detector_selection_time_seconds": 5.468501549999928,
+    "detector_calibration_and_refit_seconds": 1.0965113999991445,
+    "lr_train_time_seconds": 9.672696699999506
+  },
+  "6": {
+    "detector_selection_time_seconds": 6.917586099998516,
+    "detector_calibration_and_refit_seconds": 3.2003958000022976,
+    "lr_train_time_seconds": 14.495563099997526
+  },
+  "7": {
+    "detector_selection_time_seconds": 8.34555519999958,
+    "detector_calibration_and_refit_seconds": 1.4430363999999827,
+    "lr_train_time_seconds": 14.817793099999108
+  },
+  "8": {
+    "detector_selection_time_seconds": 8.739941550000367,
+    "detector_calibration_and_refit_seconds": 4.401991299997462,
+    "lr_train_time_seconds": 14.930493599997135
+  },
+  "9": {
+    "detector_selection_time_seconds": 8.81974369999989,
+    "detector_calibration_and_refit_seconds": 4.358783200001199,
+    "lr_train_time_seconds": 15.119708700000047
+  },
+  "10": {
+    "detector_selection_time_seconds": 7.953466449998814,
+    "detector_calibration_and_refit_seconds": 4.406519799998932,
+    "lr_train_time_seconds": 14.356755400000111
+  },
+  "11": {
+    "detector_selection_time_seconds": 6.485848350002925,
+    "detector_calibration_and_refit_seconds": 1.425087599996914,
+    "lr_train_time_seconds": 16.576105899999675
+  },
+  "12": {
+    "detector_selection_time_seconds": 8.449153499999738,
+    "detector_calibration_and_refit_seconds": 4.410112300000037,
+    "lr_train_time_seconds": 18.380937199999607
+  }
+}

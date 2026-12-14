@@ -1,0 +1,14 @@
+true_label,Walking,Walking-Upstairs,Walking-Downstairs,Sitting,Standing,Laying,Stand-To-Sit,Sit-To-Stand,Sit-To-Lie,Lie-To-Sit,Stand-To-Lie,Lie-To-Stand,Unknown
+Walking,5411,11,33,0,0,0,0,0,0,0,1,0,0
+Walking-Upstairs,246,4880,16,0,1,0,9,0,0,0,21,0,8
+Walking-Downstairs,84,193,4324,0,0,0,0,0,0,0,0,0,19
+Sitting,0,4,0,4943,569,8,9,0,0,0,1,0,54
+Standing,5,0,0,195,5898,0,11,0,0,0,0,0,7
+Laying,0,0,0,0,27,5800,0,0,0,0,0,0,168
+Stand-To-Sit,0,3,0,1,11,0,151,0,0,0,13,0,74
+Sit-To-Stand,0,0,0,0,0,0,0,35,0,0,0,0,75
+Sit-To-Lie,0,0,0,1,0,0,3,1,186,0,55,0,106
+Lie-To-Sit,0,0,0,0,0,0,0,0,0,136,0,54,85
+Stand-To-Lie,1,0,0,12,1,0,0,0,90,0,232,0,203
+Lie-To-Stand,0,0,0,0,0,0,0,0,0,48,5,123,121
+Unknown,379,635,292,548,494,6,65,1,12,17,33,11,669

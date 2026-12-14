@@ -1,0 +1,13 @@
+unknown_class_id,candidate_id,C,penalty,l1_ratio,weight_exponent,known_oof_macro_f1,converged_folds,eligible,selected
+1,lr10,0.1,l2,0.0,0.0,0.8284959457125459,3,True,True
+2,lr16,0.1,l2,0.0,1.0,0.8435043864126068,3,True,True
+3,lr21,1.0,elasticnet,0.5,0.0,0.827239157263016,3,True,True
+4,lr22,1.0,l2,0.0,0.5,0.8556804434751762,3,True,True
+5,lr13,0.1,l2,0.0,0.5,0.8514896497568099,3,True,True
+6,lr24,1.0,elasticnet,0.5,0.5,0.8285196347129454,3,True,True
+7,lr04,0.01,l2,0.0,0.5,0.8412237374577148,3,True,True
+8,lr04,0.01,l2,0.0,0.5,0.8345709156336263,3,True,True
+9,lr21,1.0,elasticnet,0.5,0.0,0.8538657269909387,3,True,True
+10,lr19,1.0,l2,0.0,0.0,0.8823403159953144,3,True,True
+11,lr04,0.01,l2,0.0,0.5,0.8636465073866749,3,True,True
+12,lr04,0.01,l2,0.0,0.5,0.8751238366981742,3,True,True

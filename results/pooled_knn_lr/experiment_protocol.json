@@ -1,0 +1,183 @@
+{
+  "random_seed": 42,
+  "n_group_folds": 3,
+  "unknown_class_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "primary_known_acceptance_target": 0.95,
+  "acceptance_targets": [
+    0.9,
+    0.95,
+    0.98
+  ],
+  "n_activity_classes": 12,
+  "n_features": 561,
+  "pooled_knn": {
+    "lda_shrinkage": 0.05,
+    "pca_components": 48,
+    "quantile_method": "linear",
+    "compute_threads": 2,
+    "loco_settings": {
+      "1": {
+        "auxiliary": "pca_density",
+        "auxiliary_weight": 1.0,
+        "rescue_strength": 0.5,
+        "support_cutoff": 1.2,
+        "neighbor_agreement": true,
+        "k": 21,
+        "aggregation": "kth"
+      },
+      "2": {
+        "auxiliary": "pca_density",
+        "auxiliary_weight": 1.0,
+        "rescue_strength": 0.5,
+        "support_cutoff": 1.2,
+        "neighbor_agreement": true,
+        "k": 35,
+        "aggregation": "kth"
+      },
+      "3": {
+        "auxiliary": "none",
+        "auxiliary_weight": 0.0,
+        "rescue_strength": 0.19,
+        "support_cutoff": 1.2,
+        "neighbor_agreement": false,
+        "k": 35,
+        "aggregation": "kth"
+      },
+      "4": {
+        "auxiliary": "pca_and_residual",
+        "auxiliary_weight": 0.65,
+        "rescue_strength": 0.19,
+        "support_cutoff": 1.2,
+        "neighbor_agreement": true,
+        "k": 35,
+        "aggregation": "kth"
+      },
+      "5": {
+        "auxiliary": "none",
+        "auxiliary_weight": 0.0,
+        "rescue_strength": 0.34,
+        "support_cutoff": 0.95,
+        "neighbor_agreement": false,
+        "k": 9,
+        "aggregation": "mean"
+      },
+      "6": {
+        "auxiliary": "pca_density",
+        "auxiliary_weight": 0.65,
+        "rescue_strength": 0.5,
+        "support_cutoff": 1.2,
+        "neighbor_agreement": true,
+        "k": 35,
+        "aggregation": "kth"
+      },
+      "7": {
+        "auxiliary": "none",
+        "auxiliary_weight": 0.0,
+        "rescue_strength": 0.19,
+        "support_cutoff": 0.95,
+        "neighbor_agreement": false,
+        "k": 35,
+        "aggregation": "kth"
+      },
+      "8": {
+        "auxiliary": "pca_density",
+        "auxiliary_weight": 1.0,
+        "rescue_strength": 0.34,
+        "support_cutoff": 1.2,
+        "neighbor_agreement": true,
+        "k": 35,
+        "aggregation": "kth"
+      },
+      "9": {
+        "auxiliary": "pca_density",
+        "auxiliary_weight": 1.0,
+        "rescue_strength": 0.5,
+        "support_cutoff": 1.2,
+        "neighbor_agreement": true,
+        "k": 35,
+        "aggregation": "kth"
+      },
+      "10": {
+        "auxiliary": "pca_and_residual",
+        "auxiliary_weight": 0.35,
+        "rescue_strength": 0.34,
+        "support_cutoff": 1.2,
+        "neighbor_agreement": true,
+        "k": 9,
+        "aggregation": "kth"
+      },
+      "11": {
+        "auxiliary": "none",
+        "auxiliary_weight": 0.0,
+        "rescue_strength": 0.5,
+        "support_cutoff": 1.2,
+        "neighbor_agreement": false,
+        "k": 35,
+        "aggregation": "kth"
+      },
+      "12": {
+        "auxiliary": "pca_density",
+        "auxiliary_weight": 0.35,
+        "rescue_strength": 0.5,
+        "support_cutoff": 1.2,
+        "neighbor_agreement": true,
+        "k": 3,
+        "aggregation": "kth"
+      }
+    },
+    "neighbor_selection": {
+      "k_grid": [
+        3,
+        9,
+        21,
+        35
+      ],
+      "aggregations": [
+        "kth",
+        "mean"
+      ],
+      "proxy_count_per_loco": 4,
+      "ranking_fields": [
+        "partial_auroc_at_97",
+        "proxy_recall_at_97",
+        "proxy_recall_at_985",
+        "proxy_auroc"
+      ],
+      "source": "subject-grouped official Train proxy episodes"
+    }
+  },
+  "pooled_knn_stage2_lr": {
+    "C_grid": [
+      0.01,
+      0.1,
+      1,
+      10
+    ],
+    "penalty_grid": [
+      "l2",
+      "l1",
+      "elasticnet"
+    ],
+    "elasticnet_l1_ratio": 0.5,
+    "inverse_frequency_exponents": [
+      0.0,
+      0.5,
+      1.0
+    ],
+    "convergence_tolerance": 3e-05,
+    "max_iterations": 4000
+  }
+}

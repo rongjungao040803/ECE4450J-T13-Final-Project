@@ -330,11 +330,11 @@ results/logistic_regression/
 
 **Owner:** `[Name]`
 
-**Implementation:** `src/clustering/route_b_pooled_knn_lr_best.ipynb` (self-contained Route B implementation; the Notebook defines its own loading, grouped splitting, gate, LR optimization, evaluation and plotting functions).
+**Implementation:** `src/pooled_knn_lr/route_b_pooled_knn_lr_best.ipynb` (self-contained Route B implementation; the Notebook defines its own loading, grouped splitting, gate, LR optimization, evaluation and plotting functions).
 
-Route B has one gate that computes one novelty score per window. The gate rejects a window as `Unknown` when the score exceeds its calibrated threshold. Multinomial Logistic Regression classifies each accepted window into one of the 11 known activities.
+Route B is a two-stage open-set recognition method, combining distance-based novelty detection with supervised multiclass classification. Route B has one gate that computes one novelty score per window. The gate rejects a window as `Unknown` when the score exceeds its calibrated threshold. Multinomial Logistic Regression classifies each accepted window into one of the 11 known activities.
 
-### 6.1 Stage 1 — Improved pooled kNN
+### 6.1 Stage 1 — Improved pooled kNN novelty detection
 
 1. Fit `StandardScaler` and regularized LDA on each fitting partition. The LDA implementation forms a pooled within-class covariance matrix, shrinks it toward a scaled identity matrix (configured shrinkage 0.05), whitens via Cholesky decomposition, and applies SVD to the whitened class centers weighted by the square roots of class counts. Retain `n_classes - 1` directions (10 in the final LOCO, 9 in a two-class-withheld proxy episode). Pool all fitting windows in a Euclidean nearest-neighbor index. The base term is `log(d + 1e-8)`, where `d` is the mean of the `k` nearest distances or the `k`-th nearest distance.
 2. Compute a bounded credit for a query whose nearest activity is a transition. Find that activity's nearest window and its nearest window from a different reference subject, considering up to 48 same-activity neighbors. Scale the second distance by that activity's 90th percentile cross-subject nearest-neighbor radius. For ratio `r`, cutoff `c`, and nearest competing activity distance divided by the nearest activity distance `g`, the credit uses `clip((1.35 - r/c)/0.8, 0, 1)` times `clip((g - 1)/0.10, 0, 1)`. Multiply by the configured credit strength and `1 + 0.35 × clip(log2(median_transition_count / activity_count), -1, 1)`. Set the credit to zero if there is no cross-subject support. When neighbor agreement is enabled, multiply the gap term by `clip(0.35 + 0.45 × PCA agreement + 0.35 × LDA agreement, 0, 1)`. Each agreement is the fraction of the nine nearest windows in that space belonging to the nearest LDA activity.
@@ -380,7 +380,7 @@ The table below records the resolved settings displayed in the saved Notebook ou
 
 ### 6.3 Run and audit
 
-- Use `configs/project.yaml` and run `src/clustering/route_b_pooled_knn_lr_best.ipynb` top to bottom in `ece4450j`. The Notebook locates the repository by searching parent directories for that YAML and `data/raw/HAPT/Train/`.
+- Use `configs/project.yaml` and run `src/pooled_knn_lr/route_b_pooled_knn_lr_best.ipynb` top to bottom in `ece4450j`. The Notebook locates the repository by searching parent directories for that YAML and `data/raw/HAPT/Train/`.
 - In addition to the shared configuration, the Notebook requires `pooled_knn` keys `compute_threads`, `lda_shrinkage`, `pca_components`, `quantile_method`, and `loco_settings` (integer keys 1–12; each setting has `k`, `aggregation`, `auxiliary`, `auxiliary_weight`, `rescue_strength`, `support_cutoff`, `neighbor_agreement`). It also requires `pooled_knn_stage2_lr` keys `C_grid`, `inverse_frequency_exponents`, `penalty_grid`, `elasticnet_l1_ratio`, `convergence_tolerance`, and `max_iterations`. Keep the tested YAML with the project; the uploaded Notebook does not embed all of its input values.
 - If changing only the figure style, rerun the plotting block of cell 14 after its required tables and arrays are available. This does not require retraining. Use the SVG/Times New Roman export convention below for the revised plots.
 - Audit that the fit and validation subjects are disjoint and that the withheld class is excluded from all fitting and calibration. Compare the fold rows with the preprocessed 3-fold files when available.
@@ -389,7 +389,7 @@ The table below records the resolved settings displayed in the saved Notebook ou
 ### 6.4 Required outputs
 
 ```text
-results/clustering/
+results/pooled_knn_lr/
 ├── loco_metrics.csv                 # 36 rows, method pooled_knn_lr
 ├── primary_summary.csv
 ├── threshold_sensitivity.csv
@@ -436,7 +436,7 @@ The primary confusion matrix pools window/run counts across all 12 LOCO evaluati
 
 Report the metrics from Section 9. Training time includes proxy gate selection, calibration/refit and LR selection/refit; shared proxy-pair selection time is split equally between the two LOCO directions. The detector is scored once per LOCO on Test and its scoring time is included in prediction time at each threshold. Historical experiments belong outside this run's output directory.
 
-**Current integration gaps:** The supplied `loco_metrics.csv` writer omits `known_frr` and `unknown_far` from the shared schema. Derive them as `1 - known_acceptance_rate` and `1 - unknown_recall` before cross-route integration, or add these two columns before the CSV write in cell 13. The generated `method_notes.md` currently names `route_b_pooled_knn_lr.ipynb`; correct that string in cell 15 to `route_b_pooled_knn_lr_best.ipynb`. These are documentation/output fixes, not changes to the model.
+**Current integration gaps:** The supplied `loco_metrics.csv` writer omits `known_frr` and `unknown_far` from the shared schema. Derive them as `1 - known_acceptance_rate` and `1 - unknown_recall` before cross-route integration, or add these two columns before the CSV write in cell 13. The generated `method_notes.md` must name `src/pooled_knn_lr/route_b_pooled_knn_lr_best.ipynb`; update its reproduction string in cell 15. After adopting the directory names in this README, set the Notebook output path in cell 5 to `out = root / "results/pooled_knn_lr"` and move the Notebook to the new source directory. Update any cross-route aggregation scripts that still reference the previous output directory. These are documentation/output fixes, not changes to the model.
 
 ---
 
@@ -639,7 +639,7 @@ open-set-har/
 │   │   └── save_results.py
 │   ├── logistic_regression/
 │   │   └── run_loco.py
-│   ├── clustering/               # pooled kNN gate and multinomial LR
+│   ├── pooled_knn_lr/            # kNN novelty detection and multinomial LR
 │   │   └── route_b_pooled_knn_lr_best.ipynb  # includes gate and LR functions
 │   ├── one_class_svm/
 │   │   └── run_loco.py
@@ -653,7 +653,7 @@ open-set-har/
 │   └── test_metrics.py
 ├── results/
 │   ├── logistic_regression/
-│   ├── clustering/               # pooled kNN + LR results
+│   ├── pooled_knn_lr/            # kNN novelty detection + LR results
 │   ├── one_class_svm/
 │   └── combined/
 ├── figures/
@@ -987,7 +987,7 @@ python -m src.common.eda --data-dir data/raw/HAPT
 # 3. Run the Logistic Regression route
 python -m src.logistic_regression.run_loco --config configs/project.yaml
 
-# 4. Run src/clustering/route_b_pooled_knn_lr_best.ipynb top to bottom in the ece4450j kernel
+# 4. Run src/pooled_knn_lr/route_b_pooled_knn_lr_best.ipynb top to bottom in the ece4450j kernel
 
 # 5. Run the 11 x One-Class SVM route
 python -m src.one_class_svm.run_loco --config configs/project.yaml

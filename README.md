@@ -3,7 +3,7 @@
 > **Project:** Introduction to Machine Learning — Final Project, Fall 2026  
 > **Dataset:** UCI Smartphone-Based Recognition of Human Activities and Postural Transitions (HAPT)  
 > **Team:** Team 13 — Jacob Raby, Gao Rongjun, Jian Yuhao  
-> **Project status:** Implementation and final evaluation  
+> **Project status:** Implementation and final evaluation
 >
 > This README is the team's execution checklist. Work through the tasks in order, keep the protocol fixed, and do not mark a task complete until its output has been checked.
 
@@ -41,7 +41,7 @@ It prevents the project from relying on one convenient unknown class. It also le
 
 ### 1.3 Research questions
 
-- **RQ1 — Method comparison:** Which approach best distinguishes known activities from a withheld activity: Logistic Regression with a probability threshold, a nearest-class-centroid distance detector (one-stage and two-stage variants), or an ensemble of 11 One-Class SVMs?
+- **RQ1 — Method comparison:** Which approach best distinguishes known activities from a withheld activity: Logistic Regression with a probability threshold, an improved pooled kNN gate followed by multinomial Logistic Regression, or an ensemble of 11 One-Class SVMs?
 - **RQ2 — Threshold trade-off:** How does the target known-activity acceptance rate affect the balance between rejecting unknown activities and accidentally rejecting known activities?
 - **RQ3 — Activity-type analysis:** Are postural transitions more difficult to reject as unknown than basic activities?
 
@@ -67,20 +67,20 @@ The official dataset split is participant-independent: 70% of participants are a
 
 ### 2.2 Activity labels
 
-| ID | Activity | Group |
-|---:|---|---|
-| 1 | Walking | Basic |
-| 2 | Walking Upstairs | Basic |
-| 3 | Walking Downstairs | Basic |
-| 4 | Sitting | Basic |
-| 5 | Standing | Basic |
-| 6 | Laying | Basic |
-| 7 | Stand-to-Sit | Transition |
-| 8 | Sit-to-Stand | Transition |
-| 9 | Sit-to-Lie | Transition |
-| 10 | Lie-to-Sit | Transition |
-| 11 | Stand-to-Lie | Transition |
-| 12 | Lie-to-Stand | Transition |
+|  ID | Activity           | Group      |
+| --: | ------------------ | ---------- |
+|   1 | Walking            | Basic      |
+|   2 | Walking Upstairs   | Basic      |
+|   3 | Walking Downstairs | Basic      |
+|   4 | Sitting            | Basic      |
+|   5 | Standing           | Basic      |
+|   6 | Laying             | Basic      |
+|   7 | Stand-to-Sit       | Transition |
+|   8 | Sit-to-Stand       | Transition |
+|   9 | Sit-to-Lie         | Transition |
+|  10 | Lie-to-Sit         | Transition |
+|  11 | Stand-to-Lie       | Transition |
+|  12 | Lie-to-Stand       | Transition |
 
 ### 2.3 Required data files
 
@@ -127,20 +127,20 @@ Each member owns **one complete technical route**. The two additional team-wide 
 
 ### 3.1 Three individual technical routes
 
-| Technical route | Owner | Expected workload | Sign-up |
-|---|---|---:|---|
-| A. Logistic Regression + Probability Threshold | `[Name — volunteer]` | Low | Self-claim |
-| B. NCC + Distance-Based Open-Set Recognition (one-stage and two-stage) | `[Name — volunteer]` | Medium | Self-claim |
-| C. 11 × One-Class SVM | `[Name — remaining member]` | High | Assigned to the remaining member |
+| Technical route                                                        | Owner                       | Expected workload | Sign-up                          |
+| ---------------------------------------------------------------------- | --------------------------- | ----------------: | -------------------------------- |
+| A. Logistic Regression + Probability Threshold                         | `[Name — volunteer]`        |               Low | Self-claim                       |
+| B. Improved Pooled kNN Gate + Multinomial Logistic Regression | `[Name — volunteer]`        |            Medium | Self-claim                       |
+| C. 11 × One-Class SVM                                                  | `[Name — remaining member]` |              High | Assigned to the remaining member |
 
-**Sign-up rule:** The Logistic Regression and NCC routes are the two lighter routes and should be claimed voluntarily first. The remaining member takes the One-Class SVM route. Fill in the names before implementation starts.
+**Sign-up rule:** The Logistic Regression and pooled kNN routes are the two lighter routes and should be claimed voluntarily first. The remaining member takes the One-Class SVM route. Fill in the names before implementation starts.
 
 ### 3.2 Two separate cross-team work packages
 
-| Work package | Lead owner | Recommended assignment |
-|---|---|---|
-| D. Cross-route results integration and comparative analysis | `[Name]` | Recommended: NCC owner |
-| E. Presentation and final deliverables assembly | `[Name]` | Recommended: Logistic Regression owner |
+| Work package                                                | Lead owner | Recommended assignment                 |
+| ----------------------------------------------------------- | ---------- | -------------------------------------- |
+| D. Cross-route results integration and comparative analysis | `[Name]`   | Recommended: pooled kNN owner                 |
+| E. Presentation and final deliverables assembly             | `[Name]`   | Recommended: Logistic Regression owner |
 
 These are coordination roles, not permission for one person to do everybody else's work:
 
@@ -190,7 +190,7 @@ n_activity_classes: 12
 n_features: 561
 ```
 
-If the team changes any setting, update the configuration and README before running the final experiments. Record the NCC B1/B2 amendment, LR matching rule, and epsilon before evaluation. If the original Route B test results have already been inspected, disclose the revision and treat comparisons on the same test set as exploratory unless a new independent evaluation set is available.
+If the team changes any setting, update the configuration and README before running the final experiments. Record the Route B gate settings, LR search and numerical constants before evaluation. If the original Route B test results have already been inspected, disclose the revision and treat comparisons on the same test set as exploratory unless a new independent evaluation set is available.
 
 ### 4.2 Subject-independent validation
 
@@ -225,7 +225,7 @@ Repeat for all 12 class IDs.
 
 ### 4.4 Threshold calibration shared by all routes
 
-The three routes (four open-set method variants) produce different confidence or distance scores. Convert each method's output into one scalar **novelty score** `u(x)` where a larger value always means “more likely to be unknown”.
+The three open-set routes produce different confidence or distance scores. Convert each method's output into one scalar **novelty score** `u(x)` where a larger value always means “more likely to be unknown”.
 
 For a target known-acceptance rate `q`:
 
@@ -243,17 +243,17 @@ Use `q = 0.95` for the primary comparison. Also evaluate `q = 0.90` and `q = 0.9
 Use the following score conventions:
 
 - **Logistic Regression:** `u(x) = 1 - max_class_probability(x)`.
-- **NCC (both B1 and B2):** calculate the Euclidean distance to each known class centroid; normalize each class distance using its median and IQR from OOF validation samples of that true class; `u(x)` is the smallest normalized distance across the 11 known classes. Both variants share the same rejection decision; only their accepted-label assignment differs.
+- **Pooled kNN:** use the single LDA-space pooled distance score with the configured PCA contribution and bounded transition credit defined in Section 6.
 - **One-Class SVM:** normalize each class model's decision score using that model's out-of-fold validation median and IQR; `u(x)` is the negative of the largest normalized decision score across the 11 models.
 
-For normalization, use `(score - validation_median) / (validation_IQR + epsilon)`, with a small documented `epsilon` to avoid division by zero. For distance scores, a smaller value is more known-like; for One-Class SVM scores, a larger decision score is more known-like. The definitions above make the final novelty score direction consistent.
+For One-Class SVM normalization, use `(score - validation_median) / (validation_IQR + epsilon)`, with a small documented `epsilon` to avoid division by zero. For distance scores, a smaller value is more known-like; for One-Class SVM scores, a larger decision score is more known-like. The definitions above make the final novelty score direction consistent.
 
 Rules:
 
 - Use out-of-fold predictions/scores from the 21 training subjects only.
 - Exclude the current LOCO unknown class from all training and threshold-calibration data.
 - Never use the held-out unknown class's samples or labels to choose a threshold.
-- Report the *actual* known acceptance rate achieved on the final test set; it will not necessarily equal the validation target.
+- Report the _actual_ known acceptance rate achieved on the final test set; it will not necessarily equal the validation target.
 - Save the novelty score and selected threshold for every test row.
 
 Each route must document its novelty score, normalization statistics, threshold, and final known-class assignment rule.
@@ -326,108 +326,78 @@ results/logistic_regression/
 
 ---
 
-## 6. Technical Route B — Nearest Class Centroid (NCC) + Distance-Based Open-Set Recognition
+## 6. Technical Route B — Improved Pooled kNN Gate + Multinomial Logistic Regression
 
-**Owner:** `[Name]`  
-**Purpose:** Use class-labelled training data to build a simple distance-based unknown detector and compare one-stage NCC classification with two-stage NCC + Logistic Regression under an identical rejection rule.
+**Owner:** `[Name]`
 
-### 6.1 Method and two configurations
+Route B has one gate that computes one novelty score per window. The gate rejects a window as `Unknown` when the score exceeds its calibrated threshold. Multinomial Logistic Regression classifies each accepted window into one of the 11 known activities.
 
-Use **one centroid per known activity class**, calculated directly from the mean of its standardized training samples. There is no KMeans fitting and no iterative centroid optimization. The centroid is equivalent to a class-conditional KMeans centre with `n_clusters=1`, up to numerical precision. The former `n_clusters=3` configuration is replaced by the two-stage comparison below.
+### 6.1 Stage 1 — Improved pooled kNN
 
-**Shared NCC detector (B1 and B2):**
+1. For each LOCO, fit `StandardScaler` and LDA with 0.05 shrinkage on the fit partition's 11 known activities. Pool all their windows in a Euclidean nearest-neighbor index in the LDA space. The base term is `log(d + 1e-8)`, where `d` is the mean of the `k` nearest distances or the `k`-th nearest distance.
+2. Compute a bounded credit for a query whose nearest activity is a transition. Find that activity's nearest window and its nearest window from a different reference subject, considering up to 48 same-activity neighbors. Scale the second distance by that activity's 90th percentile cross-subject nearest-neighbor radius. For ratio `r`, cutoff `c`, and nearest competing activity distance divided by the nearest activity distance `g`, the credit uses `clip((1.35 - r/c)/0.8, 0, 1)` times `clip((g - 1)/0.10, 0, 1)`. Multiply by the configured credit strength and `1 + 0.35 × clip(log2(median_transition_count / activity_count), -1, 1)`. Set the credit to zero if there is no cross-subject support. When neighbor agreement is enabled, multiply the gap term by `clip(0.35 + 0.45 × PCA agreement + 0.35 × LDA agreement, 0, 1)`. Each agreement is the fraction of the nine nearest windows in that space belonging to the nearest LDA activity.
+3. For settings with a PCA term or neighbor agreement, fit 48 PCA components on the same standardized training partition. Divide each coordinate by its explained variance to the power 0.25. For `pca_density`, the extra term is the log mean ratio of the query's nine nearest distances to their cross-subject ninth-neighbor radii. For `pca_and_residual`, use 0.6 times the log mean PCA distance relative to the median reference radius, plus 0.4 times the log LDA off-plane residual norm relative to its training median. A `none` setting contributes zero. The **one novelty score** is the log pooled distance plus the weighted extra term minus the transition credit. Use `1e-8` for numerical stability.
+4. Use the fixed Train-selected settings below. On each shared three-fold split, fit the gate on the known training subjects and score the held-out known subjects. Compute the linearly interpolated 90%, 95%, and 98% quantiles of the pooled known OOF scores. The 95% calibration target is primary. Refit one gate on all 11 known classes and reuse it at the three thresholds.
 
-1. Fit `StandardScaler` on the current known-class training fold only, and transform both training and validation data with that scaler.
-2. Compute the 11 class centroids: `centroid[c] = mean(X_train_scaled[y_train == c], axis=0)`.
-3. For every known validation sample `x`, compute its Euclidean distance to each of the 11 centroids: `d_c(x) = ||x_scaled - centroid[c]||_2`.
-4. Repeat for the three subject-grouped folds and pool the out-of-fold (OOF) distance rows in a consistent class-ID order. Each training sample contributes one OOF row; its own subject must not have contributed to that row's scaler or centroids.
-5. For each known class `c`, use only OOF rows whose true label is `c` to calculate the median and IQR of distances to centroid `c`: `median_c = Q50(d_c)` and `IQR_c = Q75(d_c) - Q25(d_c)`.
-6. Normalize every sample's distances to all 11 classes: `z_c(x) = (d_c(x) - median_c) / (IQR_c + epsilon)`. Use a fixed documented positive `epsilon`, consistent with Section 4.4.
-7. Define the novelty score `u(x) = min_c z_c(x)`. Larger values indicate that the sample is less compatible with all known classes.
-8. Calculate `threshold(q) = quantile(OOF novelty scores, q)` for `q = 0.90, 0.95, 0.98`, with 0.95 as the primary target.
-9. Refit the scaler and all 11 centroids on the complete known-class data from the 21 training subjects. Freeze the OOF medians, IQRs and thresholds; do not recalculate them from the test set or in-sample distances.
+The gate settings were selected in earlier development using four simulated unknown activities per LOCO and subject-separated proxy validation. This reproduction freezes those settings, refits the gate, and recomputes its OOF thresholds. The official Test was inspected during earlier method development, so the rerun on that split is exploratory.
 
-**B1 — One-stage NCC (`ncc_one_stage`):**
+| LOCO ID | k | Aggregation | Extra term | Extra weight | Credit strength | Support cutoff | Neighbor agreement |
+|---|---:|---|---|---:|---:|---:|---|
+| 1 | 3 | kth | `pca_density` | 1 | 0.5 | 1.2 | Yes |
+| 2 | 3 | mean | `pca_density` | 1 | 0.5 | 1.2 | Yes |
+| 3 | 21 | kth | `none` | 0 | 0.19 | 1.2 | No |
+| 4 | 35 | mean | `pca_and_residual` | 0.65 | 0.19 | 1.2 | Yes |
+| 5 | 3 | kth | `none` | 0 | 0.34 | 0.95 | No |
+| 6 | 35 | mean | `pca_density` | 0.65 | 0.5 | 1.2 | Yes |
+| 7 | 3 | kth | `none` | 0 | 0.19 | 0.95 | No |
+| 8 | 9 | kth | `pca_density` | 1 | 0.34 | 1.2 | Yes |
+| 9 | 35 | kth | `pca_density` | 1 | 0.5 | 1.2 | Yes |
+| 10 | 3 | kth | `pca_and_residual` | 0.35 | 0.34 | 1.2 | Yes |
+| 11 | 21 | kth | `none` | 0 | 0.5 | 1.2 | No |
+| 12 | 3 | mean | `pca_density` | 0.35 | 0.5 | 1.2 | Yes |
 
-Use the same normalized distance vector both for unknown detection and known-class assignment. If the novelty score exceeds the threshold, output `Unknown`. Otherwise, output the class with the smallest normalized distance. This is an IQR-normalized variant of standard nearest-centroid classification; it does not necessarily select the class with the smallest raw Euclidean distance.
+### 6.2 Stage 2 — Multinomial Logistic Regression
 
-**B2 — Two-stage NCC + Logistic Regression (`ncc_two_stage`):**
+- Search the 36 combinations of `C ∈ {0.01, 0.1, 1, 10}`, penalty in `{L2, L1, Elastic Net}` and class weighting proportional to `n_class^-a` for `a ∈ {0, 0.5, 1}`. Use `l1_ratio = 0.5` for Elastic Net and normalize training weights to mean one in each fit.
+- Fit the LR scaler and classifier separately on every subject-grouped fold using all 11 known classes. Require the optimization residual to be at most `3e-5` in all three folds. Choose the highest pooled known OOF Macro-F1 among eligible configurations. Break ties by smaller `C`, then smaller weight exponent, then L2, L1 and Elastic Net in that order. Refit the selected pipeline on all known Train rows. Use seed 42 throughout.
+- Freeze the detector, thresholds, and LR before reading Test. Pass a window's original 561 features to the fitted LR pipeline only when the single pooled kNN score is at or below the threshold. Record exactly one Route B prediction for each Test row at each calibration target.
 
-Use exactly the same fitted scaler, centroids, OOF normalization statistics, novelty scores and thresholds as B1. Reject precisely the same samples. For accepted samples only, output the predicted label of an 11-class multinomial Logistic Regression model trained on the same known training data. Train this classifier on all known training rows, not just those accepted by NCC. LR probabilities must not alter the NCC rejection decision.
+### 6.3 Run and audit
 
-For a controlled comparison with Route A, use the same LR feature preprocessing, class weighting, regularization selection rule and selected `C` for each LOCO run. Select `C` using only the shared training-subject folds and known-class classification performance (agree on and record the selection metric and tie-breaking rule). Reuse the Route A fitted closed-set classifier if available, or independently reproduce its settings and fit on the same data; record the settings and verify matching closed-set predictions. Route B must remain independently runnable. If reusing an LR pipeline that already contains a scaler, pass raw features to that pipeline rather than scaling twice. Do not use Route A's probability rejection threshold in B2.
-
-Decision rule for both variants:
-
-```text
-normalized_distances = (distances - medians) / (iqrs + epsilon)
-novelty_score = min(normalized_distances)
-
-if novelty_score > threshold(q):
-    B1_prediction = "Unknown"
-    B2_prediction = "Unknown"
-else:
-    B1_prediction = known_class_ids[argmin(normalized_distances)]
-    B2_prediction = logistic_regression.predict(x_scaled)  # if LR expects scaled features
-```
-
-### 6.2 Fixed primary settings and controlled comparison
-
-- One centroid per known class, Euclidean distance in the fold-standardized 561-dimensional feature space.
-- Use the same 3-fold subject splits, random seed, and all three acceptance targets for both variants. Use the shared Section 4 protocol.
-- Fit the NCC detector only once per fold and once on the full known training data for each LOCO run; share all detector outputs between B1 and B2. No additional detector fitting is needed for different thresholds.
-- Use a consistent known-class ID order and deterministic tie-breaking (smallest class ID for tied normalized distances).
-- Check that every fold's training portion contains all 11 known classes and that every known class has OOF calibration samples. If a fold is invalid, resolve it through the documented shared group-based split procedure before running the routes; do not create a centroid from validation or test samples. Record zero/near-zero IQRs and use the same documented epsilon in B1 and B2.
-- Do not add PCA to the primary version unless the team first agrees and records it as part of the method. If PCA is tested, fit it inside each training fold and report the setting explicitly.
-- B1 vs B2 changes only the known-class assignment rule. At a fixed operating point, their per-row rejection flags, novelty scores, thresholds, Known Acceptance Rate, Known FRR, Unknown Recall, Unknown FAR and unknown-detection AUROC must be identical. Their known-label assignments, classification F1 scores, confusion matrices and runtime may differ.
-- Route A vs B2 compares probability-based rejection against distance-based rejection while holding the closed-set LR classifier fixed. Route B1 vs C compares centroid-distance scoring against learned One-Class SVM scoring, with the same OOF normalization and calibration protocol.
-- Do not claim that the second stage improves unknown detection. Assess whether it improves recognition among accepted known samples and overall open-set classification enough to justify additional computation.
-
-### 6.3 TODO list
-
-- [ ] Reuse `src/clustering/route_b.ipynb` and the shared feature-scaling pipeline; the legacy folder name is retained for compatibility.
-- [ ] For each LOCO run, remove the withheld class before any fitting or calibration.
-- [ ] Verify valid group folds and a consistent known-class ID order.
-- [ ] Compute the 11 class means from each training fold, without fitting KMeans.
-- [ ] Calculate the distance matrix from every validation sample to all 11 centroids; retain true labels for OOF calibration only.
-- [ ] Pool OOF distances and compute each class's median and IQR from its own true-class validation distances.
-- [ ] Normalize all 11 distances for every OOF sample and take the minimum as the novelty score.
-- [ ] Calibrate the 90%, 95%, and 98% thresholds from the known OOF novelty scores.
-- [ ] Refit the scaler and centroids on all available known-class training rows from the 21 training subjects.
-- [ ] Fit or reuse the matched Route A closed-set Logistic Regression classifier for B2 only; document C selection, preprocessing, and training time.
-- [ ] Freeze the shared NCC detector and LR classifier before final evaluation.
-- [ ] Compute the shared NCC distances, novelty scores and rejection masks on the 9 held-out test subjects.
-- [ ] Generate B1 predictions using minimum normalized distance; generate B2 predictions using LR for accepted samples only.
-- [ ] Check that B1 and B2 rejection masks and detection metrics are identical at each operating point.
-- [ ] Save distances, normalized novelty scores, thresholds, rejection flags and final labels for both variants.
-- [ ] Run all 12 LOCO evaluations for both variants and all three acceptance targets.
-- [ ] Save per-class and overall metrics; compare classification on the identical subset of accepted true-known samples (accuracy and sample count), known Macro-F1, overall open-set Macro-F1 and confusion matrices.
-- [ ] Report shared detector training/calibration time and B2's incremental LR training time; report end-to-end training and prediction time for each variant using a consistent timing convention. If LR is reused, report its measured standalone training cost or explicitly mark it unavailable, not zero.
-- [ ] Discuss single-centroid assumptions, high-dimensional distance limitations, small/unstable IQRs and rare classes.
-- [ ] Record at least two representative errors, if available, including whether B2 corrects or introduces known-class errors relative to B1.
+- Use `configs/project.yaml` and run `src/clustering/route_b_pooled_knn_lr_best.ipynb` top to bottom in `ece4450j`.
+- Audit that the fit and validation subjects are disjoint and that the withheld class is excluded from all fitting and calibration. Compare the fold rows with the preprocessed 3-fold files when available.
+- Inspect per-class Recall, the basic-versus-transition breakdown, and at least two representative errors when available. Attribute end-to-end fitting and prediction time to one LOCO at a time. Prediction timing includes the gate plus LR on accepted windows.
 
 ### 6.4 Required outputs
 
 ```text
 results/clustering/
-├── loco_metrics.csv
+├── loco_metrics.csv                 # 36 rows, method pooled_knn_lr
+├── primary_summary.csv
+├── threshold_sensitivity.csv
 ├── per_class_metrics.csv
-├── predictions/
-│   ├── unknown_01.csv
-│   ├── unknown_02.csv
-│   └── ... unknown_12.csv
+├── confusion_matrix.csv
+├── activity_recall_summary.csv
+├── activity_group_metrics.csv
+├── unknown_error_analysis.csv
+├── representative_errors.csv
+├── gate_selected_configs.csv
 ├── thresholds.json
-├── normalization_stats.json
+├── lr_candidate_grid.csv
+├── lr_selection.csv
+├── lr_selected_configs.csv
+├── lr_fold_diagnostics.csv
 ├── run_config.json
+├── training_timings.json
 ├── method_notes.md
+├── oof/                             # known OOF scores and LR predictions
+├── predictions/                     # one CSV per LOCO with stable row IDs
 └── models/
-    ├── ncc/      # unknown_01.joblib through unknown_12.joblib
-    └── lr/       # B2 classifier or documented reference to matched Route A model
+    ├── knn/                         # one detector per LOCO, 12 joblib files
+    └── lr/                          # one LR pipeline per LOCO, 12 joblib files
 ```
 
-Keep the existing `src/clustering/` and `results/clustering/` paths to minimize changes to shared scripts; they now contain NCC results, not KMeans results. Archive old KMeans outputs separately before generating new outputs. Do not mix old `clustering_k1` or `clustering_k3` records with the revised primary comparison.
-
-Use method identifiers `ncc_one_stage` and `ncc_two_stage` in the shared result schema. Each per-LOCO prediction CSV includes both variants and all three acceptance targets, distinguished by `method` and `target_known_acceptance`. Include a stable sample/row identifier for paired checks, and store distance columns with their class IDs. Save one shared detector per LOCO run; both variants must reference the same detector and thresholds. The metrics table should contain 12 × 2 × 3 = 72 Route B rows.
+Save the threshold trade-off and primary confusion-matrix figures under `figures/`. Report the metrics from Section 9. Historical experiments belong outside this run's output directory.
 
 ---
 
@@ -513,18 +483,17 @@ The course project requires at least two question-driven experiments. The follow
 
 ### Experiment 1 — Comparison of Open-Set Recognition Methods
 
-**Research question:** Which of the four open-set method variants best rejects a withheld activity while preserving recognition of the 11 known activities?
+**Research question:** Which of the three open-set routes best rejects a withheld activity while preserving recognition of the 11 known activities?
 
 Compare:
 
 1. Majority-class naive baseline (always predicts the most frequent known training class; never rejects).
 2. Closed-set Logistic Regression baseline (always predicts one of the 11 known classes; no rejection threshold).
 3. Logistic Regression + Probability Threshold.
-4. Route B1: One-stage NCC + IQR-normalized distance threshold.
-5. Route B2: NCC distance gate + Logistic Regression.
-6. 11 × One-Class SVM.
+4. Improved Pooled kNN Gate + Multinomial Logistic Regression.
+5. 11 × One-Class SVM.
 
-The first two are reference baselines, not additional individual work routes. The three individually owned routes remain A, B, and C in Section 3; Route B contains two paired variants, giving four open-set variants in total. Compare B1 and B2 on identical accepted samples to isolate the effect of the classification stage. Compare Route A and B2 with the same closed-set LR classifier to isolate the rejection mechanism. B1 and B2 must have identical binary detection metrics; any difference indicates an implementation or reporting error.
+The first two entries are reference baselines. Routes A, B, and C use the same dataset, held-out activities, and shared calibration targets. Report the fitted LR settings for Routes A and B so their end-to-end results can be interpreted in context.
 
 Keep the following fixed:
 
@@ -540,20 +509,18 @@ Include both a **majority-class naive baseline** and a **closed-set Logistic Reg
 **Required outputs:**
 
 - [ ] One comparison table with mean and standard deviation across the 12 LOCO runs.
-- [ ] Unknown Recall and Unknown False Acceptance Rate for every method.
-- [ ] Known False Rejection Rate for every method.
+- [ ] Known Acceptance Rate and Unknown Recall for every method.
 - [ ] Known-class Macro-F1 and overall open-set Macro-F1.
 - [ ] AUROC for known-versus-unknown detection, where supported by the saved novelty scores.
 - [ ] Training and prediction runtime.
 - [ ] A short explanation of which method performs best and where it fails.
-- [ ] Paired B1 vs B2 accepted-known classification accuracy and sample count, known Macro-F1, overall open-set Macro-F1, confusion matrices and incremental runtime; verify identical rejection masks and detection metrics.
-- [ ] Compare Route A and B2 using the matched closed-set LR classifier and explain differences due to the rejection rule.
+- [ ] Compare the routes at the same calibration targets and interpret the observed trade-off between known acceptance and unknown recall.
 
 ### Experiment 2 — Known-Acceptance Threshold Sensitivity
 
 **Research question:** What is the trade-off between rejecting unknown activities and accidentally rejecting known activities?
 
-For each of the four open-set method variants, evaluate three operating points (B1 and B2 share a single NCC calibration):
+Evaluate three operating points for each of the three open-set routes.
 
 - 90% target known acceptance;
 - 95% target known acceptance;
@@ -566,8 +533,7 @@ Thresholds must be recalculated from known out-of-fold validation scores only. D
 **Required outputs:**
 
 - [ ] A table comparing the three operating points for every method.
-- [ ] A plot of Unknown Recall against Known False Rejection Rate.
-- [ ] A plot or table showing how Unknown False Acceptance Rate changes with the operating point.
+- [ ] A plot of Unknown Recall against Known Acceptance Rate, with the three operating points marked.
 - [ ] A short interpretation of the trade-off.
 - [ ] A statement explaining why the team selected 95% as the primary comparison point.
 
@@ -592,18 +558,16 @@ Tasks:
 
 Do not report Accuracy alone. Use the following definitions consistently.
 
-| Metric | Definition / purpose |
-|---|---|
-| Known Acceptance Rate | Fraction of true known test samples predicted as one of the 11 known labels. |
-| Known False Rejection Rate (Known FRR) | Fraction of true known test samples rejected as `Unknown`; equals `1 - Known Acceptance Rate`. |
-| Unknown Recall | Fraction of true unknown test samples correctly predicted as `Unknown`. |
-| Unknown False Acceptance Rate (Unknown FAR) | Fraction of true unknown test samples incorrectly assigned to one of the 11 known labels; equals `1 - Unknown Recall`. |
-| Known Macro-F1 | Macro-F1 over the 11 known labels. A known sample rejected as `Unknown` must count as a classification error. |
-| Overall Open-Set Macro-F1 | Macro-F1 over the 11 known labels plus the `Unknown` output. |
-| AUROC | Measures separation between known and unknown samples using the continuous novelty score. |
-| Per-class Recall | Shows which known activities or withheld activities are difficult. |
-| Confusion Matrix | Shows the known-class confusions and unknown false acceptances. |
-| Runtime | Report training time and prediction time separately. |
+| Metric                                      | Definition / purpose                                                                                                   |
+| ------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------- |
+| Known Acceptance Rate                       | Fraction of true known test samples predicted as one of the 11 known labels.                                           |
+| Unknown Recall                              | Fraction of true unknown test samples correctly predicted as `Unknown`.                                                |
+| Known Macro-F1                              | Macro-F1 over the 11 known labels. A known sample rejected as `Unknown` must count as a classification error.          |
+| Overall Open-Set Macro-F1                   | Macro-F1 over the 11 known labels plus the `Unknown` output.                                                           |
+| AUROC                                       | Measures separation between known and unknown samples using the continuous novelty score.                              |
+| Per-class Recall                            | Shows which known activities or withheld activities are difficult.                                                     |
+| Confusion Matrix                            | Shows the known-class confusions and unknown false acceptances.                                                        |
+| Runtime                                     | Report training time and prediction time separately.                                                                   |
 
 For every metric, state whether it is calculated per LOCO run, macro-averaged over the 12 runs, or pooled across test samples. Prefer the macro-average across LOCO classes for the main unknown-detection comparison.
 
@@ -635,8 +599,9 @@ open-set-har/
 │   │   └── save_results.py
 │   ├── logistic_regression/
 │   │   └── run_loco.py
-│   ├── clustering/               # legacy folder name; NCC route
-│   │   └── route_b.ipynb
+│   ├── clustering/               # pooled kNN gate and multinomial LR
+│   │   ├── pooled_knn_gate.py
+│   │   └── route_b_pooled_knn_lr_best.ipynb
 │   ├── one_class_svm/
 │   │   └── run_loco.py
 │   └── analysis/
@@ -649,7 +614,7 @@ open-set-har/
 │   └── test_metrics.py
 ├── results/
 │   ├── logistic_regression/
-│   ├── clustering/               # NCC B1/B2 results
+│   ├── clustering/               # pooled kNN + LR results
 │   ├── one_class_svm/
 │   └── combined/
 ├── figures/
@@ -721,7 +686,7 @@ The exact column names may be extended, but do not use different meanings or inc
 
 ## 11. Work Package D — Cross-Route Results Integration and Comparative Analysis
 
-**Lead:** `[Name — recommended: NCC owner]`  
+**Lead:** `[Name — recommended: pooled kNN owner]`  
 **Contributors:** All three method owners
 
 The lead owns the integration process. Each method owner remains responsible for verifying their own numbers and explaining their own results.
@@ -734,14 +699,13 @@ The lead owns the integration process. Each method owner remains responsible for
 - [ ] Check that each method used the same primary 95% known-acceptance target.
 - [ ] Check that all three result files follow the shared schema.
 - [ ] Check for missing values, duplicate runs, and inconsistent class names. Use `(method, unknown_class_id, target_known_acceptance)` as the metrics key.
-- [ ] Confirm both NCC variants share identical per-row rejection flags and scores, and report the paired classification comparison. Do not treat their identical detection results as independent evidence.
-- [ ] Confirm Route A and B2 use the matched closed-set LR classifier.
+- [ ] Confirm Route B uses one frozen gate and one LR pipeline in each LOCO across all calibration targets.
 - [ ] Load the three `loco_metrics.csv` files.
 - [ ] Calculate mean and standard deviation across the 12 LOCO runs for each primary metric.
 - [ ] Create one main comparison table for Experiment 1.
 - [ ] Create one threshold-sensitivity table for Experiment 2.
-- [ ] Create a comparison plot for Unknown Recall, Unknown FAR, Known FRR, and Overall Open-Set Macro-F1.
-- [ ] Create the Unknown Recall vs Known FRR trade-off plot.
+- [ ] Create a comparison plot for Known Acceptance Rate, Unknown Recall, and Overall Open-Set Macro-F1.
+- [ ] Create the Unknown Recall vs Known Acceptance Rate trade-off plot.
 - [ ] Compare basic-activity unknown folds with transition-activity unknown folds.
 - [ ] Identify the easiest and hardest activities to reject as unknown.
 - [ ] Inspect representative false acceptances: which unknown activity was classified as which known activity?
@@ -814,7 +778,7 @@ Use this structure:
 4. **Methods**
    - [ ] Describe the majority-class naive baseline.
    - [ ] Describe Logistic Regression + Probability Threshold.
-   - [ ] Describe the shared NCC distance gate and both B1 (minimum normalized distance) and B2 (LR for accepted samples).
+   - [ ] Describe the improved pooled kNN novelty score and multinomial LR for accepted samples.
    - [ ] Describe the 11 One-Class SVM detectors and the multi-acceptance rule.
    - [ ] Include the closed-set Logistic Regression no-rejection baseline.
    - [ ] Explain why each method is suitable and identify its assumptions.
@@ -822,11 +786,10 @@ Use this structure:
 5. **Experimental Design**
    - [ ] Describe Experiment 1 and the fixed comparison protocol.
    - [ ] Describe Experiment 2 and the 90%, 95%, and 98% operating points.
-   - [ ] Explain which single main factor changes in each experiment, including the B1/B2 known-class assignment ablation and A/B2 rejection-rule comparison.
+   - [ ] Explain the end-to-end route comparison and how the threshold sensitivity experiment changes each route's acceptance decision.
 
 6. **Results and Analysis**
-   - [ ] Include the combined method comparison table (two baselines and four open-set variants).
-   - [ ] Include the B1/B2 paired known-class classification comparison; report their shared unknown-detection results only once where useful.
+   - [ ] Include the combined method comparison table (two baselines and three open-set routes).
    - [ ] Include threshold sensitivity results.
    - [ ] Include basic-versus-transition unknown analysis.
    - [ ] Include confusion matrices or representative error cases.
@@ -859,15 +822,15 @@ The course presentation slot is **10 minutes: 7 minutes of presentation plus 3 m
 
 Suggested 7-minute slide plan:
 
-| Slide | Content | Suggested time |
-|---|---|---:|
-| 1 | Problem, motivation, and research question | 35 sec |
-| 2 | HAPT dataset and 12 activity classes | 45 sec |
-| 3 | 11-known + 1-unknown protocol and 12 LOCO runs | 60 sec |
-| 4 | Three routes: LR, NCC (B1/B2), 11 × OCSVM | 90 sec |
-| 5 | Experiment 1: method comparison | 90 sec |
-| 6 | Experiment 2: threshold trade-off and basic-vs-transition findings | 70 sec |
-| 7 | Error analysis, limitations, and conclusion | 50 sec |
+| Slide | Content                                                            | Suggested time |
+| ----- | ------------------------------------------------------------------ | -------------: |
+| 1     | Problem, motivation, and research question                         |         35 sec |
+| 2     | HAPT dataset and 12 activity classes                               |         45 sec |
+| 3     | 11-known + 1-unknown protocol and 12 LOCO runs                     |         60 sec |
+| 4     | Three routes: LR, pooled kNN + LR, 11 × OCSVM                          |         90 sec |
+| 5     | Experiment 1: method comparison                                    |         90 sec |
+| 6     | Experiment 2: threshold trade-off and basic-vs-transition findings |         70 sec |
+| 7     | Error analysis, limitations, and conclusion                        |         50 sec |
 
 - [ ] Use actual figures generated from saved results.
 - [ ] Keep labels, axes, legends, and metric definitions readable.
@@ -916,11 +879,11 @@ All final methodological decisions and interpretations were reviewed by the team
 
 Complete this using actual evidence, not estimated percentages alone.
 
-| Member | Technical route and artifact | Analysis/report contribution | Additional work package | Evidence |
-|---|---|---|---|---|
-| `[Name A]` | Logistic Regression code and outputs | LR method/results section | Presentation and deliverables assembly | Commits, scripts, result files |
-| `[Name B]` | NCC B1/B2 code and outputs | NCC method/results section | Cross-route results integration | Commits, scripts, result files |
-| `[Name C]` | 11 × One-Class SVM code and outputs | OCSVM method/results section | Full-project review and Q&A preparation | Commits, scripts, result files |
+| Member     | Technical route and artifact         | Analysis/report contribution | Additional work package                 | Evidence                       |
+| ---------- | ------------------------------------ | ---------------------------- | --------------------------------------- | ------------------------------ |
+| `[Name A]` | Logistic Regression code and outputs | LR method/results section    | Presentation and deliverables assembly  | Commits, scripts, result files |
+| `[Name B]` | Pooled kNN + LR code and outputs     | Route B method/results       | Cross-route results integration         | Commits, scripts, result files |
+| `[Name C]` | 11 × One-Class SVM code and outputs  | OCSVM method/results section | Full-project review and Q&A preparation | Commits, scripts, result files |
 
 All three members should review the final table and confirm that it accurately reflects their work.
 
@@ -963,6 +926,9 @@ matplotlib
 seaborn
 joblib
 jupyter
+PyYAML
+threadpoolctl
+torch
 ```
 
 After the project runs successfully, record tested versions (for example, with `pip freeze`) so the results can be reproduced.
@@ -981,7 +947,7 @@ python -m src.common.eda --data-dir data/raw/HAPT
 # 3. Run the Logistic Regression route
 python -m src.logistic_regression.run_loco --config configs/project.yaml
 
-# 4. Run src/clustering/route_b.ipynb top to bottom in the ece4450j kernel
+# 4. Run src/clustering/route_b_pooled_knn_lr_best.ipynb top to bottom in the ece4450j kernel
 
 # 5. Run the 11 x One-Class SVM route
 python -m src.one_class_svm.run_loco --config configs/project.yaml
@@ -1016,12 +982,10 @@ If the team uses notebooks instead of command-line scripts, provide the exact no
 - **Do not train on the withheld class.** Remove it from every training and validation fold in that LOCO run.
 - **Do not use the final test set to select thresholds.** Thresholds come from known out-of-fold validation samples from the 21 training subjects.
 - **Do not randomly split overlapping windows.** Keep the official subject-independent split.
-- **Do not confuse class centroids with unsupervised clusters.** NCC centroids use true training labels. Keep the class-ID mapping explicit.
-- **Do not let B2 change the NCC rejection rule.** B1 and B2 must share exactly the same rejection mask; the LR stage only changes accepted labels.
-- **Do not assume a single centroid describes every activity well.** Multimodal or overlapping classes and unstable IQRs may cause classification or rejection errors.
+- **Audit pooled neighborhood coverage.** Rare transitions can have sparse reference support. Check their known acceptance by activity and report overlap between similar movements.
 - **Do not compare raw One-Class SVM decision scores without normalization.** Scores from different class-specific models may have different scales.
 - **Do not claim that a high Logistic Regression probability proves a sample is known.** The model has only learned the 11 known classes and may be overconfident on an unknown class.
-- **Do not report only Accuracy.** Unknown Recall, Unknown FAR, Known FRR, Macro-F1, and error analysis are essential.
+- **Do not report only Accuracy.** Known Acceptance Rate, Unknown Recall, Macro-F1, and error analysis are essential.
 - **Do not hide poor results.** A method that rejects unknowns well but rejects too many known samples has a real trade-off that must be reported.
 - **Do not fabricate expected results.** All tables and figures must be generated from actual saved outputs.
 - **Do not claim arbitrary open-world recognition.** The evaluation only covers the 12 HAPT classes under the stated participant split.
@@ -1050,7 +1014,7 @@ If the team uses notebooks instead of command-line scripts, provide the exact no
 ### Three method routes
 
 - [ ] Logistic Regression route completes all 12 LOCO runs.
-- [ ] NCC route completes all 12 LOCO runs for both B1 and B2, with identical rejection masks.
+- [ ] Pooled kNN + LR completes all 12 LOCO runs with the three OOF-calibrated thresholds.
 - [ ] One-Class SVM route completes all 12 LOCO runs.
 - [ ] Each route saves configuration, thresholds, predictions, metrics, and runtime.
 - [ ] Each route owner has written a method explanation and error analysis.
@@ -1081,10 +1045,10 @@ If the team uses notebooks instead of command-line scripts, provide the exact no
 
 According to the Fall 2026 project brief:
 
-| Deliverable | Date |
-|---|---|
-| Presentation | December 15 or 17, 2026 — confirm the team's slot on Canvas |
-| Final Report and supporting materials | December 20, 2026 |
+| Deliverable                           | Date                                                        |
+| ------------------------------------- | ----------------------------------------------------------- |
+| Presentation                          | December 15 or 17, 2026 — confirm the team's slot on Canvas |
+| Final Report and supporting materials | December 20, 2026                                           |
 
 Suggested order of work:
 
@@ -1103,9 +1067,9 @@ If the presentation is on December 15, prioritize a stable end-to-end run and ve
 
 ## 17. References
 
-1. Reyes-Ortiz, J., Anguita, D., Oneto, L., & Parra, X. (2015). *Smartphone-Based Recognition of Human Activities and Postural Transitions* [Dataset]. UCI Machine Learning Repository. <https://doi.org/10.24432/C54G7M>.
-2. UCI Machine Learning Repository. *Smartphone-Based Recognition of Human Activities and Postural Transitions*. <https://archive.ics.uci.edu/dataset/341/smartphone+based+recognition+of+human+activities+and+postural+transitions>.
-3. Scikit-learn documentation: Logistic Regression, Nearest Centroid, One-Class SVM, StratifiedGroupKFold, and evaluation metrics. <https://scikit-learn.org/stable/>.
+1. Reyes-Ortiz, J., Anguita, D., Oneto, L., & Parra, X. (2015). _Smartphone-Based Recognition of Human Activities and Postural Transitions_ [Dataset]. UCI Machine Learning Repository. <https://doi.org/10.24432/C54G7M>.
+2. UCI Machine Learning Repository. _Smartphone-Based Recognition of Human Activities and Postural Transitions_. <https://archive.ics.uci.edu/dataset/341/smartphone+based+recognition+of+human+activities+and+postural+transitions>.
+3. Scikit-learn documentation: Logistic Regression, Nearest Neighbors, One-Class SVM, StratifiedGroupKFold, and evaluation metrics. <https://scikit-learn.org/stable/>.
 
 ---
 

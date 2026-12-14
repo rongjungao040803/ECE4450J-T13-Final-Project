@@ -190,7 +190,7 @@ n_activity_classes: 12
 n_features: 561
 ```
 
-If the team changes any setting, update the configuration and README before running the final experiments. Record the Route B gate settings, LR search and numerical constants before evaluation. If the original Route B test results have already been inspected, disclose the revision and treat comparisons on the same test set as exploratory unless a new independent evaluation set is available.
+If the team changes any setting, update the configuration and README before running the final experiments. Record the Route B fixed auxiliary settings, Train-only neighbor search, LR search and numerical constants before evaluation; save the resolved settings after selection and before Test is read. If the original Route B test results have already been inspected, disclose the revision and treat comparisons on the same test set as exploratory unless a new independent evaluation set is available.
 
 ### 4.2 Subject-independent validation
 
@@ -200,7 +200,7 @@ If the team changes any setting, update the configuration and README before runn
 - Use subject ID as the group variable.
 - Keep every window from one subject in the same fold.
 - Check the class distribution in every fold. Rare classes may make perfect stratification impossible; report any limitation and use a documented group-based fallback if required.
-- Subject ID is used for grouping and auditing only. It must never be a model input feature.
+- Subject ID is not appended to the 561-dimensional feature vector. Route B additionally uses reference-subject IDs to construct cross-subject neighborhood radii and support; it does not use the query subject ID as a predictive feature.
 
 ### 4.3 One LOCO run
 
@@ -330,41 +330,59 @@ results/logistic_regression/
 
 **Owner:** `[Name]`
 
+**Implementation:** `src/clustering/route_b_pooled_knn_lr_best.ipynb` (self-contained Route B implementation; the Notebook defines its own loading, grouped splitting, gate, LR optimization, evaluation and plotting functions).
+
 Route B has one gate that computes one novelty score per window. The gate rejects a window as `Unknown` when the score exceeds its calibrated threshold. Multinomial Logistic Regression classifies each accepted window into one of the 11 known activities.
 
 ### 6.1 Stage 1 — Improved pooled kNN
 
-1. For each LOCO, fit `StandardScaler` and LDA with 0.05 shrinkage on the fit partition's 11 known activities. Pool all their windows in a Euclidean nearest-neighbor index in the LDA space. The base term is `log(d + 1e-8)`, where `d` is the mean of the `k` nearest distances or the `k`-th nearest distance.
+1. Fit `StandardScaler` and regularized LDA on each fitting partition. The LDA implementation forms a pooled within-class covariance matrix, shrinks it toward a scaled identity matrix (configured shrinkage 0.05), whitens via Cholesky decomposition, and applies SVD to the whitened class centers weighted by the square roots of class counts. Retain `n_classes - 1` directions (10 in the final LOCO, 9 in a two-class-withheld proxy episode). Pool all fitting windows in a Euclidean nearest-neighbor index. The base term is `log(d + 1e-8)`, where `d` is the mean of the `k` nearest distances or the `k`-th nearest distance.
 2. Compute a bounded credit for a query whose nearest activity is a transition. Find that activity's nearest window and its nearest window from a different reference subject, considering up to 48 same-activity neighbors. Scale the second distance by that activity's 90th percentile cross-subject nearest-neighbor radius. For ratio `r`, cutoff `c`, and nearest competing activity distance divided by the nearest activity distance `g`, the credit uses `clip((1.35 - r/c)/0.8, 0, 1)` times `clip((g - 1)/0.10, 0, 1)`. Multiply by the configured credit strength and `1 + 0.35 × clip(log2(median_transition_count / activity_count), -1, 1)`. Set the credit to zero if there is no cross-subject support. When neighbor agreement is enabled, multiply the gap term by `clip(0.35 + 0.45 × PCA agreement + 0.35 × LDA agreement, 0, 1)`. Each agreement is the fraction of the nine nearest windows in that space belonging to the nearest LDA activity.
 3. For settings with a PCA term or neighbor agreement, fit 48 PCA components on the same standardized training partition. Divide each coordinate by its explained variance to the power 0.25. For `pca_density`, the extra term is the log mean ratio of the query's nine nearest distances to their cross-subject ninth-neighbor radii. For `pca_and_residual`, use 0.6 times the log mean PCA distance relative to the median reference radius, plus 0.4 times the log LDA off-plane residual norm relative to its training median. A `none` setting contributes zero. The **one novelty score** is the log pooled distance plus the weighted extra term minus the transition credit. Use `1e-8` for numerical stability.
-4. Use the fixed Train-selected settings below. On each shared three-fold split, fit the gate on the known training subjects and score the held-out known subjects. Compute the linearly interpolated 90%, 95%, and 98% quantiles of the pooled known OOF scores. The 95% calibration target is primary. Refit one gate on all 11 known classes and reuse it at the three thresholds.
+4. Select `k` and distance aggregation using the Train-only proxy procedure below. Keep the other LOCO gate settings loaded from `configs/project.yaml` fixed. On each shared three-fold split, fit the gate on the known training subjects and score the held-out known subjects. Compute the 90%, 95%, and 98% quantiles of the pooled known OOF scores using `pooled_knn.quantile_method` (intended setting: `linear`). The 95% calibration target is primary. Refit one gate on all 11 known classes and reuse it at the three thresholds.
 
-The gate settings were selected in earlier development using four simulated unknown activities per LOCO and subject-separated proxy validation. This reproduction freezes those settings, refits the gate, and recomputes its OOF thresholds. The official Test was inspected during earlier method development, so the rerun on that split is exploratory.
+#### Train-only proxy selection of k and aggregation
+
+- Search `k ∈ {3, 9, 21, 35}` and aggregation in `{kth, mean}` (eight candidates). The original YAML values of `k` and `aggregation` are overwritten in memory by the selected values; the Notebook does not rewrite the input YAML.
+- Construct 24 unordered activity pairs deterministically: adjacent IDs on a cyclic list within each activity group, plus two cross-group pairs per basic activity. Evaluate both directions of each pair, so each true withheld activity has four proxy unknown activities. The other activity in the pair acts as proxy Unknown; neither member of the pair is included in the reference fitting partition.
+- For each pair, construct three subject-grouped stratified folds on the remaining ten reference classes. Start at seed 42 and try seeds 43–51 only if necessary to ensure that all ten classes appear in every fit partition. Use the same pairwise fitted reference for both directions. Score validation-subject windows excluding the true withheld activity; label the proxy activity positive for novelty detection and the other ten classes negative. Pool OOF scores before calculating each proxy metric.
+- Rank candidates by the mean across the four proxy activities, in descending lexicographic order: `partial_auroc_at_97` (scikit-learn standardized partial AUROC with `max_fpr=0.03`), `proxy_recall_at_97` (maximum proxy recall with known false rejection rate ≤ 0.03), `proxy_recall_at_985` (maximum proxy recall with known false rejection rate ≤ 0.015), and `proxy_auroc` (full AUROC). Break remaining ties by smaller `k`, then aggregation in ascending string order (`kth` before `mean`).
+- The proxy operating points prioritize low false rejection rates during neighbor selection; they are not the final 90%, 95%, and 98% quantile calibration targets. Formal known-only OOF calibration uses the shared LOCO folds, which are distinct from the pairwise proxy folds.
+- Save the proxy-level scores, candidate ranking, resolved configuration and selected gate settings before final fitting. The current true withheld activity never contributes fitting or scoring samples in its own LOCO selection direction. Other LOCO directions may use that activity as known or proxy, as required by the predefined protocol.
+
+The other auxiliary and transition-credit settings were established in earlier development and are read from YAML, not searched by the current Notebook. The official Test was inspected during earlier method development, so the rerun on that split is exploratory; the Train-only search in the current run does not remove historical test-driven selection bias.
+
+#### Observed gate settings in the supplied Notebook run
+
+The table below records the resolved settings displayed in the saved Notebook output (cell 8), not a hard-coded replacement for the proxy search. On a new run, use the actual `gate_selected_configs.csv` and `experiment_protocol.json` if the selected values differ.
 
 | LOCO ID | k | Aggregation | Extra term | Extra weight | Credit strength | Support cutoff | Neighbor agreement |
 |---|---:|---|---|---:|---:|---:|---|
-| 1 | 3 | kth | `pca_density` | 1 | 0.5 | 1.2 | Yes |
-| 2 | 3 | mean | `pca_density` | 1 | 0.5 | 1.2 | Yes |
-| 3 | 21 | kth | `none` | 0 | 0.19 | 1.2 | No |
-| 4 | 35 | mean | `pca_and_residual` | 0.65 | 0.19 | 1.2 | Yes |
-| 5 | 3 | kth | `none` | 0 | 0.34 | 0.95 | No |
-| 6 | 35 | mean | `pca_density` | 0.65 | 0.5 | 1.2 | Yes |
-| 7 | 3 | kth | `none` | 0 | 0.19 | 0.95 | No |
-| 8 | 9 | kth | `pca_density` | 1 | 0.34 | 1.2 | Yes |
+| 1 | 21 | kth | `pca_density` | 1 | 0.5 | 1.2 | Yes |
+| 2 | 35 | kth | `pca_density` | 1 | 0.5 | 1.2 | Yes |
+| 3 | 35 | kth | `none` | 0 | 0.19 | 1.2 | No |
+| 4 | 35 | kth | `pca_and_residual` | 0.65 | 0.19 | 1.2 | Yes |
+| 5 | 9 | mean | `none` | 0 | 0.34 | 0.95 | No |
+| 6 | 35 | kth | `pca_density` | 0.65 | 0.5 | 1.2 | Yes |
+| 7 | 35 | kth | `none` | 0 | 0.19 | 0.95 | No |
+| 8 | 35 | kth | `pca_density` | 1 | 0.34 | 1.2 | Yes |
 | 9 | 35 | kth | `pca_density` | 1 | 0.5 | 1.2 | Yes |
-| 10 | 3 | kth | `pca_and_residual` | 0.35 | 0.34 | 1.2 | Yes |
-| 11 | 21 | kth | `none` | 0 | 0.5 | 1.2 | No |
-| 12 | 3 | mean | `pca_density` | 0.35 | 0.5 | 1.2 | Yes |
+| 10 | 9 | kth | `pca_and_residual` | 0.35 | 0.34 | 1.2 | Yes |
+| 11 | 35 | kth | `none` | 0 | 0.5 | 1.2 | No |
+| 12 | 3 | kth | `pca_density` | 0.35 | 0.5 | 1.2 | Yes |
 
 ### 6.2 Stage 2 — Multinomial Logistic Regression
 
 - Search the 36 combinations of `C ∈ {0.01, 0.1, 1, 10}`, penalty in `{L2, L1, Elastic Net}` and class weighting proportional to `n_class^-a` for `a ∈ {0, 0.5, 1}`. Use `l1_ratio = 0.5` for Elastic Net and normalize training weights to mean one in each fit.
 - Fit the LR scaler and classifier separately on every subject-grouped fold using all 11 known classes. Require the optimization residual to be at most `3e-5` in all three folds. Choose the highest pooled known OOF Macro-F1 among eligible configurations. Break ties by smaller `C`, then smaller weight exponent, then L2, L1 and Elastic Net in that order. Refit the selected pipeline on all known Train rows. Use seed 42 throughout.
+- Train the weighted softmax models with the custom batched full-gradient accelerated proximal-gradient solver implemented in PyTorch (CPU or CUDA). It uses L1 soft-thresholding, L2 gradient regularization, acceleration and backtracking; the intercept is not regularized. The convergence tolerance and maximum iterations are read from `pooled_knn_stage2_lr`. Check the final refit against the same tolerance and fail if it does not converge. Exact ties in OOF Macro-F1 are resolved by the configured grid order. Store the fitted coefficients and intercept in a scikit-learn `LogisticRegression` inference pipeline; its `solver` field is not the actual training solver.
 - Freeze the detector, thresholds, and LR before reading Test. Pass a window's original 561 features to the fitted LR pipeline only when the single pooled kNN score is at or below the threshold. Record exactly one Route B prediction for each Test row at each calibration target.
 
 ### 6.3 Run and audit
 
-- Use `configs/project.yaml` and run `src/clustering/route_b_pooled_knn_lr_best.ipynb` top to bottom in `ece4450j`.
+- Use `configs/project.yaml` and run `src/clustering/route_b_pooled_knn_lr_best.ipynb` top to bottom in `ece4450j`. The Notebook locates the repository by searching parent directories for that YAML and `data/raw/HAPT/Train/`.
+- In addition to the shared configuration, the Notebook requires `pooled_knn` keys `compute_threads`, `lda_shrinkage`, `pca_components`, `quantile_method`, and `loco_settings` (integer keys 1–12; each setting has `k`, `aggregation`, `auxiliary`, `auxiliary_weight`, `rescue_strength`, `support_cutoff`, `neighbor_agreement`). It also requires `pooled_knn_stage2_lr` keys `C_grid`, `inverse_frequency_exponents`, `penalty_grid`, `elasticnet_l1_ratio`, `convergence_tolerance`, and `max_iterations`. Keep the tested YAML with the project; the uploaded Notebook does not embed all of its input values.
+- If changing only the figure style, rerun the plotting block of cell 14 after its required tables and arrays are available. This does not require retraining. Use the SVG/Times New Roman export convention below for the revised plots.
 - Audit that the fit and validation subjects are disjoint and that the withheld class is excluded from all fitting and calibration. Compare the fold rows with the preprocessed 3-fold files when available.
 - Inspect per-class Recall, the basic-versus-transition breakdown, and at least two representative errors when available. Attribute end-to-end fitting and prediction time to one LOCO at a time. Prediction timing includes the gate plus LR on accepted windows.
 
@@ -379,9 +397,16 @@ results/clustering/
 ├── confusion_matrix.csv
 ├── activity_recall_summary.csv
 ├── activity_group_metrics.csv
+├── stage1_known_acceptance_by_activity.csv
+├── primary_confusion_matrix_counts.csv
+├── primary_confusion_matrix_row_percent.csv
 ├── unknown_error_analysis.csv
 ├── representative_errors.csv
+├── gate_k_aggregation_proxy_scores.csv
+├── gate_k_aggregation_ranking.csv
+├── experiment_protocol.json
 ├── gate_selected_configs.csv
+├── knn_config.json
 ├── thresholds.json
 ├── lr_candidate_grid.csv
 ├── lr_selection.csv
@@ -397,7 +422,21 @@ results/clustering/
     └── lr/                          # one LR pipeline per LOCO, 12 joblib files
 ```
 
-Save the threshold trade-off and primary confusion-matrix figures under `figures/`. Report the metrics from Section 9. Historical experiments belong outside this run's output directory.
+The supplied Notebook currently exports `figures/route_b_pooled_knn_lr_confusion_95.png` and `figures/route_b_pooled_knn_lr_thresholds.png`. For the requested figure-only revision, use Times New Roman and save the following SVG files instead (cell 1: global style; cell 14: plotting/export):
+
+```text
+figures/
+├── route_b_pooled_knn_lr_confusion_95.svg
+└── route_b_pooled_knn_lr_thresholds.svg
+```
+
+Use vector cells (`pcolormesh` with `rasterized=False`) rather than `imshow` for the heatmap and disable rasterization for the colorbar. Convert text to SVG paths for portable font appearance, or retain text when downstream editing is needed and the font is installed. This changes presentation only, not predictions or metrics. The original PNG paths remain valid for unmodified historical runs.
+
+The primary confusion matrix pools window/run counts across all 12 LOCO evaluations at the 95% target; its cell labels are counts and its colors are row-normalized percentages. The threshold plot uses the mean actual Known Acceptance Rate and Unknown Recall at each target, equally weighting the 12 LOCO runs. `stage1_known_acceptance_by_activity.csv` instead pools counts for an activity across the 11 runs where it is known; `activity_recall_summary.csv` averages end-to-end per-class recall over those runs. The activity-group analysis weights the six withheld classes in each group equally.
+
+Report the metrics from Section 9. Training time includes proxy gate selection, calibration/refit and LR selection/refit; shared proxy-pair selection time is split equally between the two LOCO directions. The detector is scored once per LOCO on Test and its scoring time is included in prediction time at each threshold. Historical experiments belong outside this run's output directory.
+
+**Current integration gaps:** The supplied `loco_metrics.csv` writer omits `known_frr` and `unknown_far` from the shared schema. Derive them as `1 - known_acceptance_rate` and `1 - unknown_recall` before cross-route integration, or add these two columns before the CSV write in cell 13. The generated `method_notes.md` currently names `route_b_pooled_knn_lr.ipynb`; correct that string in cell 15 to `route_b_pooled_knn_lr_best.ipynb`. These are documentation/output fixes, not changes to the model.
 
 ---
 
@@ -587,7 +626,8 @@ open-set-har/
 ├── data/
 │   ├── raw/
 │   │   └── HAPT/                 # downloaded data; do not commit
-│   └── processed/                # optional cached data; do not commit
+│   ├── processed/                # optional cached data; do not commit
+│   └── preprocessed/3-fold/       # optional Route B fold audit files; do not commit
 ├── src/
 │   ├── common/
 │   │   ├── load_data.py
@@ -600,8 +640,7 @@ open-set-har/
 │   ├── logistic_regression/
 │   │   └── run_loco.py
 │   ├── clustering/               # pooled kNN gate and multinomial LR
-│   │   ├── pooled_knn_gate.py
-│   │   └── route_b_pooled_knn_lr_best.ipynb
+│   │   └── route_b_pooled_knn_lr_best.ipynb  # includes gate and LR functions
 │   ├── one_class_svm/
 │   │   └── run_loco.py
 │   └── analysis/
@@ -680,7 +719,7 @@ was_rejected
 unknown_class_id
 ```
 
-The exact column names may be extended, but do not use different meanings or incompatible names across methods.
+The exact column names may be extended, but do not use different meanings or incompatible names across methods. Route B also saves `test_row_index` (zero-based official Test row) and `unknown_class_name`. For the supplied Route B Notebook, derive the missing `known_frr` and `unknown_far` columns before aggregation as described in Section 6.4; the shared schema itself is unchanged.
 
 ---
 
@@ -923,6 +962,7 @@ pandas
 scikit-learn
 scipy
 matplotlib
+matplotlib-inline
 seaborn
 joblib
 jupyter
@@ -972,7 +1012,7 @@ If the team uses notebooks instead of command-line scripts, provide the exact no
 - [ ] The final figures can be regenerated.
 - [ ] The random seed and all important settings are saved.
 - [ ] Reported numbers match the saved CSV files.
-- [ ] No final test result was used to choose a method, hyperparameter, or threshold.
+- [ ] No new method, hyperparameter, or threshold was selected using Test during the documented rerun. Disclose prior Test inspection for Route B and report its reused-split results as exploratory.
 
 ---
 
@@ -980,7 +1020,7 @@ If the team uses notebooks instead of command-line scripts, provide the exact no
 
 - **Do not confuse open-set recognition with ordinary 12-class classification.** In each LOCO run, the model is trained on 11 classes and must reject the withheld class.
 - **Do not train on the withheld class.** Remove it from every training and validation fold in that LOCO run.
-- **Do not use the final test set to select thresholds.** Thresholds come from known out-of-fold validation samples from the 21 training subjects.
+- **Do not use the final test set to select thresholds.** Thresholds come from known out-of-fold validation samples from the 21 training subjects. Route B uses Train-only proxy unknowns for neighbor selection, but earlier development inspected official Test; a clean rerun on that split is not an independent confirmatory evaluation.
 - **Do not randomly split overlapping windows.** Keep the official subject-independent split.
 - **Audit pooled neighborhood coverage.** Rare transitions can have sparse reference support. Check their known acceptance by activity and report overlap between similar movements.
 - **Do not compare raw One-Class SVM decision scores without normalization.** Scores from different class-specific models may have different scales.

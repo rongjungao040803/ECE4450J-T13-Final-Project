@@ -1,0 +1,153 @@
+
+LOCO 01
+  Fold 1
+  Fold 2
+  Fold 3
+  Final model
+  Target=0.90 agreement=1.000000 score_error=4.659e-07
+  Target=0.95 agreement=1.000000 score_error=4.659e-07
+  Target=0.98 agreement=1.000000 score_error=4.659e-07
+
+LOCO 02
+  Fold 1
+  Fold 2
+  Fold 3
+  Final model
+  Target=0.90 agreement=1.000000 score_error=5.591e-07
+  Target=0.95 agreement=1.000000 score_error=5.591e-07
+  Target=0.98 agreement=1.000000 score_error=5.591e-07
+
+LOCO 03
+  Fold 1
+  Fold 2
+  Fold 3
+  Final model
+  Target=0.90 agreement=1.000000 score_error=7.151e-07
+  Target=0.95 agreement=1.000000 score_error=7.151e-07
+  Target=0.98 agreement=1.000000 score_error=7.151e-07
+
+LOCO 04
+  Fold 1
+  Fold 2
+  Fold 3
+  Final model
+  Target=0.90 agreement=1.000000 score_error=6.755e-07
+  Target=0.95 agreement=1.000000 score_error=6.755e-07
+  Target=0.98 agreement=1.000000 score_error=6.755e-07
+
+LOCO 05
+  Fold 1
+  Fold 2
+  Fold 3
+  Final model
+  Target=0.90 agreement=1.000000 score_error=4.643e-07
+  Target=0.95 agreement=1.000000 score_error=4.643e-07
+  Target=0.98 agreement=1.000000 score_error=4.643e-07
+
+LOCO 06
+  Fold 1
+  Fold 2
+  Fold 3
+  Final model
+  Target=0.90 agreement=1.000000 score_error=5.212e-07
+  Target=0.95 agreement=1.000000 score_error=5.212e-07
+  Target=0.98 agreement=1.000000 score_error=5.212e-07
+
+LOCO 07
+  Fold 1
+  Fold 2
+  Fold 3
+  Final model
+  Target=0.90 agreement=1.000000 score_error=4.365e-07
+  Target=0.95 agreement=1.000000 score_error=4.365e-07
+  Target=0.98 agreement=1.000000 score_error=4.365e-07
+
+LOCO 08
+  Fold 1
+  Fold 2
+  Fold 3
+  Final model
+  Target=0.90 agreement=1.000000 score_error=5.955e-07
+  Target=0.95 agreement=1.000000 score_error=5.955e-07
+  Target=0.98 agreement=1.000000 score_error=5.955e-07
+
+LOCO 09
+  Fold 1
+  Fold 2
+  Fold 3
+  Final model
+  Target=0.90 agreement=1.000000 score_error=7.100e-07
+  Target=0.95 agreement=1.000000 score_error=7.100e-07
+  Target=0.98 agreement=1.000000 score_error=7.100e-07
+
+LOCO 10
+  Fold 1
+  Fold 2
+  Fold 3
+  Final model
+  Target=0.90 agreement=1.000000 score_error=5.609e-07
+  Target=0.95 agreement=1.000000 score_error=5.609e-07
+  Target=0.98 agreement=1.000000 score_error=5.609e-07
+
+LOCO 11
+  Fold 1
+  Fold 2
+  Fold 3
+  Final model
+  Target=0.90 agreement=1.000000 score_error=4.191e-07
+  Target=0.95 agreement=1.000000 score_error=4.191e-07
+  Target=0.98 agreement=1.000000 score_error=4.191e-07
+
+LOCO 12
+  Fold 1
+  Fold 2
+  Fold 3
+  Final model
+  Target=0.90 agreement=1.000000 score_error=6.696e-07
+  Target=0.95 agreement=1.000000 score_error=6.696e-07
+  Target=0.98 agreement=1.000000 score_error=6.696e-07
+
+REPRODUCTION SUMMARY
+ unknown_class  target  original_threshold  reconstructed_threshold  threshold_abs_difference  max_score_abs_difference  rejection_agreement
+             1    0.90            1.088070                 1.088070              1.072996e-08              4.658702e-07                  1.0
+             1    0.95            1.533954                 1.533954              1.216216e-07              4.658702e-07                  1.0
+             1    0.98            2.156258                 2.156258              2.510678e-08              4.658702e-07                  1.0
+             2    0.90            1.094927                 1.094927              1.316855e-08              5.591329e-07                  1.0
+             2    0.95            1.590171                 1.590171              1.317485e-07              5.591329e-07                  1.0
+             2    0.98            2.488182                 2.488182              1.302955e-07              5.591329e-07                  1.0
+             3    0.90            1.125680                 1.125680              8.249417e-08              7.150539e-07                  1.0
+             3    0.95            1.643727                 1.643727              1.262308e-07              7.150539e-07                  1.0
+             3    0.98            2.706060                 2.706060              2.019262e-07              7.150539e-07                  1.0
+             4    0.90            1.102601                 1.102601              4.920358e-08              6.754657e-07                  1.0
+             4    0.95            1.609566                 1.609566              7.116005e-08              6.754657e-07                  1.0
+             4    0.98            2.445773                 2.445773              3.112128e-08              6.754657e-07                  1.0
+             5    0.90            1.052818                 1.052818              3.035772e-08              4.643210e-07                  1.0
+             5    0.95            1.576762                 1.576762              1.495735e-07              4.643210e-07                  1.0
+             5    0.98            2.655321                 2.655321              1.717292e-07              4.643210e-07                  1.0
+             6    0.90            1.042924                 1.042924              3.664982e-08              5.211837e-07                  1.0
+             6    0.95            1.578450                 1.578450              1.792147e-08              5.211837e-07                  1.0
+             6    0.98            2.385201                 2.385201              4.363523e-08              5.211837e-07                  1.0
+             7    0.90            1.049415                 1.049415              1.846741e-08              4.365248e-07                  1.0
+             7    0.95            1.571204                 1.571204              1.439401e-07              4.365248e-07                  1.0
+             7    0.98            2.418085                 2.418085              1.013839e-07              4.365248e-07                  1.0
+             8    0.90            1.061991                 1.061991              1.051002e-08              5.955431e-07                  1.0
+             8    0.95            1.611325                 1.611325              7.548871e-08              5.955431e-07                  1.0
+             8    0.98            2.487079                 2.487079              5.955082e-08              5.955431e-07                  1.0
+             9    0.90            1.058096                 1.058096              1.827790e-08              7.100201e-07                  1.0
+             9    0.95            1.567155                 1.567155              1.965932e-08              7.100201e-07                  1.0
+             9    0.98            2.429378                 2.429378              1.303472e-07              7.100201e-07                  1.0
+            10    0.90            1.012680                 1.012680              2.887646e-08              5.608858e-07                  1.0
+            10    0.95            1.427166                 1.427166              4.422388e-08              5.608858e-07                  1.0
+            10    0.98            2.254969                 2.254969              1.202813e-07              5.608858e-07                  1.0
+            11    0.90            1.017371                 1.017371              2.007307e-08              4.190813e-07                  1.0
+            11    0.95            1.457749                 1.457749              3.408056e-08              4.190813e-07                  1.0
+            11    0.98            2.265102                 2.265102              4.469120e-08              4.190813e-07                  1.0
+            12    0.90            1.063899                 1.063899              5.762869e-08              6.696228e-07                  1.0
+            12    0.95            1.597493                 1.597493              5.848247e-08              6.696228e-07                  1.0
+            12    0.98            2.470370                 2.470370              4.329900e-08              6.696228e-07                  1.0
+
+Minimum rejection agreement: 1.0
+Maximum threshold difference: 2.019262335117844e-07
+Maximum score difference: 7.150539280686985e-07
+Elapsed seconds: 20.76
+OCSVM REPRODUCTION: PASS

@@ -1,0 +1,18 @@
+{
+  "models_sha256": {
+    "unknown_01.joblib": "1b1accdc37b3d4f3ce927dab1c2c521e91bda8bf401f4a5ac2bd715d98d80db2",
+    "unknown_02.joblib": "f16ab9722558108010f912a523c0b57de2cf985e62a0387e82f3ed49f9594e8c",
+    "unknown_03.joblib": "70b340a24f01c736dfa612789b0d6e75f64606ccde7b600c26916794db515cfe",
+    "unknown_04.joblib": "b2783c0199a7bf444dbc23928cf5ba5e20b8df8f4385446b8a5b87bbc487c51b",
+    "unknown_05.joblib": "5c8c3bbb0fa76e7b0621e4c79a04ad07ce36b51c2f757c5059de81b2aec3feb6",
+    "unknown_06.joblib": "b4d417b96f85641dd08b74274ab71d65a165ca29d16aadb942188119cbaad3fc",
+    "unknown_07.joblib": "82bf5b0826d9a250c9ca1612f450eda13147f8c5814ad52b6f61a334cbe0920f",
+    "unknown_08.joblib": "4f3c34d2d55e25131e961b28e5720253f3c8902f28ba4c19446d4e5a8fc887fb",
+    "unknown_09.joblib": "2be7d74f19fc2bede7fc5f5d26f4e6fbe97e852b472976f961d93ff5b732b101",
+    "unknown_10.joblib": "2874f13492eae480403679f20bbeb8c1b94786d00d1be3a0519a01665e86bc49",
+    "unknown_11.joblib": "6de47c0178e21d8a53df3d2e7ee014d88156ef40cc5d1a4836672450c5b6bc08",
+    "unknown_12.joblib": "ae309568e741f5c03a14ce1af21677f0beb6ca588fa5694e718a374b7d9cb66e"
+  },
+  "registration_sha256": "ce500a870333ec330d9c8d844c96c0a53d1555098231b1254ad22d95bde2563f",
+  "selections_sha256": "c43a000b0bd68b1e359d188a4716f31fb97347d38253d22a18a0f767caf7473c"
+}

@@ -1,0 +1,303 @@
+
+LOCO 01
+  Fold 1: C=0.1, train=4260, val=2281
+  Fold 2: C=0.1, train=4385, val=2156
+  Fold 3: C=0.1, train=4437, val=2104
+  Fitting final model
+  msp          global              KA=94.37% UR=13.91% F1=0.7452
+  msp          class_conditional   KA=94.82% UR=21.77% F1=0.7632
+  msp          regularized         KA=94.64% UR=19.56% F1=0.7599
+  entropy      global              KA=94.64% UR=8.47% F1=0.7293
+  entropy      class_conditional   KA=95.16% UR=17.94% F1=0.7636
+  entropy      regularized         KA=95.12% UR=16.73% F1=0.7603
+  margin       global              KA=94.52% UR=14.92% F1=0.7437
+  margin       class_conditional   KA=94.71% UR=22.58% F1=0.7574
+  margin       regularized         KA=94.64% UR=20.97% F1=0.7596
+  energy       global              KA=95.95% UR=3.63% F1=0.7227
+  energy       class_conditional   KA=95.69% UR=2.82% F1=0.7353
+  energy       regularized         KA=95.76% UR=2.22% F1=0.7412
+  mahalanobis  global              KA=97.04% UR=6.85% F1=0.7382
+  mahalanobis  class_conditional   KA=96.17% UR=2.22% F1=0.7347
+  mahalanobis  regularized         KA=96.17% UR=2.82% F1=0.7384
+
+LOCO 02
+  Fold 1: C=0.1, train=4448, val=2246
+  Fold 2: C=0.1, train=4418, val=2276
+  Fold 3: C=0.1, train=4522, val=2172
+  Fitting final model
+  msp          global              KA=95.28% UR=39.92% F1=0.7750
+  msp          class_conditional   KA=96.14% UR=52.44% F1=0.7965
+  msp          regularized         KA=95.76% UR=50.32% F1=0.7875
+  entropy      global              KA=95.06% UR=56.05% F1=0.7909
+  entropy      class_conditional   KA=95.91% UR=60.72% F1=0.8011
+  entropy      regularized         KA=95.84% UR=60.72% F1=0.8074
+  margin       global              KA=95.35% UR=35.03% F1=0.7669
+  margin       class_conditional   KA=95.76% UR=46.07% F1=0.7808
+  margin       regularized         KA=95.69% UR=44.16% F1=0.7775
+  energy       global              KA=95.80% UR=57.75% F1=0.7686
+  energy       class_conditional   KA=95.28% UR=50.11% F1=0.7708
+  energy       regularized         KA=95.35% UR=52.65% F1=0.7851
+  mahalanobis  global              KA=97.77% UR=0.21% F1=0.7069
+  mahalanobis  class_conditional   KA=96.17% UR=0.00% F1=0.7070
+  mahalanobis  regularized         KA=96.40% UR=0.00% F1=0.7126
+
+LOCO 03
+  Fold 1: C=0.1, train=4594, val=2186
+  Fold 2: C=0.1, train=4463, val=2317
+  Fold 3: C=0.1, train=4503, val=2277
+  Fitting final model
+  msp          global              KA=94.64% UR=9.29% F1=0.7496
+  msp          class_conditional   KA=94.27% UR=27.62% F1=0.7819
+  msp          regularized         KA=94.02% UR=23.81% F1=0.7713
+  entropy      global              KA=94.53% UR=6.67% F1=0.7444
+  entropy      class_conditional   KA=94.68% UR=22.38% F1=0.7753
+  entropy      regularized         KA=94.53% UR=20.24% F1=0.7677
+  margin       global              KA=94.35% UR=10.24% F1=0.7512
+  margin       class_conditional   KA=94.27% UR=29.05% F1=0.7828
+  margin       regularized         KA=94.13% UR=26.43% F1=0.7725
+  energy       global              KA=96.39% UR=2.62% F1=0.7149
+  energy       class_conditional   KA=96.72% UR=1.19% F1=0.7444
+  energy       regularized         KA=96.83% UR=0.95% F1=0.7367
+  mahalanobis  global              KA=98.10% UR=34.29% F1=0.7779
+  mahalanobis  class_conditional   KA=96.32% UR=25.71% F1=0.7656
+  mahalanobis  regularized         KA=96.68% UR=27.86% F1=0.7733
+
+LOCO 04
+  Fold 1: C=1.0, train=4358, val=2116
+  Fold 2: C=1.0, train=4293, val=2181
+  Fold 3: C=1.0, train=4297, val=2177
+  Fitting final model
+  msp          global              KA=94.61% UR=3.35% F1=0.7363
+  msp          class_conditional   KA=95.06% UR=31.30% F1=0.7783
+  msp          regularized         KA=94.72% UR=18.90% F1=0.7603
+  entropy      global              KA=94.39% UR=3.35% F1=0.7322
+  entropy      class_conditional   KA=94.80% UR=33.07% F1=0.7890
+  entropy      regularized         KA=94.57% UR=20.28% F1=0.7665
+  margin       global              KA=94.84% UR=3.35% F1=0.7363
+  margin       class_conditional   KA=94.88% UR=32.68% F1=0.7765
+  margin       regularized         KA=94.88% UR=18.70% F1=0.7555
+  energy       global              KA=95.63% UR=1.97% F1=0.7449
+  energy       class_conditional   KA=96.23% UR=4.92% F1=0.7474
+  energy       regularized         KA=96.16% UR=4.13% F1=0.7520
+  mahalanobis  global              KA=98.27% UR=0.79% F1=0.7366
+  mahalanobis  class_conditional   KA=97.06% UR=7.28% F1=0.7474
+  mahalanobis  regularized         KA=97.40% UR=5.71% F1=0.7480
+
+LOCO 05
+  Fold 1: C=1.0, train=4187, val=2157
+  Fold 2: C=1.0, train=4165, val=2179
+  Fold 3: C=1.0, train=4336, val=2008
+  Fitting final model
+  msp          global              KA=94.90% UR=1.44% F1=0.7349
+  msp          class_conditional   KA=96.43% UR=1.26% F1=0.7427
+  msp          regularized         KA=95.86% UR=1.62% F1=0.7382
+  entropy      global              KA=94.82% UR=1.44% F1=0.7365
+  entropy      class_conditional   KA=96.58% UR=1.80% F1=0.7491
+  entropy      regularized         KA=96.16% UR=1.80% F1=0.7444
+  margin       global              KA=95.09% UR=1.44% F1=0.7334
+  margin       class_conditional   KA=96.55% UR=1.44% F1=0.7390
+  margin       regularized         KA=95.86% UR=1.62% F1=0.7377
+  energy       global              KA=96.85% UR=2.88% F1=0.7518
+  energy       class_conditional   KA=96.89% UR=9.89% F1=0.7552
+  energy       regularized         KA=96.85% UR=9.53% F1=0.7636
+  mahalanobis  global              KA=98.77% UR=0.00% F1=0.7379
+  mahalanobis  class_conditional   KA=96.82% UR=5.22% F1=0.7385
+  mahalanobis  regularized         KA=97.12% UR=4.14% F1=0.7403
+
+LOCO 06
+  Fold 1: C=1.0, train=4130, val=2224
+  Fold 2: C=1.0, train=4373, val=1981
+  Fold 3: C=1.0, train=4205, val=2149
+  Fitting final model
+  msp          global              KA=94.42% UR=7.34% F1=0.7019
+  msp          class_conditional   KA=94.69% UR=5.32% F1=0.7021
+  msp          regularized         KA=94.69% UR=6.79% F1=0.7043
+  entropy      global              KA=94.54% UR=8.62% F1=0.7105
+  entropy      class_conditional   KA=94.65% UR=5.87% F1=0.7061
+  entropy      regularized         KA=94.61% UR=7.16% F1=0.7129
+  margin       global              KA=94.80% UR=7.34% F1=0.7043
+  margin       class_conditional   KA=94.96% UR=4.77% F1=0.6941
+  margin       regularized         KA=94.92% UR=6.24% F1=0.7016
+  energy       global              KA=95.30% UR=0.00% F1=0.6923
+  energy       class_conditional   KA=95.30% UR=5.14% F1=0.7104
+  energy       regularized         KA=95.57% UR=1.10% F1=0.6971
+  mahalanobis  global              KA=98.28% UR=58.17% F1=0.7881
+  mahalanobis  class_conditional   KA=96.90% UR=97.80% F1=0.8211
+  mahalanobis  regularized         KA=97.06% UR=99.82% F1=0.8315
+
+LOCO 07
+  Fold 1: C=0.01, train=5031, val=2689
+  Fold 2: C=0.01, train=5132, val=2588
+  Fold 3: C=0.01, train=5277, val=2443
+  Fitting final model
+  msp          global              KA=94.84% UR=56.52% F1=0.7891
+  msp          class_conditional   KA=94.97% UR=47.83% F1=0.7987
+  msp          regularized         KA=95.16% UR=52.17% F1=0.7979
+  entropy      global              KA=94.55% UR=82.61% F1=0.7886
+  entropy      class_conditional   KA=95.54% UR=56.52% F1=0.7956
+  entropy      regularized         KA=95.64% UR=69.57% F1=0.8014
+  margin       global              KA=94.93% UR=47.83% F1=0.7874
+  margin       class_conditional   KA=95.38% UR=30.43% F1=0.7952
+  margin       regularized         KA=95.29% UR=39.13% F1=0.7926
+  energy       global              KA=95.60% UR=73.91% F1=0.7821
+  energy       class_conditional   KA=96.62% UR=30.43% F1=0.7842
+  energy       regularized         KA=96.50% UR=34.78% F1=0.7832
+  mahalanobis  global              KA=98.09% UR=8.70% F1=0.7687
+  mahalanobis  class_conditional   KA=96.72% UR=21.74% F1=0.7815
+  mahalanobis  regularized         KA=96.81% UR=17.39% F1=0.7791
+
+LOCO 08
+  Fold 1: C=0.1, train=5177, val=2567
+  Fold 2: C=0.1, train=5210, val=2534
+  Fold 3: C=0.1, train=5101, val=2643
+  Fitting final model
+  msp          global              KA=94.04% UR=30.00% F1=0.7566
+  msp          class_conditional   KA=94.61% UR=10.00% F1=0.7604
+  msp          regularized         KA=94.35% UR=30.00% F1=0.7606
+  entropy      global              KA=93.75% UR=40.00% F1=0.7559
+  entropy      class_conditional   KA=94.13% UR=20.00% F1=0.7613
+  entropy      regularized         KA=94.26% UR=40.00% F1=0.7653
+  margin       global              KA=94.54% UR=30.00% F1=0.7565
+  margin       class_conditional   KA=94.80% UR=20.00% F1=0.7549
+  margin       regularized         KA=94.73% UR=20.00% F1=0.7575
+  energy       global              KA=93.78% UR=20.00% F1=0.7363
+  energy       class_conditional   KA=95.24% UR=10.00% F1=0.7537
+  energy       regularized         KA=95.24% UR=10.00% F1=0.7549
+  mahalanobis  global              KA=97.78% UR=30.00% F1=0.7511
+  mahalanobis  class_conditional   KA=96.26% UR=70.00% F1=0.7608
+  mahalanobis  regularized         KA=96.61% UR=50.00% F1=0.7612
+
+LOCO 09
+  Fold 1: C=1.0, train=5011, val=2681
+  Fold 2: C=1.0, train=5108, val=2584
+  Fold 3: C=1.0, train=5265, val=2427
+  Fitting final model
+  msp          global              KA=94.98% UR=6.25% F1=0.7952
+  msp          class_conditional   KA=95.56% UR=3.12% F1=0.7986
+  msp          regularized         KA=95.69% UR=3.12% F1=0.7935
+  entropy      global              KA=94.89% UR=6.25% F1=0.7924
+  entropy      class_conditional   KA=95.18% UR=6.25% F1=0.8075
+  entropy      regularized         KA=95.18% UR=6.25% F1=0.8012
+  margin       global              KA=95.24% UR=3.12% F1=0.7881
+  margin       class_conditional   KA=95.53% UR=3.12% F1=0.7956
+  margin       regularized         KA=95.65% UR=3.12% F1=0.7890
+  energy       global              KA=95.56% UR=3.12% F1=0.8010
+  energy       class_conditional   KA=95.53% UR=0.00% F1=0.8042
+  energy       regularized         KA=95.72% UR=0.00% F1=0.8042
+  mahalanobis  global              KA=98.27% UR=18.75% F1=0.7967
+  mahalanobis  class_conditional   KA=96.58% UR=6.25% F1=0.7933
+  mahalanobis  regularized         KA=96.71% UR=15.62% F1=0.7956
+
+LOCO 10
+  Fold 1: C=1.0, train=5109, val=2598
+  Fold 2: C=1.0, train=5093, val=2614
+  Fold 3: C=1.0, train=5212, val=2495
+  Fitting final model
+  msp          global              KA=95.19% UR=0.00% F1=0.7841
+  msp          class_conditional   KA=95.38% UR=0.00% F1=0.7821
+  msp          regularized         KA=95.44% UR=0.00% F1=0.7837
+  entropy      global              KA=94.68% UR=4.00% F1=0.7827
+  entropy      class_conditional   KA=95.28% UR=0.00% F1=0.7845
+  entropy      regularized         KA=95.35% UR=0.00% F1=0.7860
+  margin       global              KA=95.31% UR=0.00% F1=0.7856
+  margin       class_conditional   KA=95.41% UR=0.00% F1=0.7808
+  margin       regularized         KA=95.44% UR=0.00% F1=0.7872
+  energy       global              KA=95.57% UR=0.00% F1=0.7759
+  energy       class_conditional   KA=95.66% UR=0.00% F1=0.7839
+  energy       regularized         KA=95.70% UR=0.00% F1=0.7873
+  mahalanobis  global              KA=98.15% UR=24.00% F1=0.7811
+  mahalanobis  class_conditional   KA=96.56% UR=0.00% F1=0.7701
+  mahalanobis  regularized         KA=96.72% UR=8.00% F1=0.7747
+
+LOCO 11
+  Fold 1: C=0.1, train=5088, val=2589
+  Fold 2: C=0.1, train=5192, val=2485
+  Fold 3: C=0.1, train=5074, val=2603
+  Fitting final model
+  msp          global              KA=94.96% UR=22.45% F1=0.7955
+  msp          class_conditional   KA=95.28% UR=24.49% F1=0.7947
+  msp          regularized         KA=95.18% UR=24.49% F1=0.8006
+  entropy      global              KA=94.38% UR=26.53% F1=0.7863
+  entropy      class_conditional   KA=94.73% UR=14.29% F1=0.7809
+  entropy      regularized         KA=94.73% UR=24.49% F1=0.7932
+  margin       global              KA=95.31% UR=20.41% F1=0.7933
+  margin       class_conditional   KA=95.41% UR=22.45% F1=0.7924
+  margin       regularized         KA=95.44% UR=20.41% F1=0.7941
+  energy       global              KA=94.57% UR=22.45% F1=0.7714
+  energy       class_conditional   KA=95.60% UR=14.29% F1=0.7751
+  energy       regularized         KA=95.53% UR=18.37% F1=0.7811
+  mahalanobis  global              KA=97.98% UR=24.49% F1=0.7776
+  mahalanobis  class_conditional   KA=96.56% UR=12.24% F1=0.7755
+  mahalanobis  regularized         KA=96.72% UR=16.33% F1=0.7721
+
+LOCO 12
+  Fold 1: C=0.1, train=4999, val=2711
+  Fold 2: C=0.1, train=5261, val=2449
+  Fold 3: C=0.1, train=5160, val=2550
+  Fitting final model
+  msp          global              KA=94.48% UR=7.41% F1=0.7808
+  msp          class_conditional   KA=94.83% UR=11.11% F1=0.7883
+  msp          regularized         KA=94.67% UR=11.11% F1=0.7877
+  entropy      global              KA=93.97% UR=7.41% F1=0.7755
+  entropy      class_conditional   KA=94.83% UR=7.41% F1=0.7890
+  entropy      regularized         KA=94.58% UR=11.11% F1=0.7906
+  margin       global              KA=94.58% UR=7.41% F1=0.7792
+  margin       class_conditional   KA=94.80% UR=11.11% F1=0.7838
+  margin       regularized         KA=94.58% UR=7.41% F1=0.7834
+  energy       global              KA=94.64% UR=3.70% F1=0.7660
+  energy       class_conditional   KA=95.60% UR=3.70% F1=0.7886
+  energy       regularized         KA=95.47% UR=3.70% F1=0.7919
+  mahalanobis  global              KA=98.02% UR=29.63% F1=0.7934
+  mahalanobis  class_conditional   KA=96.65% UR=18.52% F1=0.7810
+  mahalanobis  regularized         KA=96.87% UR=25.93% F1=0.7895
+
+==========================================================================================
+PART A REPRODUCTION
+==========================================================================================
+Minimum prediction agreement: 1.0
+Maximum threshold difference: 0.0
+Maximum novelty score difference: 9.996344030316351e-17
+
+==========================================================================================
+E2: GLOBAL CALIBRATION RESULTS
+==========================================================================================
+      score calibration  target  oof_acceptance  known_acceptance  unknown_recall  known_macro_f1  known_only_macro_f1  open_macro_f1  auroc
+     energy      global    0.90          0.8999            0.9050          0.2282          0.7778               0.8050         0.7220 0.5443
+     energy      global    0.95          0.9500            0.9547          0.1600          0.8121               0.8410         0.7523 0.5443
+     energy      global    0.98          0.9799            0.9852          0.0801          0.8329               0.8636         0.7696 0.5443
+    entropy      global    0.90          0.8999            0.9005          0.2761          0.7883               0.8129         0.7347 0.6359
+    entropy      global    0.95          0.9500            0.9452          0.2095          0.8189               0.8462         0.7604 0.6359
+    entropy      global    0.98          0.9799            0.9772          0.1659          0.8317               0.8604         0.7720 0.6359
+mahalanobis      global    0.90          0.8999            0.9363          0.4084          0.7817               0.8015         0.7336 0.8040
+mahalanobis      global    0.95          0.9500            0.9804          0.1966          0.8167               0.8422         0.7628 0.8040
+mahalanobis      global    0.98          0.9799            0.9957          0.0478          0.8225               0.8535         0.7597 0.8040
+     margin      global    0.90          0.8999            0.9006          0.2395          0.7915               0.8170         0.7370 0.6232
+     margin      global    0.95          0.9500            0.9491          0.1509          0.8202               0.8492         0.7605 0.6232
+     margin      global    0.98          0.9799            0.9786          0.0603          0.8276               0.8597         0.7634 0.6232
+        msp      global    0.90          0.8999            0.9001          0.2517          0.7902               0.8150         0.7361 0.6289
+        msp      global    0.95          0.9500            0.9473          0.1649          0.8215               0.8501         0.7620 0.6289
+        msp      global    0.98          0.9799            0.9767          0.1093          0.8300               0.8608         0.7677 0.6289
+
+==========================================================================================
+E3: ALL PRIMARY CONFIGURATIONS
+==========================================================================================
+      score       calibration  target  oof_acceptance  known_acceptance  unknown_recall  known_macro_f1  known_only_macro_f1  open_macro_f1  auroc
+    entropy class_conditional    0.95            0.95            0.9512          0.2052          0.8306               0.8591         0.7753 0.6223
+    entropy       regularized    0.95            0.95            0.9505          0.2320          0.8305               0.8576         0.7748 0.6278
+        msp class_conditional    0.95            0.95            0.9517          0.1969          0.8291               0.8580         0.7740 0.6773
+        msp       regularized    0.95            0.95            0.9502          0.2016          0.8266               0.8545         0.7705 0.6600
+     margin class_conditional    0.95            0.95            0.9520          0.1864          0.8246               0.8540         0.7694 0.6738
+mahalanobis       regularized    0.95            0.95            0.9677          0.2280          0.8229               0.8479         0.7680 0.7134
+     margin       regularized    0.95            0.95            0.9510          0.1735          0.8238               0.8526         0.7674 0.6614
+     energy       regularized    0.95            0.95            0.9589          0.1145          0.8260               0.8557         0.7649 0.5262
+mahalanobis class_conditional    0.95            0.95            0.9656          0.2225          0.8201               0.8462         0.7647 0.6454
+mahalanobis            global    0.95            0.95            0.9804          0.1966          0.8167               0.8422         0.7628 0.8040
+     energy class_conditional    0.95            0.95            0.9586          0.1104          0.8234               0.8541         0.7628 0.5141
+        msp            global    0.95            0.95            0.9473          0.1649          0.8215               0.8501         0.7620 0.6289
+     margin            global    0.95            0.95            0.9491          0.1509          0.8202               0.8492         0.7605 0.6232
+    entropy            global    0.95            0.95            0.9452          0.2095          0.8189               0.8462         0.7604 0.6359
+     energy            global    0.95            0.95            0.9547          0.1600          0.8121               0.8410         0.7523 0.5443
+
+Elapsed seconds: 515.63
+E2: COMPLETE
+E3: COMPLETE

@@ -1,0 +1,15 @@
+E10 METRIC HARMONIZATION: PASS
+E0 baseline parity: PASS (36 LOCO/target rows)
+E3 known-only parity: PASS
+Frozen E10 choices unchanged: PASS
+           detector  target  known_acceptance  known_macro_acceptance  unknown_recall  known_macro_f1  known_only_macro_f1  open_macro_f1  auroc  unknown_f1
+entropy_conditional    0.95            0.9506                  0.9259          0.2259          0.8315               0.8589         0.7763 0.6497      0.1694
+        pca_256_raw    0.95            0.9820                  0.9446          0.1947          0.8171               0.8429         0.7626 0.8075      0.1632
+            msp_raw    0.95            0.9473                  0.8838          0.1649          0.8215               0.8501         0.7620 0.6289      0.1072
+ ridge_add_0.50_raw    0.95            0.9814                  0.9364          0.2097          0.8151               0.8405         0.7613 0.8064      0.1686
+       e10_balanced    0.95            0.9599                  0.9357          0.1388          0.8224               0.8539         0.7610 0.5894      0.0857
+         e10_recall    0.95            0.9600                  0.9329          0.1530          0.8215               0.8529         0.7606 0.5941      0.0907
+        entropy_raw    0.95            0.9452                  0.8684          0.2095          0.8189               0.8462         0.7604 0.6359      0.1168
+        pca_128_raw    0.95            0.9774                  0.9043          0.2569          0.8016               0.8264         0.7498 0.8109      0.1801
+    knn_conditional    0.95            0.9757                  0.9016          0.2814          0.7886               0.8143         0.7386 0.8251      0.1886
+            knn_raw    0.95            0.9737                  0.7989          0.3935          0.7384               0.7592         0.6940 0.8607      0.2052

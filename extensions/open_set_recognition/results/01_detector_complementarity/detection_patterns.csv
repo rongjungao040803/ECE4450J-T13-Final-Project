@@ -1,0 +1,289 @@
+unknown_class,activity,target,A_reject,B_reject,C_reject,unknown_count,known_count
+1,Walking,0.9,0,0,0,341,2167
+1,Walking,0.9,0,0,1,11,120
+1,Walking,0.9,0,1,0,3,77
+1,Walking,0.9,0,1,1,1,29
+1,Walking,0.9,1,0,0,127,196
+1,Walking,0.9,1,0,1,10,7
+1,Walking,0.9,1,1,0,1,51
+1,Walking,0.9,1,1,1,2,19
+1,Walking,0.95,0,0,0,416,2384
+1,Walking,0.95,0,0,1,11,78
+1,Walking,0.95,0,1,0,0,39
+1,Walking,0.95,0,1,1,0,15
+1,Walking,0.95,1,0,0,67,117
+1,Walking,0.95,1,0,1,2,3
+1,Walking,0.95,1,1,0,0,20
+1,Walking,0.95,1,1,1,0,10
+1,Walking,0.98,0,0,0,470,2529
+1,Walking,0.98,0,0,1,5,39
+1,Walking,0.98,0,1,0,0,16
+1,Walking,0.98,0,1,1,0,6
+1,Walking,0.98,1,0,0,21,67
+1,Walking,0.98,1,0,1,0,3
+1,Walking,0.98,1,1,0,0,5
+1,Walking,0.98,1,1,1,0,1
+2,Walking Upstairs,0.9,0,0,0,136,2190
+2,Walking Upstairs,0.9,0,0,1,2,117
+2,Walking Upstairs,0.9,0,1,0,33,94
+2,Walking Upstairs,0.9,0,1,1,2,29
+2,Walking Upstairs,0.9,1,0,0,209,176
+2,Walking Upstairs,0.9,1,0,1,1,9
+2,Walking Upstairs,0.9,1,1,0,85,53
+2,Walking Upstairs,0.9,1,1,1,3,23
+2,Walking Upstairs,0.95,0,0,0,272,2411
+2,Walking Upstairs,0.95,0,0,1,1,88
+2,Walking Upstairs,0.95,0,1,0,10,54
+2,Walking Upstairs,0.95,0,1,1,0,11
+2,Walking Upstairs,0.95,1,0,0,179,104
+2,Walking Upstairs,0.95,1,0,1,0,4
+2,Walking Upstairs,0.95,1,1,0,8,11
+2,Walking Upstairs,0.95,1,1,1,1,8
+2,Walking Upstairs,0.98,0,0,0,357,2558
+2,Walking Upstairs,0.98,0,0,1,1,37
+2,Walking Upstairs,0.98,0,1,0,0,20
+2,Walking Upstairs,0.98,0,1,1,0,4
+2,Walking Upstairs,0.98,1,0,0,113,65
+2,Walking Upstairs,0.98,1,0,1,0,0
+2,Walking Upstairs,0.98,1,1,0,0,6
+2,Walking Upstairs,0.98,1,1,1,0,1
+3,Walking Downstairs,0.9,0,0,0,214,2204
+3,Walking Downstairs,0.9,0,0,1,75,121
+3,Walking Downstairs,0.9,0,1,0,3,108
+3,Walking Downstairs,0.9,0,1,1,26,17
+3,Walking Downstairs,0.9,1,0,0,81,187
+3,Walking Downstairs,0.9,1,0,1,16,10
+3,Walking Downstairs,0.9,1,1,0,0,80
+3,Walking Downstairs,0.9,1,1,1,5,15
+3,Walking Downstairs,0.95,0,0,0,304,2481
+3,Walking Downstairs,0.95,0,0,1,76,68
+3,Walking Downstairs,0.95,0,1,0,0,40
+3,Walking Downstairs,0.95,0,1,1,1,6
+3,Walking Downstairs,0.95,1,0,0,30,125
+3,Walking Downstairs,0.95,1,0,1,9,8
+3,Walking Downstairs,0.95,1,1,0,0,10
+3,Walking Downstairs,0.95,1,1,1,0,4
+3,Walking Downstairs,0.98,0,0,0,365,2626
+3,Walking Downstairs,0.98,0,0,1,41,22
+3,Walking Downstairs,0.98,0,1,0,0,17
+3,Walking Downstairs,0.98,0,1,1,0,3
+3,Walking Downstairs,0.98,1,0,0,10,70
+3,Walking Downstairs,0.98,1,0,1,4,1
+3,Walking Downstairs,0.98,1,1,0,0,2
+3,Walking Downstairs,0.98,1,1,1,0,1
+4,Sitting,0.9,0,0,0,408,2154
+4,Sitting,0.9,0,0,1,37,104
+4,Sitting,0.9,0,1,0,1,94
+4,Sitting,0.9,0,1,1,8,21
+4,Sitting,0.9,1,0,0,36,182
+4,Sitting,0.9,1,0,1,2,11
+4,Sitting,0.9,1,1,0,10,72
+4,Sitting,0.9,1,1,1,6,16
+4,Sitting,0.95,0,0,0,467,2394
+4,Sitting,0.95,0,0,1,22,77
+4,Sitting,0.95,0,1,0,0,35
+4,Sitting,0.95,0,1,1,2,5
+4,Sitting,0.95,1,0,0,14,122
+4,Sitting,0.95,1,0,1,1,5
+4,Sitting,0.95,1,1,0,1,13
+4,Sitting,0.95,1,1,1,1,3
+4,Sitting,0.98,0,0,0,491,2544
+4,Sitting,0.98,0,0,1,8,39
+4,Sitting,0.98,0,1,0,0,17
+4,Sitting,0.98,0,1,1,1,3
+4,Sitting,0.98,1,0,0,8,50
+4,Sitting,0.98,1,0,1,0,0
+4,Sitting,0.98,1,1,0,0,1
+4,Sitting,0.98,1,1,1,0,0
+5,Standing,0.9,0,0,0,483,2163
+5,Standing,0.9,0,0,1,54,110
+5,Standing,0.9,0,1,0,3,84
+5,Standing,0.9,0,1,1,2,16
+5,Standing,0.9,1,0,0,3,167
+5,Standing,0.9,1,0,1,2,6
+5,Standing,0.9,1,1,0,2,48
+5,Standing,0.9,1,1,1,7,12
+5,Standing,0.95,0,0,0,514,2361
+5,Standing,0.95,0,0,1,33,78
+5,Standing,0.95,0,1,0,1,30
+5,Standing,0.95,0,1,1,0,4
+5,Standing,0.95,1,0,0,6,116
+5,Standing,0.95,1,0,1,1,3
+5,Standing,0.95,1,1,0,1,10
+5,Standing,0.95,1,1,1,0,4
+5,Standing,0.98,0,0,0,545,2507
+5,Standing,0.98,0,0,1,6,24
+5,Standing,0.98,0,1,0,0,13
+5,Standing,0.98,0,1,1,0,3
+5,Standing,0.98,1,0,0,4,53
+5,Standing,0.98,1,0,1,1,2
+5,Standing,0.98,1,1,0,0,4
+5,Standing,0.98,1,1,1,0,0
+6,Laying,0.9,0,0,0,0,2154
+6,Laying,0.9,0,0,1,0,84
+6,Laying,0.9,0,1,0,5,89
+6,Laying,0.9,0,1,1,470,25
+6,Laying,0.9,1,0,0,0,204
+6,Laying,0.9,1,0,1,0,12
+6,Laying,0.9,1,1,0,0,39
+6,Laying,0.9,1,1,1,70,10
+6,Laying,0.95,0,0,0,0,2361
+6,Laying,0.95,0,0,1,0,58
+6,Laying,0.95,0,1,0,18,44
+6,Laying,0.95,0,1,1,487,8
+6,Laying,0.95,1,0,0,0,123
+6,Laying,0.95,1,0,1,0,6
+6,Laying,0.95,1,1,0,0,14
+6,Laying,0.95,1,1,1,40,3
+6,Laying,0.98,0,0,0,3,2509
+6,Laying,0.98,0,0,1,45,30
+6,Laying,0.98,0,1,0,50,19
+6,Laying,0.98,0,1,1,424,4
+6,Laying,0.98,1,0,0,0,52
+6,Laying,0.98,1,0,1,0,1
+6,Laying,0.98,1,1,0,1,2
+6,Laying,0.98,1,1,1,22,0
+7,Stand to Sit,0.9,0,0,0,0,2562
+7,Stand to Sit,0.9,0,0,1,0,136
+7,Stand to Sit,0.9,0,1,0,7,107
+7,Stand to Sit,0.9,0,1,1,1,21
+7,Stand to Sit,0.9,1,0,0,0,227
+7,Stand to Sit,0.9,1,0,1,0,11
+7,Stand to Sit,0.9,1,1,0,12,55
+7,Stand to Sit,0.9,1,1,1,3,20
+7,Stand to Sit,0.95,0,0,0,3,2810
+7,Stand to Sit,0.95,0,0,1,0,95
+7,Stand to Sit,0.95,0,1,0,6,64
+7,Stand to Sit,0.95,0,1,1,1,8
+7,Stand to Sit,0.95,1,0,0,1,138
+7,Stand to Sit,0.95,1,0,1,0,5
+7,Stand to Sit,0.95,1,1,0,11,17
+7,Stand to Sit,0.95,1,1,1,1,2
+7,Stand to Sit,0.98,0,0,0,9,3003
+7,Stand to Sit,0.98,0,0,1,1,38
+7,Stand to Sit,0.98,0,1,0,1,20
+7,Stand to Sit,0.98,0,1,1,0,3
+7,Stand to Sit,0.98,1,0,0,9,68
+7,Stand to Sit,0.98,1,0,1,0,3
+7,Stand to Sit,0.98,1,1,0,3,4
+7,Stand to Sit,0.98,1,1,1,0,0
+8,Sit to Stand,0.9,0,0,0,0,2560
+8,Sit to Stand,0.9,0,0,1,0,115
+8,Sit to Stand,0.9,0,1,0,5,102
+8,Sit to Stand,0.9,0,1,1,1,36
+8,Sit to Stand,0.9,1,0,0,0,239
+8,Sit to Stand,0.9,1,0,1,0,14
+8,Sit to Stand,0.9,1,1,0,4,63
+8,Sit to Stand,0.9,1,1,1,0,23
+8,Sit to Stand,0.95,0,0,0,1,2822
+8,Sit to Stand,0.95,0,0,1,0,82
+8,Sit to Stand,0.95,0,1,0,5,49
+8,Sit to Stand,0.95,0,1,1,1,11
+8,Sit to Stand,0.95,1,0,0,1,153
+8,Sit to Stand,0.95,1,0,1,0,4
+8,Sit to Stand,0.95,1,1,0,2,21
+8,Sit to Stand,0.95,1,1,1,0,10
+8,Sit to Stand,0.98,0,0,0,2,3020
+8,Sit to Stand,0.98,0,0,1,0,33
+8,Sit to Stand,0.98,0,1,0,5,19
+8,Sit to Stand,0.98,0,1,1,1,4
+8,Sit to Stand,0.98,1,0,0,1,69
+8,Sit to Stand,0.98,1,0,1,0,3
+8,Sit to Stand,0.98,1,1,0,1,4
+8,Sit to Stand,0.98,1,1,1,0,0
+9,Sit to Lie,0.9,0,0,0,1,2580
+9,Sit to Lie,0.9,0,0,1,0,122
+9,Sit to Lie,0.9,0,1,0,26,104
+9,Sit to Lie,0.9,0,1,1,2,36
+9,Sit to Lie,0.9,1,0,0,0,227
+9,Sit to Lie,0.9,1,0,1,0,14
+9,Sit to Lie,0.9,1,1,0,3,30
+9,Sit to Lie,0.9,1,1,1,0,17
+9,Sit to Lie,0.95,0,0,0,18,2817
+9,Sit to Lie,0.95,0,0,1,0,86
+9,Sit to Lie,0.95,0,1,0,10,53
+9,Sit to Lie,0.95,0,1,1,2,17
+9,Sit to Lie,0.95,1,0,0,0,131
+9,Sit to Lie,0.95,1,0,1,0,7
+9,Sit to Lie,0.95,1,1,0,2,15
+9,Sit to Lie,0.95,1,1,1,0,4
+9,Sit to Lie,0.98,0,0,0,28,3010
+9,Sit to Lie,0.98,0,0,1,0,42
+9,Sit to Lie,0.98,0,1,0,2,17
+9,Sit to Lie,0.98,0,1,1,1,3
+9,Sit to Lie,0.98,1,0,0,0,58
+9,Sit to Lie,0.98,1,0,1,0,0
+9,Sit to Lie,0.98,1,1,0,1,0
+9,Sit to Lie,0.98,1,1,1,0,0
+10,Lie to Sit,0.9,0,0,0,0,2579
+10,Lie to Sit,0.9,0,0,1,0,121
+10,Lie to Sit,0.9,0,1,0,24,105
+10,Lie to Sit,0.9,0,1,1,0,33
+10,Lie to Sit,0.9,1,0,0,0,221
+10,Lie to Sit,0.9,1,0,1,0,12
+10,Lie to Sit,0.9,1,1,0,1,48
+10,Lie to Sit,0.9,1,1,1,0,18
+10,Lie to Sit,0.95,0,0,0,11,2829
+10,Lie to Sit,0.95,0,0,1,0,88
+10,Lie to Sit,0.95,0,1,0,14,56
+10,Lie to Sit,0.95,0,1,1,0,13
+10,Lie to Sit,0.95,1,0,0,0,132
+10,Lie to Sit,0.95,1,0,1,0,8
+10,Lie to Sit,0.95,1,1,0,0,9
+10,Lie to Sit,0.95,1,1,1,0,2
+10,Lie to Sit,0.98,0,0,0,20,3020
+10,Lie to Sit,0.98,0,0,1,0,39
+10,Lie to Sit,0.98,0,1,0,5,20
+10,Lie to Sit,0.98,0,1,1,0,3
+10,Lie to Sit,0.98,1,0,0,0,51
+10,Lie to Sit,0.98,1,0,1,0,1
+10,Lie to Sit,0.98,1,1,0,0,3
+10,Lie to Sit,0.98,1,1,1,0,0
+11,Stand to Lie,0.9,0,0,0,0,2555
+11,Stand to Lie,0.9,0,0,1,1,122
+11,Stand to Lie,0.9,0,1,0,23,107
+11,Stand to Lie,0.9,0,1,1,10,21
+11,Stand to Lie,0.9,1,0,0,1,228
+11,Stand to Lie,0.9,1,0,1,0,12
+11,Stand to Lie,0.9,1,1,0,8,48
+11,Stand to Lie,0.9,1,1,1,6,20
+11,Stand to Lie,0.95,0,0,0,10,2800
+11,Stand to Lie,0.95,0,0,1,2,83
+11,Stand to Lie,0.95,0,1,0,20,60
+11,Stand to Lie,0.95,0,1,1,6,13
+11,Stand to Lie,0.95,1,0,0,2,132
+11,Stand to Lie,0.95,1,0,1,2,4
+11,Stand to Lie,0.95,1,1,0,5,14
+11,Stand to Lie,0.95,1,1,1,2,7
+11,Stand to Lie,0.98,0,0,0,34,2988
+11,Stand to Lie,0.98,0,0,1,0,35
+11,Stand to Lie,0.98,0,1,0,7,18
+11,Stand to Lie,0.98,0,1,1,3,4
+11,Stand to Lie,0.98,1,0,0,5,64
+11,Stand to Lie,0.98,1,0,1,0,1
+11,Stand to Lie,0.98,1,1,0,0,3
+11,Stand to Lie,0.98,1,1,1,0,0
+12,Lie to Stand,0.9,0,0,0,10,2589
+12,Lie to Stand,0.9,0,0,1,1,114
+12,Lie to Stand,0.9,0,1,0,8,70
+12,Lie to Stand,0.9,0,1,1,5,39
+12,Lie to Stand,0.9,1,0,0,0,248
+12,Lie to Stand,0.9,1,0,1,0,14
+12,Lie to Stand,0.9,1,1,0,2,37
+12,Lie to Stand,0.9,1,1,1,1,24
+12,Lie to Stand,0.95,0,0,0,17,2825
+12,Lie to Stand,0.95,0,0,1,0,87
+12,Lie to Stand,0.95,0,1,0,5,39
+12,Lie to Stand,0.95,0,1,1,3,11
+12,Lie to Stand,0.95,1,0,0,0,146
+12,Lie to Stand,0.95,1,0,1,0,3
+12,Lie to Stand,0.95,1,1,0,2,14
+12,Lie to Stand,0.95,1,1,1,0,10
+12,Lie to Stand,0.98,0,0,0,19,2989
+12,Lie to Stand,0.98,0,0,1,0,41
+12,Lie to Stand,0.98,0,1,0,5,12
+12,Lie to Stand,0.98,0,1,1,1,4
+12,Lie to Stand,0.98,1,0,0,1,78
+12,Lie to Stand,0.98,1,0,1,0,3
+12,Lie to Stand,0.98,1,1,0,1,7
+12,Lie to Stand,0.98,1,1,1,0,1

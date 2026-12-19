@@ -1,0 +1,45 @@
+{
+  "e15_source_sha256": "4e7b21169149b5c743df8c5e45327aef98e0ce78a80ed7555a8c1242380208b8",
+  "e18_freeze_sha256": "0aca701a8c9c1a44a66e731fc5ca073df17f0af384eb0b8995ef66cb1945cdd8",
+  "e18_registration_sha256": "ce500a870333ec330d9c8d844c96c0a53d1555098231b1254ad22d95bde2563f",
+  "e18_source_sha256": "e8650b1cee94f7250234c62076bb5861d424a52499bb1413e7ee98ca8ad19174",
+  "ensemble": "Same three members; upper-tail empirical p=(1+#cal>=score)/(n+1). Bonferroni p=min(1,3*min(p)); adjusted median p=min(1,1.5*median(p)). Reject p<=1-target. Known class is majority vote with smallest class ID on three-way ties. Window and subject dependence precludes a claimed distribution-free acceptance guarantee.",
+  "experiment": "same-model calibration vs pooled cross-model transfer",
+  "mapping_sha256": "802d0560d737c647e5094632286be0adbc571c7031837dcfbe11ae0da8deb061",
+  "methods": [
+    "knn_raw",
+    "entropy_conditional",
+    "max_entropy_proto4",
+    "max_entropy_knn9",
+    "lr_compact",
+    "lr_extended",
+    "hgb_compact",
+    "hgb_extended",
+    "selected"
+  ],
+  "modes": [
+    "full",
+    "accel",
+    "gyro"
+  ],
+  "note": "Official Test repeatedly examined; all E19 comparisons are exploratory. Both calibration distribution and model support may differ across subject groups; no external generalization claim.",
+  "policies": [
+    "e18_full_pooled",
+    "split_pooled",
+    "split_matched",
+    "ensemble_bonferroni",
+    "ensemble_adjusted_median"
+  ],
+  "protocol": "Reconstruct exact E18 three subject-disjoint calibration members. Every actual and proxy fit excludes actual withheld u. Member fit, meta training and rank reference use only other two subject groups; calibration uses known rows in the held-out group. No E19 tuning. Compare member-matched and pooled thresholds on identical same-member scores. Split metrics average three member results per LOCO. E18 full model differs in training support and is a separate control.",
+  "source_sha256": "2e20735d3eea56f2c782bdf3a4ef3bdf9197738fb7653b41f3e634c831f396f3",
+  "targets": [
+    0.9,
+    0.95,
+    0.98
+  ],
+  "train_sha256": {
+    "X_train.txt": "f1a592003951d20aa10000c46896e1f3e43ae010a5dbc5a055032f74706e21be",
+    "subject_id_train.txt": "9293a09bf1581c2f04a87b793fd551fce60e862bdd97f4932326fab039ae87da",
+    "y_train.txt": "d7b324ab77967687c49bf8d894e6ea440896bb50642ad4ab5ab9323731170dc0"
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "cal_seed_base": 230000,
+  "calibration": {
+    "availability": "OOF accel-only or gyro-only if sensor unavailable; else clean+noise+random mask",
+    "clean": "OOF clean only",
+    "mixed": "Five equal blocks: clean, random-severity noise, random-severity mask, accel-only, gyro-only",
+    "note": "Never use true evaluation class or test corruption severity for calibration routing"
+  },
+  "configurations": {
+    "1": {
+      "lr_C": 0.1,
+      "mlp": "mlp128_64",
+      "svm": "svm10"
+    },
+    "10": {
+      "lr_C": 1.0,
+      "mlp": "mlp64",
+      "svm": "svm10"
+    },
+    "11": {
+      "lr_C": 0.1,
+      "mlp": "mlp128_64",
+      "svm": "svm1"
+    },
+    "12": {
+      "lr_C": 0.1,
+      "mlp": "mlp128_64",
+      "svm": "svm10"
+    },
+    "2": {
+      "lr_C": 0.1,
+      "mlp": "mlp128_64",
+      "svm": "svm10"
+    },
+    "3": {
+      "lr_C": 0.1,
+      "mlp": "mlp128_64",
+      "svm": "svm10"
+    },
+    "4": {
+      "lr_C": 1.0,
+      "mlp": "mlp64",
+      "svm": "svm10"
+    },
+    "5": {
+      "lr_C": 1.0,
+      "mlp": "mlp64",
+      "svm": "svm10"
+    },
+    "6": {
+      "lr_C": 1.0,
+      "mlp": "mlp128_64",
+      "svm": "svm10"
+    },
+    "7": {
+      "lr_C": 0.01,
+      "mlp": "mlp128_64",
+      "svm": "svm1"
+    },
+    "8": {
+      "lr_C": 0.1,
+      "mlp": "mlp64",
+      "svm": "svm10"
+    },
+    "9": {
+      "lr_C": 1.0,
+      "mlp": "mlp128_64",
+      "svm": "svm1"
+    }
+  },
+  "e15_freeze_sha256": "89d70a848633ae6d4a8498fb47acf3bcab189014fd29d51ed58485cdf0cd8e32",
+  "e15_registration_sha256": "03ae4f50af1f6abcc5176f6dfb9052a4519c51e75d39c6053bc4b6ba93da23a0",
+  "e15_source_sha256": "4e7b21169149b5c743df8c5e45327aef98e0ce78a80ed7555a8c1242380208b8",
+  "experiment": "E16 matched corruption-aware training and calibration",
+  "families": [
+    "lr",
+    "mlp"
+  ],
+  "feature_mapping_sha256": "802d0560d737c647e5094632286be0adbc571c7031837dcfbe11ae0da8deb061",
+  "fit_seed_base": 120000,
+  "known_acceptance_target": 0.95,
+  "mask_probability": [
+    0.1,
+    0.25,
+    0.5
+  ],
+  "methods": {
+    "lr": [
+      "global_confidence",
+      "conditional_confidence",
+      "conditional_pca",
+      "max_confidence_pca"
+    ],
+    "mlp": [
+      "global_confidence",
+      "conditional_confidence",
+      "conditional_pca",
+      "max_confidence_pca",
+      "conditional_embedding",
+      "max_confidence_embedding"
+    ]
+  },
+  "noise_std": [
+    0.05,
+    0.1,
+    0.2,
+    0.5
+  ],
+  "note": "Historical official test informed design; fixed 95% comparison is exploratory. E15 single-sensor reference is directly matched; partial masking uses new Bernoulli-per-feature protocol and is not asserted identical to E6/E12.",
+  "source_sha256": "f72899e43e85100a0b22defe9734cb0fb8ff02d4d45e18dc9f9a0b18a680a820",
+  "test_seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "train_sha256": {
+    "X_train.txt": "f1a592003951d20aa10000c46896e1f3e43ae010a5dbc5a055032f74706e21be",
+    "subject_id_train.txt": "9293a09bf1581c2f04a87b793fd551fce60e862bdd97f4932326fab039ae87da",
+    "y_train.txt": "d7b324ab77967687c49bf8d894e6ea440896bb50642ad4ab5ab9323731170dc0"
+  },
+  "training": {
+    "augmented": "3x known fit rows: clean + partial noise/mask + single-sensor view",
+    "clean": "Frozen E15 full model; reconstruct same grouped folds for corrupted OOF",
+    "geometry": "PCA and embedding geometry trained on same views as classifier",
+    "partial": "50% Gaussian, 50% Bernoulli feature masking; uniform listed severities per row",
+    "sensor": "50% accel-only, 50% gyro-only; random per row",
+    "standardization": "Fit clean known fit rows only; mean replacement = standardized zero"
+  }
+}

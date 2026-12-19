@@ -1,0 +1,40 @@
+DEVELOP LOCO 01: exact E18 subject groups
+    full proxy 02: inner banks complete
+    full proxy 03: inner banks complete
+    full proxy 04: inner banks complete
+    full proxy 05: inner banks complete
+    full proxy 06: inner banks complete
+    full proxy 07: inner banks complete
+    full proxy 08: inner banks complete
+    full proxy 09: inner banks complete
+    full proxy 10: inner banks complete
+    full proxy 11: inner banks complete
+    full proxy 12: inner banks complete
+    full: E18 calibration and raw reference parity PASS
+    accel proxy 02: inner banks complete
+    accel proxy 03: inner banks complete
+    accel proxy 04: inner banks complete
+    accel proxy 05: inner banks complete
+    accel proxy 06: inner banks complete
+    accel proxy 07: inner banks complete
+    accel proxy 08: inner banks complete
+    accel proxy 09: inner banks complete
+    accel proxy 10: inner banks complete
+    accel proxy 11: inner banks complete
+    accel proxy 12: inner banks complete
+    accel: E18 calibration and raw reference parity PASS
+    gyro proxy 02: inner banks complete
+    gyro proxy 03: inner banks complete
+    gyro proxy 04: inner banks complete
+    gyro proxy 05: inner banks complete
+    gyro proxy 06: inner banks complete
+    gyro proxy 07: inner banks complete
+    gyro proxy 08: inner banks complete
+    gyro proxy 09: inner banks complete
+    gyro proxy 10: inner banks complete
+    gyro proxy 11: inner banks complete
+    gyro proxy 12: inner banks complete
+    gyro: E18 calibration and raw reference parity PASS
+  LOCO 01: checkpoint saved in 44.9s
+Development checkpoints: 1/12
+E19 DEVELOPMENT CHECKPOINT: COMPLETE

@@ -1,0 +1,152 @@
+E10 DEVELOPMENT: 24 pairs x 3 folds, 64 candidates
+Official Test is not loaded in this phase.
+  Pair 01/24: (1, 2)
+    fold 1/3: 3483 training, 2730 validation windows
+    fold 2/3: 3693 training, 2554 validation windows
+    fold 3/3: 3760 training, 2483 validation windows
+    complete in 5.0s
+  Pair 02/24: (1, 6)
+    fold 1/3: 3321 training, 2722 validation windows
+    fold 2/3: 3407 training, 2576 validation windows
+    fold 3/3: 3528 training, 2469 validation windows
+    complete in 4.7s
+  Pair 03/24: (1, 7)
+    fold 1/3: 4278 training, 2639 validation windows
+    fold 2/3: 4310 training, 2634 validation windows
+    fold 3/3: 4400 training, 2494 validation windows
+    complete in 5.6s
+  Pair 04/24: (1, 8)
+    fold 1/3: 4345 training, 2599 validation windows
+    fold 2/3: 4272 training, 2633 validation windows
+    fold 3/3: 4419 training, 2535 validation windows
+    complete in 5.3s
+  Pair 05/24: (2, 3)
+    fold 1/3: 3821 training, 2600 validation windows
+    fold 2/3: 3789 training, 2587 validation windows
+    fold 3/3: 3804 training, 2580 validation windows
+    complete in 5.2s
+  Pair 06/24: (2, 8)
+    fold 1/3: 4531 training, 2516 validation windows
+    fold 2/3: 4408 training, 2613 validation windows
+    fold 3/3: 4403 training, 2638 validation windows
+    complete in 6.0s
+  Pair 07/24: (2, 9)
+    fold 1/3: 4338 training, 2681 validation windows
+    fold 2/3: 4530 training, 2448 validation windows
+    fold 3/3: 4370 training, 2638 validation windows
+    complete in 5.9s
+  Pair 08/24: (3, 4)
+    fold 1/3: 3524 training, 2767 validation windows
+    fold 2/3: 3784 training, 2419 validation windows
+    fold 3/3: 3666 training, 2581 validation windows
+    complete in 4.6s
+  Pair 09/24: (3, 9)
+    fold 1/3: 4572 training, 2492 validation windows
+    fold 2/3: 4756 training, 2256 validation windows
+    fold 3/3: 4082 training, 3019 validation windows
+    complete in 5.5s
+  Pair 10/24: (3, 10)
+    fold 1/3: 4121 training, 2986 validation windows
+    fold 2/3: 4903 training, 2113 validation windows
+    fold 3/3: 4416 training, 2668 validation windows
+    complete in 5.4s
+  Pair 11/24: (4, 5)
+    fold 1/3: 3341 training, 2610 validation windows
+    fold 2/3: 3416 training, 2484 validation windows
+    fold 3/3: 3345 training, 2673 validation windows
+    complete in 4.2s
+  Pair 12/24: (4, 10)
+    fold 1/3: 4217 training, 2634 validation windows
+    fold 2/3: 4382 training, 2457 validation windows
+    fold 3/3: 4229 training, 2676 validation windows
+    complete in 5.1s
+  Pair 13/24: (4, 11)
+    fold 1/3: 4298 training, 2517 validation windows
+    fold 2/3: 4209 training, 2637 validation windows
+    fold 3/3: 4261 training, 2613 validation windows
+    complete in 5.1s
+  Pair 14/24: (5, 6)
+    fold 1/3: 3321 training, 2489 validation windows
+    fold 2/3: 3332 training, 2640 validation windows
+    fold 3/3: 3209 training, 2638 validation windows
+    complete in 4.3s
+  Pair 15/24: (5, 11)
+    fold 1/3: 4112 training, 2633 validation windows
+    fold 2/3: 4225 training, 2511 validation windows
+    fold 3/3: 4171 training, 2623 validation windows
+    complete in 3.8s
+  Pair 16/24: (5, 12)
+    fold 1/3: 4067 training, 2716 validation windows
+    fold 2/3: 4200 training, 2579 validation windows
+    fold 3/3: 4307 training, 2472 validation windows
+    complete in 5.0s
+  Pair 17/24: (6, 7)
+    fold 1/3: 4116 training, 2718 validation windows
+    fold 2/3: 4233 training, 2524 validation windows
+    fold 3/3: 4265 training, 2525 validation windows
+    complete in 5.8s
+  Pair 18/24: (6, 12)
+    fold 1/3: 4179 training, 2604 validation windows
+    fold 2/3: 4275 training, 2450 validation windows
+    fold 3/3: 4140 training, 2713 validation windows
+    complete in 5.7s
+  Pair 19/24: (7, 8)
+    fold 1/3: 5019 training, 2705 validation windows
+    fold 2/3: 5259 training, 2455 validation windows
+    fold 3/3: 5116 training, 2607 validation windows
+    complete in 6.8s
+  Pair 20/24: (7, 12)
+    fold 1/3: 5031 training, 2668 validation windows
+    fold 2/3: 5144 training, 2549 validation windows
+    fold 3/3: 5151 training, 2550 validation windows
+    complete in 6.7s
+  Pair 21/24: (8, 9)
+    fold 1/3: 5023 training, 2681 validation windows
+    fold 2/3: 5093 training, 2607 validation windows
+    fold 3/3: 5222 training, 2479 validation windows
+    complete in 6.7s
+  Pair 22/24: (9, 10)
+    fold 1/3: 5017 training, 2655 validation windows
+    fold 2/3: 5054 training, 2627 validation windows
+    fold 3/3: 5193 training, 2485 validation windows
+    complete in 6.4s
+  Pair 23/24: (10, 11)
+    fold 1/3: 4977 training, 2695 validation windows
+    fold 2/3: 5113 training, 2548 validation windows
+    fold 3/3: 5144 training, 2524 validation windows
+    complete in 6.4s
+  Pair 24/24: (11, 12)
+    fold 1/3: 5125 training, 2542 validation windows
+    fold 2/3: 4988 training, 2679 validation windows
+    fold 3/3: 5127 training, 2546 validation windows
+    complete in 6.5s
+
+FROZEN DEVELOPMENT CHOICES
+ outer_unknown objective           candidate  unknown_recall  known_macro_acceptance  open_macro_f1 selection_status
+             1  balanced     msp_conditional          0.3402                  0.9063         0.7286  constraints_met
+             1    recall     msp_conditional          0.3402                  0.9063         0.7286  constraints_met
+             2  balanced         pca_256_raw          0.2980                  0.9097         0.7184  constraints_met
+             2    recall  ridge_add_0.50_raw          0.3008                  0.9014         0.7161  constraints_met
+             3  balanced pca_256_conditional          0.0661                  0.9169         0.7181  constraints_met
+             3    recall pca_256_conditional          0.0661                  0.9169         0.7181  constraints_met
+             4  balanced         pca_256_raw          0.2565                  0.9118         0.7375  constraints_met
+             4    recall  ridge_add_0.50_raw          0.2845                  0.9023         0.7339  constraints_met
+             5  balanced         pca_256_raw          0.3060                  0.9138         0.7332  constraints_met
+             5    recall  ridge_add_0.50_raw          0.3072                  0.9057         0.7310  constraints_met
+             6  balanced     msp_conditional          0.1757                  0.9099         0.7410  constraints_met
+             6    recall     msp_conditional          0.1757                  0.9099         0.7410  constraints_met
+             7  balanced     msp_conditional          0.1654                  0.9248         0.7441  constraints_met
+             7    recall entropy_conditional          0.2257                  0.9131         0.7429  constraints_met
+             8  balanced entropy_conditional          0.3459                  0.9034         0.7501  constraints_met
+             8    recall entropy_conditional          0.3459                  0.9034         0.7501  constraints_met
+             9  balanced     msp_conditional          0.2072                  0.9154         0.7736  constraints_met
+             9    recall     msp_conditional          0.2072                  0.9154         0.7736  constraints_met
+            10  balanced     msp_conditional          0.1610                  0.9055         0.7922  constraints_met
+            10    recall     msp_conditional          0.1610                  0.9055         0.7922  constraints_met
+            11  balanced     msp_conditional          0.1102                  0.9101         0.7833  constraints_met
+            11    recall     msp_conditional          0.1102                  0.9101         0.7833  constraints_met
+            12  balanced     msp_conditional          0.1393                  0.9222         0.7795  constraints_met
+            12    recall             msp_raw          0.1639                  0.9095         0.7787  constraints_met
+Development seconds: 132.0
+E10 DEVELOPMENT: COMPLETE
+SELECTION FREEZE: COMPLETE

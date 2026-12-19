@@ -1,0 +1,7 @@
+{
+  "rules_sha256": "e4840332c251804927b707affe94bca294bca2ed5d861f6761bf60308376a61f",
+  "specs_sha256": "4144044b7a4aedda512a58f529ac28a01cb1f7f325120149b4c7bb97bbd15729",
+  "config_sha256": "586b85fd9d337078f2e95cfb65919029c9397a8a87b9ed50f0983f5bc8c0b0cf",
+  "proxy_metrics_sha256": "f23dab17423685540cd9dde9405c6c7d51fab5732cf205f934fba2c0044906a7",
+  "official_test_read": false
+}

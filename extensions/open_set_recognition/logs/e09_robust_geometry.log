@@ -1,0 +1,195 @@
+
+LOCO 01
+  Geometry fit fold 1
+  Geometry fit fold 2
+  Geometry fit fold 3
+  OOF geometry reproduction: PASS
+  Fitting final geometric detectors
+  Clean score reproduction: PASS
+  LOCO completed in 5.41s
+
+LOCO 02
+  Geometry fit fold 1
+  Geometry fit fold 2
+  Geometry fit fold 3
+  OOF geometry reproduction: PASS
+  Fitting final geometric detectors
+  Clean score reproduction: PASS
+  LOCO completed in 5.36s
+
+LOCO 03
+  Geometry fit fold 1
+  Geometry fit fold 2
+  Geometry fit fold 3
+  OOF geometry reproduction: PASS
+  Fitting final geometric detectors
+  Clean score reproduction: PASS
+  LOCO completed in 5.28s
+
+LOCO 04
+  Geometry fit fold 1
+  Geometry fit fold 2
+  Geometry fit fold 3
+  OOF geometry reproduction: PASS
+  Fitting final geometric detectors
+  Clean score reproduction: PASS
+  LOCO completed in 5.19s
+
+LOCO 05
+  Geometry fit fold 1
+  Geometry fit fold 2
+  Geometry fit fold 3
+  OOF geometry reproduction: PASS
+  Fitting final geometric detectors
+  Clean score reproduction: PASS
+  LOCO completed in 5.17s
+
+LOCO 06
+  Geometry fit fold 1
+  Geometry fit fold 2
+  Geometry fit fold 3
+  OOF geometry reproduction: PASS
+  Fitting final geometric detectors
+  Clean score reproduction: PASS
+  LOCO completed in 5.16s
+
+LOCO 07
+  Geometry fit fold 1
+  Geometry fit fold 2
+  Geometry fit fold 3
+  OOF geometry reproduction: PASS
+  Fitting final geometric detectors
+  Clean score reproduction: PASS
+  LOCO completed in 5.36s
+
+LOCO 08
+  Geometry fit fold 1
+  Geometry fit fold 2
+  Geometry fit fold 3
+  OOF geometry reproduction: PASS
+  Fitting final geometric detectors
+  Clean score reproduction: PASS
+  LOCO completed in 5.39s
+
+LOCO 09
+  Geometry fit fold 1
+  Geometry fit fold 2
+  Geometry fit fold 3
+  OOF geometry reproduction: PASS
+  Fitting final geometric detectors
+  Clean score reproduction: PASS
+  LOCO completed in 5.38s
+
+LOCO 10
+  Geometry fit fold 1
+  Geometry fit fold 2
+  Geometry fit fold 3
+  OOF geometry reproduction: PASS
+  Fitting final geometric detectors
+  Clean score reproduction: PASS
+  LOCO completed in 5.39s
+
+LOCO 11
+  Geometry fit fold 1
+  Geometry fit fold 2
+  Geometry fit fold 3
+  OOF geometry reproduction: PASS
+  Fitting final geometric detectors
+  Clean score reproduction: PASS
+  LOCO completed in 5.39s
+
+LOCO 12
+  Geometry fit fold 1
+  Geometry fit fold 2
+  Geometry fit fold 3
+  OOF geometry reproduction: PASS
+  Fitting final geometric detectors
+  Clean score reproduction: PASS
+  LOCO completed in 5.40s
+
+CLEAN DATA RESULTS
+condition  severity    detector  target  oof_acceptance  known_acceptance  known_macro_acceptance  unknown_recall  known_macro_f1  known_only_macro_f1  open_macro_f1  auroc
+    clean       0.0  ridge_0.10    0.95            0.95            0.9822                  0.9436          0.2049          0.8174               0.8428         0.7637 0.8072
+    clean       0.0  ridge_0.01    0.95            0.95            0.9813                  0.9414          0.1929          0.8175               0.8431         0.7635 0.8050
+    clean       0.0 mahalanobis    0.95            0.95            0.9804                  0.9378          0.1966          0.8167               0.8422         0.7628 0.8040
+    clean       0.0     pca_256    0.95            0.95            0.9820                  0.9446          0.1947          0.8171               0.8429         0.7626 0.8075
+    clean       0.0  ridge_0.50    0.95            0.95            0.9806                  0.9327          0.2195          0.8132               0.8384         0.7598 0.8049
+    clean       0.0    diagonal    0.95            0.95            0.9799                  0.9456          0.1277          0.8095               0.8397         0.7513 0.7815
+    clean       0.0     pca_128    0.95            0.95            0.9774                  0.9043          0.2569          0.8016               0.8264         0.7498 0.8109
+    clean       0.0      pca_32    0.95            0.95            0.9722                  0.8997          0.2597          0.7912               0.8167         0.7398 0.7935
+    clean       0.0      pca_64    0.95            0.95            0.9719                  0.8789          0.2615          0.7869               0.8128         0.7348 0.7995
+
+ROBUSTNESS RESULTS: OPEN-SET F1
+condition     clean gaussian_noise         random_mask        
+severity       0.00           0.10    0.20        0.10    0.25
+detector                                                      
+diagonal     0.7513         0.7509  0.7468      0.7374  0.7072
+mahalanobis  0.7628         0.7085  0.0121      0.0632  0.0127
+pca_128      0.7498         0.7501  0.7453      0.7396  0.7201
+pca_256      0.7626         0.7627  0.7574      0.7156  0.6039
+pca_32       0.7398         0.7396  0.7363      0.7372  0.7184
+pca_64       0.7348         0.7352  0.7309      0.7347  0.7154
+ridge_0.01   0.7635         0.7484  0.0970      0.1500  0.0234
+ridge_0.10   0.7637         0.7593  0.7240      0.4947  0.2536
+ridge_0.50   0.7598         0.7587  0.7484      0.6883  0.5510
+
+ALL PRIMARY OPERATING-POINT RESULTS
+     condition  severity    detector  known_acceptance  known_macro_acceptance  unknown_recall  open_macro_f1  auroc
+         clean      0.00    diagonal            0.9799                  0.9456          0.1277         0.7513 0.7815
+         clean      0.00 mahalanobis            0.9804                  0.9378          0.1966         0.7628 0.8040
+         clean      0.00     pca_128            0.9774                  0.9043          0.2569         0.7498 0.8109
+         clean      0.00     pca_256            0.9820                  0.9446          0.1947         0.7626 0.8075
+         clean      0.00      pca_32            0.9722                  0.8997          0.2597         0.7398 0.7935
+         clean      0.00      pca_64            0.9719                  0.8789          0.2615         0.7348 0.7995
+         clean      0.00  ridge_0.01            0.9813                  0.9414          0.1929         0.7635 0.8050
+         clean      0.00  ridge_0.10            0.9822                  0.9436          0.2049         0.7637 0.8072
+         clean      0.00  ridge_0.50            0.9806                  0.9327          0.2195         0.7598 0.8049
+gaussian_noise      0.10    diagonal            0.9789                  0.9430          0.1298         0.7509 0.7813
+gaussian_noise      0.10 mahalanobis            0.9149                  0.7955          0.4756         0.7085 0.8027
+gaussian_noise      0.10     pca_128            0.9770                  0.9030          0.2612         0.7501 0.8109
+gaussian_noise      0.10     pca_256            0.9805                  0.9413          0.2049         0.7627 0.8074
+gaussian_noise      0.10      pca_32            0.9720                  0.8988          0.2578         0.7396 0.7934
+gaussian_noise      0.10      pca_64            0.9717                  0.8790          0.2601         0.7352 0.7994
+gaussian_noise      0.10  ridge_0.01            0.9557                  0.8820          0.3403         0.7484 0.8043
+gaussian_noise      0.10  ridge_0.10            0.9755                  0.9255          0.2533         0.7593 0.8071
+gaussian_noise      0.10  ridge_0.50            0.9781                  0.9255          0.2325         0.7587 0.8048
+gaussian_noise      0.20    diagonal            0.9756                  0.9362          0.1462         0.7468 0.7811
+gaussian_noise      0.20 mahalanobis            0.0000                  0.0000          1.0000         0.0121 0.7837
+gaussian_noise      0.20     pca_128            0.9755                  0.8971          0.2687         0.7453 0.8106
+gaussian_noise      0.20     pca_256            0.9759                  0.9308          0.2419         0.7574 0.8067
+gaussian_noise      0.20      pca_32            0.9716                  0.8972          0.2588         0.7363 0.7930
+gaussian_noise      0.20      pca_64            0.9709                  0.8769          0.2623         0.7309 0.7991
+gaussian_noise      0.20  ridge_0.01            0.1283                  0.0626          0.9787         0.0970 0.7970
+gaussian_noise      0.20  ridge_0.10            0.9360                  0.8330          0.4221         0.7240 0.8059
+gaussian_noise      0.20  ridge_0.50            0.9698                  0.8984          0.2951         0.7484 0.8046
+   random_mask      0.10    diagonal            0.9752                  0.9372          0.1450         0.7374 0.7854
+   random_mask      0.10 mahalanobis            0.0651                  0.0363          0.9887         0.0632 0.7393
+   random_mask      0.10     pca_128            0.9824                  0.9222          0.2195         0.7396 0.8152
+   random_mask      0.10     pca_256            0.9560                  0.8619          0.3236         0.7156 0.8111
+   random_mask      0.10      pca_32            0.9810                  0.9304          0.1901         0.7372 0.7992
+   random_mask      0.10      pca_64            0.9817                  0.9218          0.1798         0.7347 0.8049
+   random_mask      0.10  ridge_0.01            0.2018                  0.1155          0.9564         0.1500 0.7524
+   random_mask      0.10  ridge_0.10            0.7712                  0.5150          0.6552         0.4947 0.7880
+   random_mask      0.10  ridge_0.50            0.9300                  0.7975          0.4151         0.6883 0.8065
+   random_mask      0.25    diagonal            0.9676                  0.9171          0.1793         0.7072 0.8111
+   random_mask      0.25 mahalanobis            0.0008                  0.0004          1.0000         0.0127 0.7509
+   random_mask      0.25     pca_128            0.9893                  0.9490          0.1449         0.7201 0.8203
+   random_mask      0.25     pca_256            0.9097                  0.7026          0.4576         0.6039 0.8077
+   random_mask      0.25      pca_32            0.9910                  0.9610          0.1000         0.7184 0.8198
+   random_mask      0.25      pca_64            0.9911                  0.9559          0.0962         0.7154 0.8187
+   random_mask      0.25  ridge_0.01            0.0138                  0.0072          0.9999         0.0234 0.7584
+   random_mask      0.25  ridge_0.10            0.4141                  0.2261          0.9219         0.2536 0.7805
+   random_mask      0.25  ridge_0.50            0.8663                  0.6150          0.5606         0.5510 0.8036
+
+E6 METRIC REPRODUCTION
+          metric  max_absolute_difference  mean_absolute_difference
+known_acceptance             1.110223e-16              2.690636e-17
+  unknown_recall             1.110223e-16              1.025518e-17
+  known_macro_f1             9.887924e-17              1.886390e-17
+   open_macro_f1             9.714451e-17              3.199845e-17
+           auroc             1.110223e-16              1.696174e-17
+
+Evaluation configurations: 6804
+Elapsed seconds: 63.93
+E6 parity: PASS
+E9: COMPLETE

@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/Users/jraby/Development/ECE4450J/ECE4450J-T13-Final-Project/extensions/open_set_recognition/src/e16_corruption_aware.py", line 534, in <module>
+    main()
+  File "/Users/jraby/Development/ECE4450J/ECE4450J-T13-Final-Project/extensions/open_set_recognition/src/e16_corruption_aware.py", line 531, in main
+    test(raw,masks,reg)
+  File "/Users/jraby/Development/ECE4450J/ECE4450J-T13-Final-Project/extensions/open_set_recognition/src/e16_corruption_aware.py", line 427, in test
+    assert not (OUT / "test_summary.csv").exists(), "Test already completed"
+AssertionError: Test already completed

@@ -1,0 +1,26 @@
+{
+  "scores": [
+    "msp",
+    "entropy",
+    "margin",
+    "energy",
+    "mahalanobis"
+  ],
+  "calibrations": [
+    "global",
+    "class_conditional",
+    "regularized"
+  ],
+  "targets": [
+    0.9,
+    0.95,
+    0.98
+  ],
+  "minimum_class_support": 30,
+  "threshold_shrinkage_strength": 100,
+  "covariance": "LedoitWolf shared within-class",
+  "energy_temperature": 1.0,
+  "class_conditional_offset_recalibration": true,
+  "model_selection": "Frozen original Part A C",
+  "test_role": "Post-presentation exploratory"
+}

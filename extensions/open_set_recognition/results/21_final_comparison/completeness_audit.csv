@@ -1,0 +1,23 @@
+experiment,source,expected_rows,actual_rows,status
+E0,00_baseline_verification/recomputed_loco_metrics.csv,108,108,PASS
+E1,01_detector_complementarity/combination_by_activity.csv,324,324,PASS
+E2,02_alternative_novelty_scores/loco_metrics.csv,180,180,PASS
+E3,03_class_conditional_calibration/all_loco_metrics.csv,540,540,PASS
+E4.1,04_hybrid_recognition/hybrid_loco_metrics.csv,216,216,PASS
+E4.2,04_hybrid_recognition/fusion_loco_metrics.csv,900,900,PASS
+E5,05_multiple_unknown_activities/pair_metrics.csv,144,144,PASS
+E6,06_sensor_robustness/loco_metrics.csv,8208,8208,PASS
+E7,07_final_synthesis/completeness_audit.csv,8,8,PASS
+E8,08_knn_calibration/loco_metrics.csv,288,288,PASS
+E9,09_robust_geometry/loco_metrics.csv,6804,6804,PASS
+E10,10_optimized_fusion/test_loco_metrics_harmonized.csv,360,360,PASS
+E11,11_final_robustness/combined_loco_metrics.csv,6840,6840,PASS
+E12,12_cascaded_recognition/test_loco_metrics.csv,684,684,PASS
+E13,13_nonlinear_representation/test_loco_metrics.csv,252,252,PASS
+E14,14_nonlinear_hybrids/loco_metrics.csv,9936,9936,PASS
+E15,15_sensor_experts/test_loco_metrics.csv,4536,4536,PASS
+E16,16_corruption_aware/test_loco_metrics.csv,27360,27360,PASS
+E17,17_compact_prototypes/test_loco_metrics.csv,3888,3888,PASS
+E18,18_learned_fusion/test_loco_metrics.csv,972,972,PASS
+E19,19_matched_calibration/test_member_metrics.csv,8748,8748,PASS
+E20,local HAPT sequence preflight,0,0,SKIPPED: unverified chronological order and recording boundaries

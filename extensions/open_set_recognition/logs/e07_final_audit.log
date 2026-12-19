@@ -1,0 +1,44 @@
+E0      108/  108 PASS
+E1      324/  324 PASS
+E2      180/  180 PASS
+E3      540/  540 PASS
+E4.1    216/  216 PASS
+E4.2    900/  900 PASS
+E5      144/  144 PASS
+E6     8208/ 8208 PASS
+
+CLEAN METRIC PARITY
+                     detector           metric  max_absolute_difference  mean_absolute_difference
+                          msp known_acceptance                      0.0                       0.0
+                          msp   unknown_recall                      0.0                       0.0
+                          msp   known_macro_f1                      0.0                       0.0
+                          msp    open_macro_f1                      0.0                       0.0
+                          msp            auroc                      0.0                       0.0
+                      entropy known_acceptance                      0.0                       0.0
+                      entropy   unknown_recall                      0.0                       0.0
+                      entropy   known_macro_f1                      0.0                       0.0
+                      entropy    open_macro_f1                      0.0                       0.0
+                      entropy            auroc                      0.0                       0.0
+          entropy_regularized known_acceptance                      0.0                       0.0
+          entropy_regularized   unknown_recall                      0.0                       0.0
+          entropy_regularized   known_macro_f1                      0.0                       0.0
+          entropy_regularized    open_macro_f1                      0.0                       0.0
+          entropy_regularized            auroc                      0.0                       0.0
+                  mahalanobis known_acceptance                      0.0                       0.0
+                  mahalanobis   unknown_recall                      0.0                       0.0
+                  mahalanobis   known_macro_f1                      0.0                       0.0
+                  mahalanobis    open_macro_f1                      0.0                       0.0
+                  mahalanobis            auroc                      0.0                       0.0
+                        ocsvm known_acceptance                      0.0                       0.0
+                        ocsvm   unknown_recall                      0.0                       0.0
+                        ocsvm   known_macro_f1                      0.0                       0.0
+                        ocsvm    open_macro_f1                      0.0                       0.0
+                        ocsvm            auroc                      0.0                       0.0
+entropy_mahalanobis_ocsvm_max known_acceptance                      0.0                       0.0
+entropy_mahalanobis_ocsvm_max   unknown_recall                      0.0                       0.0
+entropy_mahalanobis_ocsvm_max   known_macro_f1                      0.0                       0.0
+entropy_mahalanobis_ocsvm_max    open_macro_f1                      0.0                       0.0
+entropy_mahalanobis_ocsvm_max            auroc                      0.0                       0.0
+
+E7 COMPLETENESS AND CLEAN PARITY: PASS
+E7 FIGURES: COMPLETE

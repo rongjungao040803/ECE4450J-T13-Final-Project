@@ -1,0 +1,60 @@
+
+Timing LOCO 01
+  All decision parity checks: PASS
+
+Timing LOCO 02
+  All decision parity checks: PASS
+
+Timing LOCO 03
+  All decision parity checks: PASS
+
+Timing LOCO 04
+  All decision parity checks: PASS
+
+Timing LOCO 05
+  All decision parity checks: PASS
+
+Timing LOCO 06
+  All decision parity checks: PASS
+
+Timing LOCO 07
+  All decision parity checks: PASS
+
+Timing LOCO 08
+  All decision parity checks: PASS
+
+Timing LOCO 09
+  All decision parity checks: PASS
+
+Timing LOCO 10
+  All decision parity checks: PASS
+
+Timing LOCO 11
+  All decision parity checks: PASS
+
+Timing LOCO 12
+  All decision parity checks: PASS
+
+FAMILY TIMING SUMMARY
+                        detector execution  seconds  secondary_scored  windows  windows_per_second
+                  S1_entropy_knn     eager   0.5563         3162.0000   3162.0           5684.2547
+                  S1_entropy_knn      lazy   0.2331         1232.3333   3162.0          13564.7782
+                  S2_knn_entropy     eager   0.5561         3162.0000   3162.0           5685.9962
+                  S2_knn_entropy      lazy   0.5558          656.3333   3162.0           5688.6402
+                  S3_entropy_pca     eager   0.0189         3162.0000   3162.0         167393.2927
+                  S3_entropy_pca      lazy   0.0095          437.2500   3162.0         332811.9362
+                      S4_knn_pca     eager   0.5656         3162.0000   3162.0           5590.8669
+                      S4_knn_pca      lazy   0.5568          377.2500   3162.0           5679.1865
+always_entropy_rank_knn_rank_max    always   0.5535         3162.0000   3162.0           5712.8440
+always_entropy_rank_pca_rank_max    always   0.0175         3162.0000   3162.0         180453.9529
+    always_knn_rank_pca_rank_max    always   0.5626         3162.0000   3162.0           5620.6200
+
+CASCADE SPEEDUPS
+execution       always   eager    lazy  speedup  time_reduction_pct
+detector                                                           
+S1_entropy_knn     NaN  0.5563  0.2331   2.3864             58.0955
+S2_knn_entropy     NaN  0.5561  0.5558   1.0005              0.0465
+S3_entropy_pca     NaN  0.0189  0.0095   1.9882             49.7033
+S4_knn_pca         NaN  0.5656  0.5568   1.0158              1.5551
+
+E12 FAMILY TIMING: COMPLETE

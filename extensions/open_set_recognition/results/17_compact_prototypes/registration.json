@@ -1,0 +1,64 @@
+{
+  "calibrations": [
+    "global",
+    "conditional",
+    "confidence_max"
+  ],
+  "classifiers": [
+    "lr",
+    "mlp",
+    "svm"
+  ],
+  "e15_freeze_sha256": "89d70a848633ae6d4a8498fb47acf3bcab189014fd29d51ed58485cdf0cd8e32",
+  "e15_registration_sha256": "03ae4f50af1f6abcc5176f6dfb9052a4519c51e75d39c6053bc4b6ba93da23a0",
+  "e15_source_sha256": "4e7b21169149b5c743df8c5e45327aef98e0ce78a80ed7555a8c1242380208b8",
+  "experiment": "compact class prototypes in E15 whitened PCA128 representation",
+  "folds": 3,
+  "kmeans": {
+    "algorithm": "lloyd",
+    "max_iter": 60,
+    "n_init": 1,
+    "seed": "42+100*k+class",
+    "tol": 0.001
+  },
+  "knn_orders": [
+    1,
+    9
+  ],
+  "mapping_sha256": "802d0560d737c647e5094632286be0adbc571c7031837dcfbe11ae0da8deb061",
+  "methods": [
+    "knn_01",
+    "knn_09",
+    "proto_01_raw",
+    "proto_01_radius",
+    "proto_04_raw",
+    "proto_04_radius",
+    "proto_08_raw",
+    "proto_08_radius",
+    "proto_16_raw",
+    "proto_16_radius",
+    "proto_32_raw",
+    "proto_32_radius"
+  ],
+  "modes": [
+    "full",
+    "accel",
+    "gyro"
+  ],
+  "note": "Fixed per-class K-means grid, cap by class fit support; protected historical E15 classifiers and geometry; no test labels for fitting/calibration. Exact kNN here is a new matched PCA-space control, not a reproduction of historical Part B. Official test previously examined; all comparisons exploratory.",
+  "prototype_counts_per_class": [
+    1,
+    4,
+    8,
+    16,
+    32
+  ],
+  "radius_shrinkage": 30,
+  "source_sha256": "4441150ea1eaf19a377a41409a7807f57a0753a57cebcd69884afe26908f6c08",
+  "target": 0.95,
+  "train_sha256": {
+    "X_train.txt": "f1a592003951d20aa10000c46896e1f3e43ae010a5dbc5a055032f74706e21be",
+    "subject_id_train.txt": "9293a09bf1581c2f04a87b793fd551fce60e862bdd97f4932326fab039ae87da",
+    "y_train.txt": "d7b324ab77967687c49bf8d894e6ea440896bb50642ad4ab5ab9323731170dc0"
+  }
+}

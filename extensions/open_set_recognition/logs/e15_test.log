@@ -1,0 +1,89 @@
+Corrected feature dependencies: {'accelerometer': 348, 'gyroscope': 211, 'both': 2}
+TEST LOCO 01: 378 rows PASS
+TEST LOCO 02: 378 rows PASS
+TEST LOCO 03: 378 rows PASS
+TEST LOCO 04: 378 rows PASS
+TEST LOCO 05: 378 rows PASS
+TEST LOCO 06: 378 rows PASS
+TEST LOCO 07: 378 rows PASS
+TEST LOCO 08: 378 rows PASS
+TEST LOCO 09: 378 rows PASS
+TEST LOCO 10: 378 rows PASS
+TEST LOCO 11: 378 rows PASS
+TEST LOCO 12: 378 rows PASS
+
+E15 PRIMARY COMPARISON (fixed methods, 95% target)
+               scenario classifier                 detector  target  known_acceptance  known_macro_acceptance  unknown_recall  closed_known_accuracy  known_macro_f1  open_macro_f1
+      accel_only_expert         lr   conditional_confidence    0.95            0.9560                  0.9147          0.2148                 0.8927          0.7793         0.7274
+      accel_only_expert         lr          conditional_pca    0.95            0.9675                  0.9400          0.2732                 0.8927          0.7814         0.7318
+      accel_only_expert         lr       max_confidence_pca    0.95            0.9583                  0.9132          0.3104                 0.8927          0.7850         0.7372
+      accel_only_expert        mlp   conditional_confidence    0.95            0.9533                  0.9300          0.1727                 0.8866          0.7844         0.7302
+      accel_only_expert        mlp          conditional_pca    0.95            0.9667                  0.9397          0.2508                 0.8866          0.7831         0.7324
+      accel_only_expert        mlp max_confidence_embedding    0.95            0.9540                  0.9151          0.2512                 0.8866          0.7863         0.7352
+      accel_only_expert        mlp       max_confidence_pca    0.95            0.9584                  0.9269          0.2805                 0.8866          0.7882         0.7390
+      accel_only_expert        svm   conditional_confidence    0.95            0.9448                  0.9425          0.1053                 0.9008          0.7931         0.7365
+      accel_only_expert        svm          conditional_pca    0.95            0.9628                  0.9378          0.2504                 0.9008          0.7922         0.7403
+      accel_only_expert        svm       max_confidence_pca    0.95            0.9563                  0.9428          0.2453                 0.9008          0.7974         0.7464
+      accel_only_frozen         lr   conditional_confidence    0.95            0.8932                  0.8396          0.3597                 0.8354          0.6714         0.6307
+      accel_only_frozen         lr          conditional_pca    0.95            0.9864                  0.9582          0.1852                 0.8354          0.6787         0.6353
+      accel_only_frozen         lr       max_confidence_pca    0.95            0.9201                  0.8572          0.3562                 0.8354          0.6759         0.6352
+      accel_only_frozen        mlp   conditional_confidence    0.95            0.9181                  0.8763          0.2791                 0.8362          0.6973         0.6528
+      accel_only_frozen        mlp          conditional_pca    0.95            0.9857                  0.9593          0.1989                 0.8362          0.6899         0.6459
+      accel_only_frozen        mlp max_confidence_embedding    0.95            0.9325                  0.8868          0.3325                 0.8362          0.6978         0.6562
+      accel_only_frozen        mlp       max_confidence_pca    0.95            0.9469                  0.8935          0.3399                 0.8362          0.6978         0.6572
+      accel_only_frozen        svm   conditional_confidence    0.95            0.9443                  0.9103          0.1878                 0.8580          0.7039         0.6572
+      accel_only_frozen        svm          conditional_pca    0.95            0.9859                  0.9624          0.1947                 0.8580          0.7138         0.6673
+      accel_only_frozen        svm       max_confidence_pca    0.95            0.9569                  0.9234          0.2575                 0.8580          0.7094         0.6651
+accel_only_recalibrated         lr   conditional_confidence    0.95            0.9599                  0.9062          0.2231                 0.8354          0.6959         0.6501
+accel_only_recalibrated         lr          conditional_pca    0.95            0.9675                  0.9406          0.2337                 0.8354          0.6794         0.6359
+accel_only_recalibrated         lr       max_confidence_pca    0.95            0.9627                  0.8987          0.2805                 0.8354          0.6905         0.6482
+accel_only_recalibrated        mlp   conditional_confidence    0.95            0.9646                  0.9316          0.1857                 0.8362          0.7073         0.6591
+accel_only_recalibrated        mlp          conditional_pca    0.95            0.9674                  0.9462          0.2175                 0.8362          0.6888         0.6440
+accel_only_recalibrated        mlp max_confidence_embedding    0.95            0.9622                  0.9224          0.2116                 0.8362          0.6990         0.6517
+accel_only_recalibrated        mlp       max_confidence_pca    0.95            0.9642                  0.9225          0.2779                 0.8362          0.6997         0.6565
+accel_only_recalibrated        svm   conditional_confidence    0.95            0.9584                  0.9347          0.1682                 0.8580          0.7135         0.6660
+accel_only_recalibrated        svm          conditional_pca    0.95            0.9697                  0.9490          0.2343                 0.8580          0.7110         0.6650
+accel_only_recalibrated        svm       max_confidence_pca    0.95            0.9611                  0.9355          0.2501                 0.8580          0.7130         0.6675
+             clean_full         lr   conditional_confidence    0.95            0.9507                  0.9298          0.2255                 0.9436          0.8329         0.7776
+             clean_full         lr          conditional_pca    0.95            0.9730                  0.9426          0.2180                 0.9436          0.8183         0.7628
+             clean_full         lr       max_confidence_pca    0.95            0.9617                  0.9296          0.2839                 0.9436          0.8311         0.7793
+             clean_full        mlp   conditional_confidence    0.95            0.9554                  0.9425          0.1968                 0.9372          0.8342         0.7783
+             clean_full        mlp          conditional_pca    0.95            0.9709                  0.9427          0.2126                 0.9372          0.8152         0.7594
+             clean_full        mlp max_confidence_embedding    0.95            0.9596                  0.9267          0.2849                 0.9372          0.8278         0.7754
+             clean_full        mlp       max_confidence_pca    0.95            0.9623                  0.9366          0.2760                 0.9372          0.8322         0.7799
+             clean_full        svm   conditional_confidence    0.95            0.9573                  0.9467          0.1198                 0.9472          0.8358         0.7768
+             clean_full        svm          conditional_pca    0.95            0.9715                  0.9445          0.2201                 0.9472          0.8263         0.7697
+             clean_full        svm       max_confidence_pca    0.95            0.9631                  0.9444          0.2381                 0.9472          0.8364         0.7823
+       gyro_only_expert         lr   conditional_confidence    0.95            0.9631                  0.9506          0.1012                 0.8135          0.6979         0.6471
+       gyro_only_expert         lr          conditional_pca    0.95            0.9717                  0.9453          0.0776                 0.8135          0.6849         0.6334
+       gyro_only_expert         lr       max_confidence_pca    0.95            0.9708                  0.9487          0.0948                 0.8135          0.6900         0.6395
+       gyro_only_expert        mlp   conditional_confidence    0.95            0.9610                  0.9578          0.0884                 0.7873          0.6840         0.6335
+       gyro_only_expert        mlp          conditional_pca    0.95            0.9719                  0.9460          0.0809                 0.7873          0.6688         0.6188
+       gyro_only_expert        mlp max_confidence_embedding    0.95            0.9692                  0.9453          0.0967                 0.7873          0.6739         0.6237
+       gyro_only_expert        mlp       max_confidence_pca    0.95            0.9670                  0.9505          0.0868                 0.7873          0.6752         0.6250
+       gyro_only_expert        svm   conditional_confidence    0.95            0.9548                  0.9450          0.0796                 0.8057          0.7171         0.6640
+       gyro_only_expert        svm          conditional_pca    0.95            0.9666                  0.9527          0.0582                 0.8057          0.7093         0.6549
+       gyro_only_expert        svm       max_confidence_pca    0.95            0.9637                  0.9498          0.0612                 0.8057          0.7144         0.6606
+       gyro_only_frozen         lr   conditional_confidence    0.95            0.3539                  0.2775          0.8541                 0.4665          0.1694         0.1677
+       gyro_only_frozen         lr          conditional_pca    0.95            0.9917                  0.9815          0.0310                 0.4665          0.2914         0.2701
+       gyro_only_frozen         lr       max_confidence_pca    0.95            0.4047                  0.3291          0.8061                 0.4665          0.1920         0.1884
+       gyro_only_frozen        mlp   conditional_confidence    0.95            0.4630                  0.3327          0.8504                 0.5072          0.2110         0.2082
+       gyro_only_frozen        mlp          conditional_pca    0.95            0.9890                  0.9759          0.0616                 0.5072          0.3482         0.3253
+       gyro_only_frozen        mlp max_confidence_embedding    0.95            0.4577                  0.3664          0.7813                 0.5072          0.2216         0.2176
+       gyro_only_frozen        mlp       max_confidence_pca    0.95            0.5415                  0.4129          0.7691                 0.5072          0.2337         0.2290
+       gyro_only_frozen        svm   conditional_confidence    0.95            0.8516                  0.7677          0.3239                 0.4286          0.1711         0.1671
+       gyro_only_frozen        svm          conditional_pca    0.95            0.9892                  0.9797          0.0147                 0.4286          0.1839         0.1702
+       gyro_only_frozen        svm       max_confidence_pca    0.95            0.8842                  0.8098          0.2704                 0.4286          0.1723         0.1678
+ gyro_only_recalibrated         lr   conditional_confidence    0.95            0.9191                  0.9036          0.1284                 0.4665          0.2865         0.2687
+ gyro_only_recalibrated         lr          conditional_pca    0.95            0.9772                  0.9672          0.0569                 0.4665          0.2911         0.2711
+ gyro_only_recalibrated         lr       max_confidence_pca    0.95            0.9432                  0.9242          0.1068                 0.4665          0.2849         0.2667
+ gyro_only_recalibrated        mlp   conditional_confidence    0.95            0.9494                  0.9389          0.0954                 0.5072          0.3540         0.3302
+ gyro_only_recalibrated        mlp          conditional_pca    0.95            0.9769                  0.9591          0.0856                 0.5072          0.3468         0.3246
+ gyro_only_recalibrated        mlp max_confidence_embedding    0.95            0.9494                  0.9354          0.0774                 0.5072          0.3443         0.3206
+ gyro_only_recalibrated        mlp       max_confidence_pca    0.95            0.9611                  0.9457          0.0800                 0.5072          0.3490         0.3255
+ gyro_only_recalibrated        svm   conditional_confidence    0.95            0.9597                  0.8978          0.1252                 0.4286          0.1840         0.1754
+ gyro_only_recalibrated        svm          conditional_pca    0.95            0.9758                  0.9714          0.0381                 0.4286          0.1844         0.1721
+ gyro_only_recalibrated        svm       max_confidence_pca    0.95            0.9674                  0.9163          0.0921                 0.4286          0.1840         0.1744
+
+E15 TEST COVERAGE: 4536/4536 PASS
+E15 COMPLETE

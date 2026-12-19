@@ -1,0 +1,20 @@
+Official LOCO 1
+Official LOCO 2
+Official LOCO 3
+Official LOCO 4
+Official LOCO 5
+Official LOCO 6
+Official LOCO 7
+Official LOCO 8
+Official LOCO 9
+Official LOCO 10
+Official LOCO 11
+Official LOCO 12
+                 detector  target  known_acceptance  unknown_recall  known_macro_acceptance  known_macro_f1  open_macro_f1  auroc  closed_known_accuracy  oof_acceptance
+        mlp_embedding_knn    0.95            0.9652          0.3648                  0.7864          0.7257         0.6785 0.8081                 0.9372          0.9500
+mlp_embedding_mahalanobis    0.95            0.9656          0.3677                  0.8389          0.7741         0.7242 0.8185                 0.9372          0.9500
+              mlp_entropy    0.95            0.9517          0.1760                  0.8978          0.8272         0.7681 0.7156                 0.9372          0.9500
+                  mlp_msp    0.95            0.9519          0.1676                  0.8984          0.8256         0.7661 0.7139                 0.9372          0.9500
+               rf_entropy    0.95            0.9676          0.3090                  0.7996          0.7406         0.6912 0.7517                 0.9253          0.9500
+                   rf_msp    0.95            0.9510          0.2755                  0.8143          0.7800         0.7251 0.7139                 0.9253          0.9506
+               svm_margin    0.95            0.9548          0.0967                  0.9300          0.8323         0.7696 0.3503                 0.9472          0.9500

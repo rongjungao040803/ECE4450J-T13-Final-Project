@@ -1,0 +1,346 @@
+E12 DEVELOPMENT: 66 pairs, 3x(3 inner+1 outer) fits per pair; 47 candidates
+Official Test is not accessed in development.
+  pair 02/66: (1, 3)
+    nested fold 1/3: 3704 known fit/calibration, 2576 evaluation windows
+    nested fold 2/3: 3486 known fit/calibration, 2929 evaluation windows
+    nested fold 3/3: 3918 known fit/calibration, 2262 evaluation windows
+    checkpoint saved in 10.9s
+  pair 03/66: (1, 4)
+    nested fold 1/3: 3642 known fit/calibration, 2371 evaluation windows
+    nested fold 2/3: 3449 known fit/calibration, 2677 evaluation windows
+    nested fold 3/3: 3405 known fit/calibration, 2719 evaluation windows
+    checkpoint saved in 9.1s
+  pair 04/66: (1, 5)
+    nested fold 1/3: 3458 known fit/calibration, 2513 evaluation windows
+    nested fold 2/3: 3435 known fit/calibration, 2598 evaluation windows
+    nested fold 3/3: 3343 known fit/calibration, 2656 evaluation windows
+    checkpoint saved in 9.0s
+  pair 05/66: (1, 6)
+    nested fold 1/3: 3321 known fit/calibration, 2722 evaluation windows
+    nested fold 2/3: 3407 known fit/calibration, 2576 evaluation windows
+    nested fold 3/3: 3528 known fit/calibration, 2469 evaluation windows
+    checkpoint saved in 10.3s
+  pair 06/66: (1, 7)
+    nested fold 1/3: 4278 known fit/calibration, 2639 evaluation windows
+    nested fold 2/3: 4310 known fit/calibration, 2634 evaluation windows
+    nested fold 3/3: 4400 known fit/calibration, 2494 evaluation windows
+    checkpoint saved in 12.5s
+  pair 07/66: (1, 8)
+    nested fold 1/3: 4345 known fit/calibration, 2599 evaluation windows
+    nested fold 2/3: 4272 known fit/calibration, 2633 evaluation windows
+    nested fold 3/3: 4419 known fit/calibration, 2535 evaluation windows
+    checkpoint saved in 12.7s
+  pair 08/66: (1, 9)
+    nested fold 1/3: 4240 known fit/calibration, 2672 evaluation windows
+    nested fold 2/3: 4293 known fit/calibration, 2634 evaluation windows
+    nested fold 3/3: 4399 known fit/calibration, 2461 evaluation windows
+    checkpoint saved in 12.3s
+  pair 09/66: (1, 10)
+    nested fold 1/3: 4296 known fit/calibration, 2615 evaluation windows
+    nested fold 2/3: 4421 known fit/calibration, 2466 evaluation windows
+    nested fold 3/3: 4245 known fit/calibration, 2686 evaluation windows
+    checkpoint saved in 12.3s
+  pair 10/66: (1, 11)
+    nested fold 1/3: 4235 known fit/calibration, 2672 evaluation windows
+    nested fold 2/3: 4419 known fit/calibration, 2433 evaluation windows
+    nested fold 3/3: 4248 known fit/calibration, 2662 evaluation windows
+    checkpoint saved in 11.8s
+  pair 11/66: (1, 12)
+    nested fold 1/3: 4276 known fit/calibration, 2639 evaluation windows
+    nested fold 2/3: 4388 known fit/calibration, 2494 evaluation windows
+    nested fold 3/3: 4304 known fit/calibration, 2634 evaluation windows
+    checkpoint saved in 12.3s
+  pair 12/66: (2, 3)
+    nested fold 1/3: 3821 known fit/calibration, 2600 evaluation windows
+    nested fold 2/3: 3789 known fit/calibration, 2587 evaluation windows
+    nested fold 3/3: 3804 known fit/calibration, 2580 evaluation windows
+    checkpoint saved in 11.4s
+  pair 13/66: (2, 4)
+    nested fold 1/3: 3691 known fit/calibration, 2433 evaluation windows
+    nested fold 2/3: 3611 known fit/calibration, 2600 evaluation windows
+    nested fold 3/3: 3500 known fit/calibration, 2734 evaluation windows
+    checkpoint saved in 9.2s
+  pair 14/66: (2, 5)
+    nested fold 1/3: 3444 known fit/calibration, 2678 evaluation windows
+    nested fold 2/3: 3576 known fit/calibration, 2487 evaluation windows
+    nested fold 3/3: 3522 known fit/calibration, 2602 evaluation windows
+    checkpoint saved in 9.2s
+  pair 15/66: (2, 6)
+    nested fold 1/3: 3475 known fit/calibration, 2666 evaluation windows
+    nested fold 2/3: 3480 known fit/calibration, 2660 evaluation windows
+    nested fold 3/3: 3607 known fit/calibration, 2441 evaluation windows
+    checkpoint saved in 10.5s
+  pair 16/66: (2, 7)
+    nested fold 1/3: 4416 known fit/calibration, 2602 evaluation windows
+    nested fold 2/3: 4390 known fit/calibration, 2638 evaluation windows
+    nested fold 3/3: 4488 known fit/calibration, 2527 evaluation windows
+    checkpoint saved in 13.5s
+  pair 17/66: (2, 8)
+    nested fold 1/3: 4531 known fit/calibration, 2516 evaluation windows
+    nested fold 2/3: 4408 known fit/calibration, 2613 evaluation windows
+    nested fold 3/3: 4403 known fit/calibration, 2638 evaluation windows
+    checkpoint saved in 13.5s
+  pair 18/66: (2, 9)
+    nested fold 1/3: 4338 known fit/calibration, 2681 evaluation windows
+    nested fold 2/3: 4530 known fit/calibration, 2448 evaluation windows
+    nested fold 3/3: 4370 known fit/calibration, 2638 evaluation windows
+    checkpoint saved in 12.8s
+  pair 19/66: (2, 10)
+    nested fold 1/3: 4287 known fit/calibration, 2739 evaluation windows
+    nested fold 2/3: 4480 known fit/calibration, 2506 evaluation windows
+    nested fold 3/3: 4501 known fit/calibration, 2522 evaluation windows
+    checkpoint saved in 12.9s
+  pair 20/66: (2, 11)
+    nested fold 1/3: 4265 known fit/calibration, 2739 evaluation windows
+    nested fold 2/3: 4397 known fit/calibration, 2608 evaluation windows
+    nested fold 3/3: 4546 known fit/calibration, 2420 evaluation windows
+    checkpoint saved in 12.6s
+  pair 21/66: (2, 12)
+    nested fold 1/3: 4464 known fit/calibration, 2563 evaluation windows
+    nested fold 2/3: 4334 known fit/calibration, 2658 evaluation windows
+    nested fold 3/3: 4476 known fit/calibration, 2546 evaluation windows
+    checkpoint saved in 12.5s
+  pair 22/66: (3, 4)
+    nested fold 1/3: 3524 known fit/calibration, 2767 evaluation windows
+    nested fold 2/3: 3784 known fit/calibration, 2419 evaluation windows
+    nested fold 3/3: 3666 known fit/calibration, 2581 evaluation windows
+    checkpoint saved in 9.1s
+  pair 23/66: (3, 5)
+    nested fold 1/3: 3610 known fit/calibration, 2523 evaluation windows
+    nested fold 2/3: 3589 known fit/calibration, 2559 evaluation windows
+    nested fold 3/3: 3515 known fit/calibration, 2685 evaluation windows
+    checkpoint saved in 6.6s
+  pair 24/66: (3, 6)
+    nested fold 1/3: 3654 known fit/calibration, 2465 evaluation windows
+    nested fold 2/3: 3544 known fit/calibration, 2625 evaluation windows
+    nested fold 3/3: 3536 known fit/calibration, 2677 evaluation windows
+    checkpoint saved in 10.4s
+  pair 25/66: (3, 7)
+    nested fold 1/3: 4550 known fit/calibration, 2529 evaluation windows
+    nested fold 2/3: 4474 known fit/calibration, 2606 evaluation windows
+    nested fold 3/3: 4442 known fit/calibration, 2632 evaluation windows
+    checkpoint saved in 9.3s
+  pair 26/66: (3, 8)
+    nested fold 1/3: 4479 known fit/calibration, 2608 evaluation windows
+    nested fold 2/3: 4449 known fit/calibration, 2643 evaluation windows
+    nested fold 3/3: 4586 known fit/calibration, 2516 evaluation windows
+    checkpoint saved in 12.6s
+  pair 27/66: (3, 9)
+    nested fold 1/3: 4572 known fit/calibration, 2492 evaluation windows
+    nested fold 2/3: 4756 known fit/calibration, 2256 evaluation windows
+    nested fold 3/3: 4082 known fit/calibration, 3019 evaluation windows
+    checkpoint saved in 12.3s
+  pair 28/66: (3, 10)
+    nested fold 1/3: 4121 known fit/calibration, 2986 evaluation windows
+    nested fold 2/3: 4903 known fit/calibration, 2113 evaluation windows
+    nested fold 3/3: 4416 known fit/calibration, 2668 evaluation windows
+    checkpoint saved in 12.6s
+  pair 29/66: (3, 11)
+    nested fold 1/3: 4467 known fit/calibration, 2571 evaluation windows
+    nested fold 2/3: 4556 known fit/calibration, 2494 evaluation windows
+    nested fold 3/3: 4357 known fit/calibration, 2702 evaluation windows
+    checkpoint saved in 8.9s
+  pair 30/66: (3, 12)
+    nested fold 1/3: 4433 known fit/calibration, 2632 evaluation windows
+    nested fold 2/3: 4495 known fit/calibration, 2572 evaluation windows
+    nested fold 3/3: 4518 known fit/calibration, 2563 evaluation windows
+    checkpoint saved in 12.2s
+  pair 31/66: (4, 5)
+    nested fold 1/3: 3341 known fit/calibration, 2610 evaluation windows
+    nested fold 2/3: 3416 known fit/calibration, 2484 evaluation windows
+    nested fold 3/3: 3345 known fit/calibration, 2673 evaluation windows
+    checkpoint saved in 8.5s
+  pair 32/66: (4, 6)
+    nested fold 1/3: 3443 known fit/calibration, 2463 evaluation windows
+    nested fold 2/3: 3347 known fit/calibration, 2623 evaluation windows
+    nested fold 3/3: 3332 known fit/calibration, 2681 evaluation windows
+    checkpoint saved in 9.1s
+  pair 33/66: (4, 7)
+    nested fold 1/3: 4128 known fit/calibration, 2800 evaluation windows
+    nested fold 2/3: 4387 known fit/calibration, 2461 evaluation windows
+    nested fold 3/3: 4339 known fit/calibration, 2506 evaluation windows
+    checkpoint saved in 10.9s
+  pair 34/66: (4, 8)
+    nested fold 1/3: 4139 known fit/calibration, 2758 evaluation windows
+    nested fold 2/3: 4412 known fit/calibration, 2450 evaluation windows
+    nested fold 3/3: 4351 known fit/calibration, 2559 evaluation windows
+    checkpoint saved in 11.0s
+  pair 35/66: (4, 9)
+    nested fold 1/3: 4206 known fit/calibration, 2653 evaluation windows
+    nested fold 2/3: 4296 known fit/calibration, 2554 evaluation windows
+    nested fold 3/3: 4296 known fit/calibration, 2560 evaluation windows
+    checkpoint saved in 10.6s
+  pair 36/66: (4, 10)
+    nested fold 1/3: 4217 known fit/calibration, 2634 evaluation windows
+    nested fold 2/3: 4382 known fit/calibration, 2457 evaluation windows
+    nested fold 3/3: 4229 known fit/calibration, 2676 evaluation windows
+    checkpoint saved in 10.7s
+  pair 37/66: (4, 11)
+    nested fold 1/3: 4298 known fit/calibration, 2517 evaluation windows
+    nested fold 2/3: 4209 known fit/calibration, 2637 evaluation windows
+    nested fold 3/3: 4261 known fit/calibration, 2613 evaluation windows
+    checkpoint saved in 10.8s
+  pair 38/66: (4, 12)
+    nested fold 1/3: 4186 known fit/calibration, 2684 evaluation windows
+    nested fold 2/3: 4396 known fit/calibration, 2457 evaluation windows
+    nested fold 3/3: 4252 known fit/calibration, 2626 evaluation windows
+    checkpoint saved in 10.4s
+  pair 39/66: (5, 6)
+    nested fold 1/3: 3321 known fit/calibration, 2489 evaluation windows
+    nested fold 2/3: 3332 known fit/calibration, 2640 evaluation windows
+    nested fold 3/3: 3209 known fit/calibration, 2638 evaluation windows
+    checkpoint saved in 8.7s
+  pair 40/66: (5, 7)
+    nested fold 1/3: 4060 known fit/calibration, 2738 evaluation windows
+    nested fold 2/3: 4247 known fit/calibration, 2533 evaluation windows
+    nested fold 3/3: 4287 known fit/calibration, 2496 evaluation windows
+    checkpoint saved in 7.7s
+  pair 41/66: (5, 8)
+    nested fold 1/3: 4247 known fit/calibration, 2543 evaluation windows
+    nested fold 2/3: 4224 known fit/calibration, 2579 evaluation windows
+    nested fold 3/3: 4171 known fit/calibration, 2645 evaluation windows
+    checkpoint saved in 10.7s
+  pair 42/66: (5, 9)
+    nested fold 1/3: 4124 known fit/calibration, 2614 evaluation windows
+    nested fold 2/3: 4130 known fit/calibration, 2666 evaluation windows
+    nested fold 3/3: 4284 known fit/calibration, 2487 evaluation windows
+    checkpoint saved in 10.5s
+  pair 43/66: (5, 10)
+    nested fold 1/3: 4224 known fit/calibration, 2543 evaluation windows
+    nested fold 2/3: 4198 known fit/calibration, 2579 evaluation windows
+    nested fold 3/3: 4146 known fit/calibration, 2645 evaluation windows
+    checkpoint saved in 10.6s
+  pair 44/66: (5, 11)
+    nested fold 1/3: 4112 known fit/calibration, 2633 evaluation windows
+    nested fold 2/3: 4225 known fit/calibration, 2511 evaluation windows
+    nested fold 3/3: 4171 known fit/calibration, 2623 evaluation windows
+    checkpoint saved in 7.7s
+  pair 45/66: (5, 12)
+    nested fold 1/3: 4067 known fit/calibration, 2716 evaluation windows
+    nested fold 2/3: 4200 known fit/calibration, 2579 evaluation windows
+    nested fold 3/3: 4307 known fit/calibration, 2472 evaluation windows
+    checkpoint saved in 10.6s
+  pair 46/66: (6, 7)
+    nested fold 1/3: 4116 known fit/calibration, 2718 evaluation windows
+    nested fold 2/3: 4233 known fit/calibration, 2524 evaluation windows
+    nested fold 3/3: 4265 known fit/calibration, 2525 evaluation windows
+    checkpoint saved in 12.9s
+  pair 47/66: (6, 8)
+    nested fold 1/3: 4081 known fit/calibration, 2761 evaluation windows
+    nested fold 2/3: 4298 known fit/calibration, 2450 evaluation windows
+    nested fold 3/3: 4283 known fit/calibration, 2556 evaluation windows
+    checkpoint saved in 12.8s
+  pair 48/66: (6, 9)
+    nested fold 1/3: 3921 known fit/calibration, 2934 evaluation windows
+    nested fold 2/3: 4451 known fit/calibration, 2229 evaluation windows
+    nested fold 3/3: 4186 known fit/calibration, 2604 evaluation windows
+    checkpoint saved in 12.2s
+  pair 49/66: (6, 10)
+    nested fold 1/3: 4209 known fit/calibration, 2566 evaluation windows
+    nested fold 2/3: 4120 known fit/calibration, 2665 evaluation windows
+    nested fold 3/3: 4259 known fit/calibration, 2536 evaluation windows
+    checkpoint saved in 12.2s
+  pair 50/66: (6, 11)
+    nested fold 1/3: 4134 known fit/calibration, 2636 evaluation windows
+    nested fold 2/3: 4249 known fit/calibration, 2507 evaluation windows
+    nested fold 3/3: 4145 known fit/calibration, 2624 evaluation windows
+    checkpoint saved in 12.7s
+  pair 51/66: (6, 12)
+    nested fold 1/3: 4179 known fit/calibration, 2604 evaluation windows
+    nested fold 2/3: 4275 known fit/calibration, 2450 evaluation windows
+    nested fold 3/3: 4140 known fit/calibration, 2713 evaluation windows
+    checkpoint saved in 12.4s
+  pair 52/66: (7, 8)
+    nested fold 1/3: 5019 known fit/calibration, 2705 evaluation windows
+    nested fold 2/3: 5259 known fit/calibration, 2455 evaluation windows
+    nested fold 3/3: 5116 known fit/calibration, 2607 evaluation windows
+    checkpoint saved in 16.0s
+  pair 53/66: (7, 9)
+    nested fold 1/3: 5107 known fit/calibration, 2575 evaluation windows
+    nested fold 2/3: 5110 known fit/calibration, 2579 evaluation windows
+    nested fold 3/3: 5073 known fit/calibration, 2613 evaluation windows
+    checkpoint saved in 15.2s
+  pair 54/66: (7, 10)
+    nested fold 1/3: 5029 known fit/calibration, 2668 evaluation windows
+    nested fold 2/3: 5148 known fit/calibration, 2541 evaluation windows
+    nested fold 3/3: 5143 known fit/calibration, 2558 evaluation windows
+    checkpoint saved in 15.6s
+  pair 55/66: (7, 11)
+    nested fold 1/3: 5113 known fit/calibration, 2551 evaluation windows
+    nested fold 2/3: 5070 known fit/calibration, 2607 evaluation windows
+    nested fold 3/3: 5077 known fit/calibration, 2609 evaluation windows
+    checkpoint saved in 10.9s
+  pair 56/66: (7, 12)
+    nested fold 1/3: 5031 known fit/calibration, 2668 evaluation windows
+    nested fold 2/3: 5144 known fit/calibration, 2549 evaluation windows
+    nested fold 3/3: 5151 known fit/calibration, 2550 evaluation windows
+    checkpoint saved in 15.3s
+  pair 57/66: (8, 9)
+    nested fold 1/3: 5023 known fit/calibration, 2681 evaluation windows
+    nested fold 2/3: 5093 known fit/calibration, 2607 evaluation windows
+    nested fold 3/3: 5222 known fit/calibration, 2479 evaluation windows
+    checkpoint saved in 15.1s
+  pair 58/66: (8, 10)
+    nested fold 1/3: 4977 known fit/calibration, 2742 evaluation windows
+    nested fold 2/3: 5164 known fit/calibration, 2540 evaluation windows
+    nested fold 3/3: 5227 known fit/calibration, 2485 evaluation windows
+    checkpoint saved in 15.0s
+  pair 59/66: (8, 11)
+    nested fold 1/3: 5110 known fit/calibration, 2573 evaluation windows
+    nested fold 2/3: 5162 known fit/calibration, 2529 evaluation windows
+    nested fold 3/3: 5036 known fit/calibration, 2665 evaluation windows
+    checkpoint saved in 15.1s
+  pair 60/66: (8, 12)
+    nested fold 1/3: 5070 known fit/calibration, 2646 evaluation windows
+    nested fold 2/3: 5145 known fit/calibration, 2572 evaluation windows
+    nested fold 3/3: 5159 known fit/calibration, 2549 evaluation windows
+    checkpoint saved in 15.2s
+  pair 61/66: (9, 10)
+    nested fold 1/3: 5017 known fit/calibration, 2655 evaluation windows
+    nested fold 2/3: 5054 known fit/calibration, 2627 evaluation windows
+    nested fold 3/3: 5193 known fit/calibration, 2485 evaluation windows
+    checkpoint saved in 14.7s
+  pair 62/66: (9, 11)
+    nested fold 1/3: 4926 known fit/calibration, 2731 evaluation windows
+    nested fold 2/3: 5109 known fit/calibration, 2551 evaluation windows
+    nested fold 3/3: 5169 known fit/calibration, 2485 evaluation windows
+    checkpoint saved in 15.0s
+  pair 63/66: (9, 12)
+    nested fold 1/3: 4952 known fit/calibration, 2731 evaluation windows
+    nested fold 2/3: 5163 known fit/calibration, 2513 evaluation windows
+    nested fold 3/3: 5155 known fit/calibration, 2523 evaluation windows
+    checkpoint saved in 14.9s
+  pair 64/66: (10, 11)
+    nested fold 1/3: 4977 known fit/calibration, 2695 evaluation windows
+    nested fold 2/3: 5113 known fit/calibration, 2548 evaluation windows
+    nested fold 3/3: 5144 known fit/calibration, 2524 evaluation windows
+    checkpoint saved in 14.7s
+  pair 65/66: (10, 12)
+    nested fold 1/3: 5101 known fit/calibration, 2598 evaluation windows
+    nested fold 2/3: 5032 known fit/calibration, 2655 evaluation windows
+    nested fold 3/3: 5167 known fit/calibration, 2514 evaluation windows
+    checkpoint saved in 15.0s
+  pair 66/66: (11, 12)
+    nested fold 1/3: 5125 known fit/calibration, 2542 evaluation windows
+    nested fold 2/3: 4988 known fit/calibration, 2679 evaluation windows
+    nested fold 3/3: 5127 known fit/calibration, 2546 evaluation windows
+    checkpoint saved in 14.8s
+Pairs complete: 66/66; new this run: 65
+
+FROZEN PRIMARY CASCADE SELECTIONS
+ outer_unknown                   candidate         selection_status  known_acceptance  unknown_recall  open_macro_f1  secondary_invocation
+             1 S2_knn_entropy_lo85_early50 constraints_and_gain_met            0.9616          0.3364         0.7551                0.0959
+             2     S4_knn_pca_lo85_early50 constraints_and_gain_met            0.9634          0.2938         0.7365                0.0905
+             3     S4_knn_pca_lo50_early50 constraints_and_gain_met            0.9638          0.2525         0.7304                0.3483
+             4 S1_entropy_knn_lo75_early50 constraints_and_gain_met            0.9603          0.3373         0.7566                0.2068
+             5 S1_entropy_knn_lo50_early50 constraints_and_gain_met            0.9651          0.3811         0.7593                0.4062
+             6 S1_entropy_knn_lo75_early50 constraints_and_gain_met            0.9659          0.2377         0.7340                0.2151
+             7 S2_knn_entropy_lo50_early50 constraints_and_gain_met            0.9619          0.2823         0.7576                0.3328
+             8 S2_knn_entropy_lo50_early25 constraints_and_gain_met            0.9590          0.2812         0.7479                0.3750
+             9 S2_knn_entropy_lo75_early50 constraints_and_gain_met            0.9620          0.3312         0.7702                0.1633
+            10 S2_knn_entropy_lo75_early50 constraints_and_gain_met            0.9624          0.3774         0.7864                0.1540
+            11 S2_knn_entropy_lo50_early50 constraints_and_gain_met            0.9642          0.3547         0.7750                0.3253
+            12 S2_knn_entropy_lo75_early50 constraints_and_gain_met            0.9650          0.3964         0.7964                0.1568
+Current invocation elapsed: 772.6s
+E12 DEVELOPMENT: COMPLETE
+E12 SELECTION FREEZE: PASS

@@ -1,0 +1,107 @@
+{
+  "bootstrap": "2000 paired whole-subject resamples of nine official test subjects. Same multiplicities shared across all 12 LOCO runs and all methods. Condition on all twelve classes represented; percentile intervals are descriptive, not confirmatory; no independent test claim.",
+  "cascade_labels": [
+    "e8_knn_conditional_percentile",
+    "entropy_conditional",
+    "pca_128_raw",
+    "S1_entropy_knn",
+    "S2_knn_entropy",
+    "S3_entropy_pca",
+    "always_entropy_rank_knn_rank_max",
+    "selected_cascade",
+    "selected_fusion"
+  ],
+  "conditions": "full, strict accel-only expert, strict gyro-only expert; historical perturbation results indexed separately",
+  "data_sha256": {
+    "Test/X_test.txt": "25df402f6619099aaad8e16cee2b883e294bd1997461876784dc66fb93f68970",
+    "Test/subject_id_test.txt": "47bcff1a4710fbbce70f31e672a978129bd23d88b3751ced18e4718c9e07a29b",
+    "Test/y_test.txt": "7057de0aef56be9d94ed86b6ae805f62fe8fa99c10e5135b6292fa54cf97ea3b",
+    "Train/X_train.txt": "f1a592003951d20aa10000c46896e1f3e43ae010a5dbc5a055032f74706e21be",
+    "Train/subject_id_train.txt": "9293a09bf1581c2f04a87b793fd551fce60e862bdd97f4932326fab039ae87da",
+    "Train/y_train.txt": "d7b324ab77967687c49bf8d894e6ea440896bb50642ad4ab5ab9323731170dc0"
+  },
+  "ensemble_specs": [
+    [
+      "max_entropy_proto4",
+      "ensemble_adjusted_median"
+    ],
+    [
+      "max_entropy_proto4",
+      "ensemble_bonferroni"
+    ],
+    [
+      "max_entropy_knn9",
+      "ensemble_adjusted_median"
+    ],
+    [
+      "knn_raw",
+      "ensemble_bonferroni"
+    ],
+    [
+      "entropy_conditional",
+      "ensemble_adjusted_median"
+    ]
+  ],
+  "experiment": "frozen comparative evaluation; no new model tuning",
+  "historical_sha256": {
+    "extensions/open_set_recognition/results/00_baseline_verification/recomputed_loco_metrics.csv": "5b08fb516f67f222eed7aec56dcf4247baf8ff340d868b960d30d42f8e714b1f",
+    "extensions/open_set_recognition/results/01_detector_complementarity/combination_by_activity.csv": "fdc341781a172899bee66acbcfd836504cbcf4316b50373bffbc89b2cb79bc3a",
+    "extensions/open_set_recognition/results/02_alternative_novelty_scores/loco_metrics.csv": "966e5da19806263a9468c98024ee36029e61158dafbfbc48a26add466ef5af18",
+    "extensions/open_set_recognition/results/03_class_conditional_calibration/all_loco_metrics.csv": "25bc80ccf959d73df03b09d070a5d4b5bf5e51e282cdc381adf59f018403ffb1",
+    "extensions/open_set_recognition/results/04_hybrid_recognition/fusion_loco_metrics.csv": "ac1b2afd38945736a4a9f1586d50733cb5fce8377d16a3eee94eaabc165073df",
+    "extensions/open_set_recognition/results/04_hybrid_recognition/hybrid_loco_metrics.csv": "fb51a0b4a7bd87704262c424cbb9e8fe2de437676b610f2a7c35ef42aa0cc95c",
+    "extensions/open_set_recognition/results/05_multiple_unknown_activities/pair_metrics.csv": "40d1a12f65898c036bb136d40b6a6b219db6cea24687f7b6113a202585a45c76",
+    "extensions/open_set_recognition/results/05_multiple_unknown_activities/summary.csv": "dbb72c1553d0d4f754c161a40cff4ddf64867e7bc2cea3729d10fc54956f45b0",
+    "extensions/open_set_recognition/results/06_sensor_robustness/feature_mapping.csv": "802d0560d737c647e5094632286be0adbc571c7031837dcfbe11ae0da8deb061",
+    "extensions/open_set_recognition/results/06_sensor_robustness/loco_metrics.csv": "b678bde4f622c9f95329e9cf83794c61d1f71e0cf0f972ed2beb90392cdb0a62",
+    "extensions/open_set_recognition/results/06_sensor_robustness/summary.csv": "8f2c22da7ecca9e63867d125e8e565d5b0ef7afb8f57e534865dc3bae207442b",
+    "extensions/open_set_recognition/results/07_final_synthesis/completeness_audit.csv": "a87e58556caa32220cb198f590a5aa48da122a44ae7a70e09925d4692ff92190",
+    "extensions/open_set_recognition/results/08_knn_calibration/loco_metrics.csv": "92862d39a70e6f113f693015e6e96e02e464e64a5527b3e3becfab2f4cd7d5b9",
+    "extensions/open_set_recognition/results/09_robust_geometry/loco_metrics.csv": "09fd5c182f0a37501f858e4d1dfa5da27ea151ad079cad16ee566bd5155cf4f1",
+    "extensions/open_set_recognition/results/09_robust_geometry/seed_averaged_loco_metrics.csv": "c215338301b5b2f6cd319e5a7be54cec2a03f41b77559a2ce3155368175e2f6b",
+    "extensions/open_set_recognition/results/09_robust_geometry/summary.csv": "eb98e42617c6acd157655f560d48a3665ae18084f05f1cf8c11ccd5ddbcac570",
+    "extensions/open_set_recognition/results/10_optimized_fusion/test_loco_metrics_harmonized.csv": "6310e0748fa101a09dbf7b33e8a7d12646eb33d1b93617af205b723267e66e6d",
+    "extensions/open_set_recognition/results/11_final_robustness/combined_loco_metrics.csv": "041b4da98279f9b6cc8df257edeadaada574254f969090ef0eef92dc85d7c762",
+    "extensions/open_set_recognition/results/11_final_robustness/robustness_summary.csv": "04cd4d18a58ed1e61cfdba4e464cbea41e68ed6e044c880e801697e199b5e10d",
+    "extensions/open_set_recognition/results/12_cascaded_recognition/robustness_summary.csv": "29a8027bdbdae9de9f7e93400274cfceafa1ebef589e9c6ade1dcf735d766cea",
+    "extensions/open_set_recognition/results/12_cascaded_recognition/selection_freeze.json": "c3e29f58117e851601344f9a95f8cd2a98a9049f7aad5dd9b3f53d057007636d",
+    "extensions/open_set_recognition/results/12_cascaded_recognition/test_loco_metrics.csv": "3fbc71e099d74b4dec4c85f7e8101893c69e8bb3c16aae2fefcfb5e88697cc2b",
+    "extensions/open_set_recognition/results/12_cascaded_recognition/timing_batched_summary.csv": "de61b6c39f2c463513cdf189b191a7fa404c971fa3a5c4756677c949ef585be7",
+    "extensions/open_set_recognition/results/13_nonlinear_representation/freeze.json": "41d256977864c2a7fda6951fe9ea0b0965bef98a8923c68cc855ebcc9408c977",
+    "extensions/open_set_recognition/results/13_nonlinear_representation/test_loco_metrics.csv": "e877f4d9026329c4c1b4e192890cc9e045e4e7fb62d7652c7f9c9b940d154eda",
+    "extensions/open_set_recognition/results/14_nonlinear_hybrids/loco_metrics.csv": "4624351742ce0cc57c67f795846ee2fd5437a163fae358806a550210aeda6e4f",
+    "extensions/open_set_recognition/results/15_sensor_experts/freeze.json": "89d70a848633ae6d4a8498fb47acf3bcab189014fd29d51ed58485cdf0cd8e32",
+    "extensions/open_set_recognition/results/15_sensor_experts/test_loco_metrics.csv": "10ed9e85266fea918b895509307fa7b5cfa2d28177223de239f20054962fc661",
+    "extensions/open_set_recognition/results/15_sensor_experts/test_summary.csv": "6306cca802d3535bfb3c3fa7fa8c09df7ade4d91b9c6abe4d0d7df5e9b397fa1",
+    "extensions/open_set_recognition/results/16_corruption_aware/expert_comparison.csv": "ef8cd87c59b1a9e897b6f90a6f437a3937e142546f0e2eb5e3bd408034cefc57",
+    "extensions/open_set_recognition/results/16_corruption_aware/test_loco_metrics.csv": "f4426c3d009a27b51f5017c704a095ca8a087b03b02a7dfb5ca05ef565089b5d",
+    "extensions/open_set_recognition/results/16_corruption_aware/test_summary.csv": "4110f8486a80b30fd866aa0bc03fadbb40191dfe6f56c65f7c77ba387b124dbe",
+    "extensions/open_set_recognition/results/17_compact_prototypes/freeze.json": "9fb0fa6b304fd3ac74d4700bd5a700241225a7b0a671818dc22e10f9347e7920",
+    "extensions/open_set_recognition/results/17_compact_prototypes/geometry_timing_summary.csv": "a57d8d9172912828faab86caea34404129ccb3b24a07a25ab96a6f33ca5274aa",
+    "extensions/open_set_recognition/results/17_compact_prototypes/test_loco_metrics.csv": "88be4b6e933704c48fcf7f7a686db2f207c9bc446b03105126661f0adfcfc996",
+    "extensions/open_set_recognition/results/18_learned_fusion/freeze.json": "0aca701a8c9c1a44a66e731fc5ca073df17f0af384eb0b8995ef66cb1945cdd8",
+    "extensions/open_set_recognition/results/18_learned_fusion/proxy_summary.csv": "c4135b5ace042a68dd8fb8f8bd08a8684fccbd6ed1c1393ef918a95869d73285",
+    "extensions/open_set_recognition/results/18_learned_fusion/test_loco_metrics.csv": "8e45d2b15349704e6125e49285abc5c8c9d7b13d8a867b231ce09babaec5a2d9",
+    "extensions/open_set_recognition/results/19_matched_calibration/freeze.json": "1807e54b1ff1b60ebc537d2084f9e7fb361a51ea23ffb1304384e72c4b394669",
+    "extensions/open_set_recognition/results/19_matched_calibration/test_loco_metrics.csv": "3a7898eef8cfe15194aa01cb86cf9b0cfc42b2007c9bbd1aa2e009445e8a67e7",
+    "extensions/open_set_recognition/results/19_matched_calibration/test_member_metrics.csv": "beaf8490280a960882ba502a91e7733723df04a7c48292ad985cbb4a5d6c791b",
+    "extensions/open_set_recognition/results/19_matched_calibration/test_paired_delta_summary.csv": "2cc6b21154e12d04b8d2410174496ef3b1f2072aad8a65c761296f7651940ae0",
+    "extensions/open_set_recognition/src/e12_cascaded_recognition.py": "1fc3b2d4228a8bd17a6c28ab7c45556492b40c9fd466237568f77df6b2dead8f",
+    "extensions/open_set_recognition/src/e13_nonlinear.py": "e55e20dc61d4d93331a6b59ae2186551641a6bc29ef71674b04c1bd6e5fcd7c0",
+    "extensions/open_set_recognition/src/e15_sensor_experts.py": "4e7b21169149b5c743df8c5e45327aef98e0ce78a80ed7555a8c1242380208b8",
+    "extensions/open_set_recognition/src/e17_compact_prototypes.py": "4441150ea1eaf19a377a41409a7807f57a0753a57cebcd69884afe26908f6c08",
+    "extensions/open_set_recognition/src/e18_learned_fusion.py": "e8650b1cee94f7250234c62076bb5861d424a52499bb1413e7ee98ca8ad19174",
+    "extensions/open_set_recognition/src/e19_matched_calibration.py": "2e20735d3eea56f2c782bdf3a4ef3bdf9197738fb7653b41f3e634c831f396f3"
+  },
+  "n_boot": 2000,
+  "primary": 0.95,
+  "seed": 20261218,
+  "selection": "Shortlist fixed from previous exploratory results. No new test fitting, selection or calibration. E12 geometry references reconstructed by original helper on known Train data only. Historical catalog is descriptive and may contain redundant configurations.",
+  "source_sha256": "81c291b47a8589e9fb209ef8435972bfd307aa39f4eb921aefc9d9757319d018",
+  "targets": [
+    0.9,
+    0.95,
+    0.98
+  ],
+  "temporal": "E20 skipped: no verified chronological window/recording index in local HAPT."
+}

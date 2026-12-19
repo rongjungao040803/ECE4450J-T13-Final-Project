@@ -1,0 +1,7 @@
+check,metric,max_absolute_difference
+E0_MSP_parity,known_acceptance,0.0
+E0_MSP_parity,unknown_recall,0.0
+E0_MSP_parity,known_macro_f1,2.220446049250313e-16
+E0_MSP_parity,open_macro_f1,0.0
+E0_MSP_parity,auroc,0.0
+E3_MSP_known_only_parity,known_only_macro_f1,0.0

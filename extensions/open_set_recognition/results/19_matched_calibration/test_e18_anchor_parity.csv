@@ -1,0 +1,9 @@
+metric,max_absolute_difference
+known_acceptance,1.1102230246251565e-16
+known_macro_acceptance,1.1102230246251565e-16
+unknown_recall,1.1102230246251565e-16
+known_macro_f1,0.0
+open_macro_f1,0.0
+auroc,1.1102230246251565e-16
+closed_known_accuracy,1.1102230246251565e-16
+threshold,3.552713678800501e-15

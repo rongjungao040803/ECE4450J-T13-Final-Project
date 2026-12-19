@@ -1,0 +1,122 @@
+TEST LOCO 01: 324 rows; E15 parity PASS; 14.0s
+TEST LOCO 02: 324 rows; E15 parity PASS; 13.5s
+TEST LOCO 03: 324 rows; E15 parity PASS; 13.9s
+TEST LOCO 04: 324 rows; E15 parity PASS; 12.3s
+TEST LOCO 05: 324 rows; E15 parity PASS; 12.2s
+TEST LOCO 06: 324 rows; E15 parity PASS; 13.3s
+TEST LOCO 07: 324 rows; E15 parity PASS; 16.9s
+TEST LOCO 08: 324 rows; E15 parity PASS; 15.5s
+TEST LOCO 09: 324 rows; E15 parity PASS; 17.0s
+TEST LOCO 10: 324 rows; E15 parity PASS; 15.4s
+TEST LOCO 11: 324 rows; E15 parity PASS; 16.7s
+TEST LOCO 12: 324 rows; E15 parity PASS; 15.2s
+
+FULL - TOP OBSERVED F1 (exploratory)
+classifier        detector    calibration  known_acceptance  known_macro_acceptance  unknown_recall  open_macro_f1  auroc
+       svm proto_04_radius confidence_max            0.9679                  0.9523          0.1998         0.7846 0.6679
+       svm    proto_04_raw confidence_max            0.9638                  0.9481          0.2354         0.7840 0.7128
+       svm proto_01_radius confidence_max            0.9680                  0.9542          0.1766         0.7835 0.6283
+       svm          knn_01 confidence_max            0.9667                  0.9468          0.2113         0.7835 0.7122
+       svm    proto_32_raw confidence_max            0.9653                  0.9479          0.2088         0.7832 0.7066
+       svm    proto_16_raw confidence_max            0.9652                  0.9479          0.2142         0.7831 0.7137
+       svm    proto_08_raw confidence_max            0.9652                  0.9482          0.2048         0.7827 0.7126
+       svm    proto_01_raw confidence_max            0.9631                  0.9444          0.2381         0.7823 0.7074
+
+FULL - HIGHEST ELIGIBLE RECALL
+classifier     detector    calibration  known_acceptance  known_macro_acceptance  unknown_recall  open_macro_f1  auroc
+        lr proto_01_raw confidence_max            0.9617                  0.9296          0.2839         0.7793 0.7744
+       mlp proto_01_raw confidence_max            0.9623                  0.9366          0.2760         0.7799 0.7746
+        lr proto_04_raw confidence_max            0.9622                  0.9297          0.2670         0.7785 0.7779
+       mlp proto_04_raw confidence_max            0.9626                  0.9361          0.2636         0.7786 0.7796
+        lr proto_32_raw confidence_max            0.9653                  0.9367          0.2585         0.7804 0.7756
+       mlp proto_32_raw confidence_max            0.9654                  0.9423          0.2576         0.7806 0.7792
+       svm proto_01_raw         global            0.9772                  0.9037          0.2572         0.7592 0.8112
+        lr proto_01_raw         global            0.9772                  0.9037          0.2572         0.7498 0.8112
+
+ACCEL - TOP OBSERVED F1 (exploratory)
+classifier        detector    calibration  known_acceptance  known_macro_acceptance  unknown_recall  open_macro_f1  auroc
+       svm    proto_32_raw confidence_max            0.9590                  0.9446          0.2320         0.7469 0.6834
+       svm    proto_16_raw confidence_max            0.9586                  0.9444          0.2340         0.7466 0.6885
+       svm          knn_01 confidence_max            0.9597                  0.9472          0.2206         0.7465 0.6892
+       svm    proto_01_raw confidence_max            0.9563                  0.9428          0.2453         0.7464 0.6895
+       svm    proto_04_raw confidence_max            0.9562                  0.9460          0.2357         0.7464 0.6883
+       svm proto_01_radius confidence_max            0.9611                  0.9541          0.2096         0.7464 0.6093
+       svm    proto_08_raw confidence_max            0.9582                  0.9465          0.2386         0.7458 0.6896
+       svm          knn_09 confidence_max            0.9600                  0.9452          0.2091         0.7453 0.6796
+
+ACCEL - HIGHEST ELIGIBLE RECALL
+classifier     detector    calibration  known_acceptance  known_macro_acceptance  unknown_recall  open_macro_f1  auroc
+        lr proto_01_raw confidence_max            0.9583                  0.9132          0.3104         0.7372 0.7750
+        lr proto_08_raw confidence_max            0.9594                  0.9176          0.3068         0.7383 0.7741
+        lr proto_04_raw confidence_max            0.9580                  0.9165          0.3064         0.7388 0.7760
+        lr proto_32_raw confidence_max            0.9604                  0.9187          0.3049         0.7382 0.7744
+        lr proto_16_raw confidence_max            0.9601                  0.9178          0.3025         0.7386 0.7744
+        lr       knn_01 confidence_max            0.9613                  0.9168          0.2982         0.7377 0.7787
+       mlp proto_04_raw         global            0.9689                  0.9109          0.2917         0.7221 0.8098
+       svm proto_04_raw         global            0.9689                  0.9109          0.2917         0.7302 0.8098
+
+GYRO - TOP OBSERVED F1 (exploratory)
+classifier        detector    calibration  known_acceptance  known_macro_acceptance  unknown_recall  open_macro_f1  auroc
+       svm          knn_01 confidence_max            0.9647                  0.9532          0.0670         0.6626 0.6343
+       svm proto_04_radius confidence_max            0.9756                  0.9658          0.0446         0.6623 0.5985
+       svm    proto_32_raw confidence_max            0.9641                  0.9533          0.0662         0.6623 0.6336
+       svm    proto_16_raw confidence_max            0.9643                  0.9533          0.0643         0.6622 0.6377
+       svm          knn_09 confidence_max            0.9645                  0.9513          0.0657         0.6620 0.6406
+       svm proto_32_radius confidence_max            0.9682                  0.9619          0.0526         0.6618 0.5842
+       svm proto_08_radius confidence_max            0.9713                  0.9635          0.0498         0.6617 0.6172
+       svm proto_16_radius confidence_max            0.9710                  0.9637          0.0468         0.6615 0.6001
+
+GYRO - HIGHEST ELIGIBLE RECALL
+classifier     detector    calibration  known_acceptance  known_macro_acceptance  unknown_recall  open_macro_f1  auroc
+        lr       knn_01 confidence_max            0.9723                  0.9438          0.1095         0.6414 0.6855
+        lr       knn_09 confidence_max            0.9713                  0.9443          0.1060         0.6409 0.6854
+        lr proto_16_raw confidence_max            0.9708                  0.9474          0.1051         0.6421 0.6829
+        lr proto_32_raw confidence_max            0.9712                  0.9459          0.1046         0.6419 0.6829
+        lr proto_08_raw confidence_max            0.9707                  0.9483          0.1024         0.6411 0.6829
+       mlp proto_32_raw    conditional            0.9708                  0.9494          0.0954         0.6215 0.6712
+        lr proto_04_raw confidence_max            0.9711                  0.9494          0.0951         0.6408 0.6816
+        lr proto_01_raw confidence_max            0.9708                  0.9487          0.0948         0.6395 0.6780
+
+GEOMETRY-ONLY TIMING AND REFERENCE STORAGE
+ mode        detector  seconds  windows  reference_vectors  reference_array_bytes  speedup_vs_knn09  reference_compression_vs_knn09
+accel          knn_01   0.0448   3162.0            7119.75              7290624.0            1.1208                          1.0000
+accel          knn_09   0.0503   3162.0            7119.75              7290624.0            1.0000                          1.0000
+accel proto_01_radius   0.0082   3162.0              11.00                11352.0            6.1446                        642.2326
+accel    proto_01_raw   0.0083   3162.0              11.00                11264.0            6.0582                        647.2500
+accel proto_04_radius   0.0113   3162.0              44.00                45408.0            4.4462                        160.5581
+accel    proto_04_raw   0.0116   3162.0              44.00                45056.0            4.3296                        161.8125
+accel proto_08_radius   0.0173   3162.0              88.00                90816.0            2.9089                         80.2791
+accel    proto_08_raw   0.0172   3162.0              88.00                90112.0            2.9208                         80.9062
+accel proto_16_radius   0.0297   3162.0             176.00               181632.0            1.6895                         40.1395
+accel    proto_16_raw   0.0266   3162.0             176.00               180224.0            1.8863                         40.4531
+accel proto_32_radius   0.0471   3162.0             343.75               354750.0            1.0679                         20.5514
+accel    proto_32_raw   0.0475   3162.0             343.75               352000.0            1.0592                         20.7120
+ full          knn_01   0.0486   3162.0            7119.75              7290624.0            1.1192                          1.0000
+ full          knn_09   0.0544   3162.0            7119.75              7290624.0            1.0000                          1.0000
+ full proto_01_radius   0.0140   3162.0              11.00                11352.0            3.8761                        642.2326
+ full    proto_01_raw   0.0122   3162.0              11.00                11264.0            4.4707                        647.2500
+ full proto_04_radius   0.0166   3162.0              44.00                45408.0            3.2811                        160.5581
+ full    proto_04_raw   0.0153   3162.0              44.00                45056.0            3.5515                        161.8125
+ full proto_08_radius   0.0214   3162.0              88.00                90816.0            2.5444                         80.2791
+ full    proto_08_raw   0.0206   3162.0              88.00                90112.0            2.6401                         80.9062
+ full proto_16_radius   0.0310   3162.0             176.00               181632.0            1.7529                         40.1395
+ full    proto_16_raw   0.0324   3162.0             176.00               180224.0            1.6778                         40.4531
+ full proto_32_radius   0.0520   3162.0             343.75               354750.0            1.0460                         20.5514
+ full    proto_32_raw   0.0513   3162.0             343.75               352000.0            1.0600                         20.7120
+ gyro          knn_01   0.0414   3162.0            7119.75              7290624.0            1.1173                          1.0000
+ gyro          knn_09   0.0463   3162.0            7119.75              7290624.0            1.0000                          1.0000
+ gyro proto_01_radius   0.0058   3162.0              11.00                11352.0            7.9200                        642.2326
+ gyro    proto_01_raw   0.0060   3162.0              11.00                11264.0            7.6997                        647.2500
+ gyro proto_04_radius   0.0092   3162.0              44.00                45408.0            5.0119                        160.5581
+ gyro    proto_04_raw   0.0097   3162.0              44.00                45056.0            4.7809                        161.8125
+ gyro proto_08_radius   0.0147   3162.0              88.00                90816.0            3.1529                         80.2791
+ gyro    proto_08_raw   0.0141   3162.0              88.00                90112.0            3.2823                         80.9062
+ gyro proto_16_radius   0.0260   3162.0             176.00               181632.0            1.7795                         40.1395
+ gyro    proto_16_raw   0.0245   3162.0             176.00               180224.0            1.8885                         40.4531
+ gyro proto_32_radius   0.0444   3162.0             343.75               354750.0            1.0429                         20.5514
+ gyro    proto_32_raw   0.0434   3162.0             343.75               352000.0            1.0667                         20.7120
+
+E17 E15 TEST PARITY: PASS
+E17 TEST COVERAGE: 3888/3888 PASS
+E17 TIMING COVERAGE: 1296/1296 PASS
+E17 COMPLETE

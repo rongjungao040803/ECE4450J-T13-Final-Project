@@ -1,0 +1,41 @@
+Official LOCO 01: PASS
+Official LOCO 02: PASS
+Official LOCO 03: PASS
+Official LOCO 04: PASS
+Official LOCO 05: PASS
+Official LOCO 06: PASS
+Official LOCO 07: PASS
+Official LOCO 08: PASS
+Official LOCO 09: PASS
+Official LOCO 10: PASS
+Official LOCO 11: PASS
+Official LOCO 12: PASS
+ mode            detector  target  known_acceptance  known_macro_acceptance  unknown_recall  known_macro_f1  open_macro_f1  auroc  closed_known_accuracy  oof_acceptance
+accel    max_entropy_knn9    0.95            0.9459                  0.8849          0.3426          0.7844         0.7377 0.7727                 0.8914          0.9500
+accel            selected    0.95            0.9413                  0.8907          0.3283          0.7817         0.7335 0.7448                 0.8914          0.9500
+accel  max_entropy_proto4    0.95            0.9417                  0.8809          0.2989          0.7823         0.7330 0.7306                 0.8914          0.9500
+accel entropy_conditional    0.95            0.9368                  0.8825          0.2568          0.7759         0.7256 0.6423                 0.8914          0.9500
+accel        hgb_extended    0.95            0.9126                  0.8835          0.3004          0.7647         0.7147 0.6765                 0.8914          0.9503
+accel         lr_extended    0.95            0.9359                  0.9556          0.0654          0.7646         0.7050 0.6730                 0.8914          0.9500
+accel             knn_raw    0.95            0.9764                  0.8638          0.3452          0.7441         0.6994 0.8107                 0.8914          0.9500
+accel         hgb_compact    0.95            0.9002                  0.8585          0.2961          0.7476         0.6985 0.6877                 0.8914          0.9503
+accel          lr_compact    0.95            0.8608                  0.8732          0.2059          0.7254         0.6748 0.6612                 0.8914          0.9500
+ full  max_entropy_proto4    0.95            0.9409                  0.9064          0.3506          0.8330         0.7825 0.7531                 0.9433          0.9500
+ full    max_entropy_knn9    0.95            0.9427                  0.9053          0.3317          0.8291         0.7779 0.7743                 0.9433          0.9500
+ full entropy_conditional    0.95            0.9264                  0.9016          0.2746          0.8310         0.7773 0.6516                 0.9433          0.9500
+ full            selected    0.95            0.9171                  0.8984          0.1985          0.8163         0.7558 0.6261                 0.9433          0.9500
+ full        hgb_extended    0.95            0.9029                  0.8844          0.2802          0.8105         0.7552 0.6999                 0.9433          0.9500
+ full         lr_extended    0.95            0.9206                  0.9429          0.0875          0.8094         0.7494 0.6907                 0.9433          0.9500
+ full         hgb_compact    0.95            0.8937                  0.8630          0.2978          0.7994         0.7458 0.7091                 0.9433          0.9501
+ full             knn_raw    0.95            0.9809                  0.8908          0.2752          0.7937         0.7418 0.8061                 0.9433          0.9500
+ full          lr_compact    0.95            0.8555                  0.8682          0.2206          0.7747         0.7199 0.6875                 0.9433          0.9500
+ gyro entropy_conditional    0.95            0.9472                  0.9265          0.1407          0.7051         0.6556 0.6145                 0.8159          0.9500
+ gyro    max_entropy_knn9    0.95            0.9618                  0.9327          0.1237          0.7006         0.6510 0.6937                 0.8159          0.9500
+ gyro  max_entropy_proto4    0.95            0.9673                  0.9431          0.1103          0.7010         0.6509 0.6814                 0.8159          0.9500
+ gyro             knn_raw    0.95            0.9809                  0.9599          0.0723          0.6941         0.6419 0.7209                 0.8159          0.9500
+ gyro         lr_extended    0.95            0.9320                  0.9346          0.0623          0.6832         0.6312 0.4913                 0.8159          0.9500
+ gyro        hgb_extended    0.95            0.8864                  0.8770          0.1498          0.6760         0.6285 0.5762                 0.8159          0.9503
+ gyro            selected    0.95            0.9219                  0.9128          0.0586          0.6791         0.6266 0.4943                 0.8159          0.9500
+ gyro          lr_compact    0.95            0.9025                  0.9082          0.1064          0.6759         0.6261 0.4997                 0.8159          0.9500
+ gyro         hgb_compact    0.95            0.8749                  0.8596          0.1588          0.6701         0.6229 0.5683                 0.8159          0.9502
+E18 OFFICIAL TEST: COMPLETE

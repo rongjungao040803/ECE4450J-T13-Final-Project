@@ -1,0 +1,67 @@
+{
+  "base": {
+    "knn": 9,
+    "lr_C": 0.1,
+    "pca_max": 128,
+    "prototype_count": 4,
+    "radius_shrinkage": 30
+  },
+  "experiment": "nested proxy-task learned novelty fusion",
+  "features": [
+    "entropy_global",
+    "entropy_conditional",
+    "msp_global",
+    "msp_conditional",
+    "margin_global",
+    "margin_conditional",
+    "centroid_global",
+    "centroid_conditional",
+    "proto4_global",
+    "proto4_conditional",
+    "radius4_global",
+    "radius4_conditional",
+    "knn9_global",
+    "knn9_conditional",
+    "disagreement",
+    "geo_ambiguity"
+  ],
+  "helper_sha256": "4e7b21169149b5c743df8c5e45327aef98e0ce78a80ed7555a8c1242380208b8",
+  "mapping_sha256": "802d0560d737c647e5094632286be0adbc571c7031837dcfbe11ae0da8deb061",
+  "meta": {
+    "hgb_learning_rate": 0.1,
+    "hgb_max_iter": 45,
+    "hgb_max_leaf_nodes": 7,
+    "hgb_min_samples_leaf": 50,
+    "lr_C": 1.0
+  },
+  "methods": [
+    "knn_raw",
+    "entropy_conditional",
+    "max_entropy_proto4",
+    "max_entropy_knn9",
+    "lr_compact",
+    "lr_extended",
+    "hgb_compact",
+    "hgb_extended"
+  ],
+  "modes": [
+    "full",
+    "accel",
+    "gyro"
+  ],
+  "primary": 0.95,
+  "protocol": "Actual withheld activity excluded everywhere in development. Three subject folds and three disjoint proxy-task groups. Validation proxy classes excluded as pseudo-unknown tasks, not necessarily as known classes in other proxy tasks. Within outer training subjects, complementary inner fits produce score banks. Meta calibration for official test is cross-fitted by outer subject group; final meta fit uses outer-heldout proxy banks across all Train subjects. Official Test previously examined; all comparisons exploratory.",
+  "seed": 42,
+  "selection": "Within each actual LOCO/mode, on proxy validation only: require mean KA>=.94 and macro KA>=.90; among feasible candidates within .01 F1 of best feasible, maximize unknown recall; fallback highest F1. Deterministic name tie-break.",
+  "source_sha256": "e8650b1cee94f7250234c62076bb5861d424a52499bb1413e7ee98ca8ad19174",
+  "targets": [
+    0.9,
+    0.95,
+    0.98
+  ],
+  "train_sha256": {
+    "X_train.txt": "f1a592003951d20aa10000c46896e1f3e43ae010a5dbc5a055032f74706e21be",
+    "subject_id_train.txt": "9293a09bf1581c2f04a87b793fd551fce60e862bdd97f4932326fab039ae87da",
+    "y_train.txt": "d7b324ab77967687c49bf8d894e6ea440896bb50642ad4ab5ab9323731170dc0"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "development_summary_sha256": "d63f88d37a20f9d08013417c6d3fba9b662d762a6cc1c2c51133636e658f276f",
+  "feature_mapping_sha256": "eecbbb2e2f6da05690607dc92d4f7e458c83d5030e793e1e348308cd786e381d",
+  "models_sha256": {
+    "unknown_01.joblib": "99daa56a7ceece43dc5a02f13ac38d392e95b8b468e91c4aa703641c1253ee29",
+    "unknown_02.joblib": "c03a08ff2882fadb0b1718a5432e83441e88fc0fc38621267d3b17a6592641f3",
+    "unknown_03.joblib": "d4e9e57d6f7fca5995f41c913da043ade8f8318c3445c255722d6870408a273d",
+    "unknown_04.joblib": "f589b6bf4d88fa0b669e51bed106d385b389b2a189740e3734afe7cb07da4d3b",
+    "unknown_05.joblib": "18210241d4dfdc0139d699b900ebb99fc35a8b848516c2e90d1cd677cd30e051",
+    "unknown_06.joblib": "fabff8f4a800d4f8de81528ed97a455c85e45ddd888a95a49d7a2fed0c8dbea9",
+    "unknown_07.joblib": "29e610b37313b0e17bf8ca2beb7138418e2ea6eddf98efd131a1781ceed774c1",
+    "unknown_08.joblib": "cb0367d750f7d0fad0c6ee4104944116af5ae294c95c4a21bf9192dcfe80a52f",
+    "unknown_09.joblib": "3a6e3602ce317a9470dba0b56de1b25e6bb8826a5ba3694a28a0c0a5b41ac70e",
+    "unknown_10.joblib": "fcad967e1294d276a6fea694c46224a1cecea4503dddd3b37672853a7c11f8cc",
+    "unknown_11.joblib": "47d113c6d9991565279863539b836ef574b06c0a1dfc0d6cf9fda8ba8301f12e",
+    "unknown_12.joblib": "8d8e3beadcc8e632728dca8d03db84116f82f49ce36121981ab58a4090f55dc7"
+  },
+  "registration_sha256": "03ae4f50af1f6abcc5176f6dfb9052a4519c51e75d39c6053bc4b6ba93da23a0"
+}

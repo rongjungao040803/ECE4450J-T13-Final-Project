@@ -1,0 +1,21 @@
+{
+  "experiment": "frozen_model_feature_robustness",
+  "unknown_classes": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+  "targets": [0.90, 0.95, 0.98],
+  "primary_target": 0.95,
+  "random_seeds": [42, 43, 44, 45, 46],
+  "gaussian_noise_std": [0.05, 0.10, 0.20, 0.50],
+  "random_mask_fraction": [0.10, 0.25, 0.50],
+  "sensor_masks": ["accelerometer", "gyroscope"],
+  "detectors": [
+    "msp",
+    "entropy",
+    "entropy_regularized",
+    "mahalanobis",
+    "ocsvm",
+    "entropy_mahalanobis_ocsvm_max"
+  ],
+  "mask_replacement": "known_training_feature_mean",
+  "recalibrate_on_corrupted_data": false,
+  "retrain_on_corrupted_data": false
+}

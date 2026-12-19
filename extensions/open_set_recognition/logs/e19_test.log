@@ -1,0 +1,159 @@
+Official LOCO 01: PASS
+Official LOCO 02: PASS
+Official LOCO 03: PASS
+Official LOCO 04: PASS
+Official LOCO 05: PASS
+Official LOCO 06: PASS
+Official LOCO 07: PASS
+Official LOCO 08: PASS
+Official LOCO 09: PASS
+Official LOCO 10: PASS
+Official LOCO 11: PASS
+Official LOCO 12: PASS
+Historical E18 metric parity: PASS
+Matched-vs-pooled same-score AUROC and closed-classification parity: PASS
+
+E19 95% TARGET: original vs split pooled vs split matched
+ mode            detector          policy  known_acceptance  known_macro_acceptance  unknown_recall  open_macro_f1  auroc
+accel entropy_conditional e18_full_pooled            0.9368                  0.8825          0.2568         0.7256 0.6423
+accel entropy_conditional   split_matched            0.9366                  0.8857          0.2284         0.7137 0.6346
+accel entropy_conditional    split_pooled            0.9374                  0.8864          0.2291         0.7133 0.6346
+accel         hgb_compact e18_full_pooled            0.9002                  0.8585          0.2961         0.6985 0.6877
+accel         hgb_compact   split_matched            0.9569                  0.9285          0.1800         0.7008 0.6632
+accel         hgb_compact    split_pooled            0.9567                  0.9280          0.1641         0.6998 0.6632
+accel        hgb_extended e18_full_pooled            0.9126                  0.8835          0.3004         0.7147 0.6765
+accel        hgb_extended   split_matched            0.9546                  0.9271          0.1664         0.7009 0.6571
+accel        hgb_extended    split_pooled            0.9559                  0.9298          0.1654         0.7034 0.6571
+accel             knn_raw e18_full_pooled            0.9764                  0.8638          0.3452         0.6994 0.8107
+accel             knn_raw   split_matched            0.9612                  0.7995          0.3926         0.6517 0.8100
+accel             knn_raw    split_pooled            0.9644                  0.8110          0.3906         0.6613 0.8100
+accel          lr_compact e18_full_pooled            0.8608                  0.8732          0.2059         0.6748 0.6612
+accel          lr_compact   split_matched            0.9576                  0.9578          0.0788         0.7032 0.6832
+accel          lr_compact    split_pooled            0.9600                  0.9608          0.0665         0.7026 0.6832
+accel         lr_extended e18_full_pooled            0.9359                  0.9556          0.0654         0.7050 0.6730
+accel         lr_extended   split_matched            0.9543                  0.9657          0.0501         0.7022 0.6621
+accel         lr_extended    split_pooled            0.9554                  0.9674          0.0450         0.7020 0.6621
+accel    max_entropy_knn9 e18_full_pooled            0.9459                  0.8849          0.3426         0.7377 0.7727
+accel    max_entropy_knn9   split_matched            0.9471                  0.8909          0.3108         0.7236 0.7755
+accel    max_entropy_knn9    split_pooled            0.9503                  0.8929          0.3012         0.7231 0.7755
+accel  max_entropy_proto4 e18_full_pooled            0.9417                  0.8809          0.2989         0.7330 0.7306
+accel  max_entropy_proto4   split_matched            0.9430                  0.8888          0.3010         0.7220 0.7270
+accel  max_entropy_proto4    split_pooled            0.9463                  0.8927          0.2938         0.7217 0.7270
+accel            selected e18_full_pooled            0.9413                  0.8907          0.3283         0.7335 0.7448
+accel            selected   split_matched            0.9480                  0.9022          0.2982         0.7209 0.7496
+accel            selected    split_pooled            0.9499                  0.9034          0.2889         0.7205 0.7496
+ full entropy_conditional e18_full_pooled            0.9264                  0.9016          0.2746         0.7773 0.6516
+ full entropy_conditional   split_matched            0.9382                  0.9066          0.2191         0.7597 0.6542
+ full entropy_conditional    split_pooled            0.9391                  0.9085          0.2204         0.7604 0.6542
+ full         hgb_compact e18_full_pooled            0.8937                  0.8630          0.2978         0.7458 0.7091
+ full         hgb_compact   split_matched            0.9584                  0.9248          0.1349         0.7374 0.6832
+ full         hgb_compact    split_pooled            0.9609                  0.9309          0.1216         0.7388 0.6832
+ full        hgb_extended e18_full_pooled            0.9029                  0.8844          0.2802         0.7552 0.6999
+ full        hgb_extended   split_matched            0.9529                  0.9275          0.1469         0.7426 0.6860
+ full        hgb_extended    split_pooled            0.9575                  0.9335          0.1234         0.7437 0.6860
+ full             knn_raw e18_full_pooled            0.9809                  0.8908          0.2752         0.7418 0.8061
+ full             knn_raw   split_matched            0.9686                  0.8202          0.3475         0.6913 0.8054
+ full             knn_raw    split_pooled            0.9719                  0.8381          0.3440         0.7056 0.8054
+ full          lr_compact e18_full_pooled            0.8555                  0.8682          0.2206         0.7199 0.6875
+ full          lr_compact   split_matched            0.9508                  0.9479          0.0794         0.7420 0.6745
+ full          lr_compact    split_pooled            0.9516                  0.9514          0.0731         0.7423 0.6745
+ full         lr_extended e18_full_pooled            0.9206                  0.9429          0.0875         0.7494 0.6907
+ full         lr_extended   split_matched            0.9480                  0.9576          0.0687         0.7452 0.6578
+ full         lr_extended    split_pooled            0.9502                  0.9614          0.0642         0.7460 0.6578
+ full    max_entropy_knn9 e18_full_pooled            0.9427                  0.9053          0.3317         0.7779 0.7743
+ full    max_entropy_knn9   split_matched            0.9508                  0.9090          0.2695         0.7605 0.7826
+ full    max_entropy_knn9    split_pooled            0.9560                  0.9159          0.2530         0.7632 0.7826
+ full  max_entropy_proto4 e18_full_pooled            0.9409                  0.9064          0.3506         0.7825 0.7531
+ full  max_entropy_proto4   split_matched            0.9503                  0.9151          0.2616         0.7611 0.7289
+ full  max_entropy_proto4    split_pooled            0.9540                  0.9185          0.2415         0.7622 0.7289
+ full            selected e18_full_pooled            0.9171                  0.8984          0.1985         0.7558 0.6261
+ full            selected   split_matched            0.9471                  0.9245          0.1409         0.7481 0.6068
+ full            selected    split_pooled            0.9491                  0.9270          0.1345         0.7490 0.6068
+ gyro entropy_conditional e18_full_pooled            0.9472                  0.9265          0.1407         0.6556 0.6145
+ gyro entropy_conditional   split_matched            0.9514                  0.9319          0.1334         0.6344 0.6022
+ gyro entropy_conditional    split_pooled            0.9522                  0.9323          0.1202         0.6341 0.6022
+ gyro         hgb_compact e18_full_pooled            0.8749                  0.8596          0.1588         0.6229 0.5683
+ gyro         hgb_compact   split_matched            0.9530                  0.9426          0.0677         0.6173 0.4853
+ gyro         hgb_compact    split_pooled            0.9538                  0.9466          0.0600         0.6182 0.4853
+ gyro        hgb_extended e18_full_pooled            0.8864                  0.8770          0.1498         0.6285 0.5762
+ gyro        hgb_extended   split_matched            0.9525                  0.9458          0.0564         0.6182 0.4788
+ gyro        hgb_extended    split_pooled            0.9529                  0.9465          0.0560         0.6189 0.4788
+ gyro             knn_raw e18_full_pooled            0.9809                  0.9599          0.0723         0.6419 0.7209
+ gyro             knn_raw   split_matched            0.9699                  0.9327          0.1053         0.6134 0.7198
+ gyro             knn_raw    split_pooled            0.9742                  0.9497          0.0825         0.6197 0.7198
+ gyro          lr_compact e18_full_pooled            0.9025                  0.9082          0.1064         0.6261 0.4997
+ gyro          lr_compact   split_matched            0.9480                  0.9566          0.0490         0.6191 0.4212
+ gyro          lr_compact    split_pooled            0.9504                  0.9591          0.0478         0.6203 0.4212
+ gyro         lr_extended e18_full_pooled            0.9320                  0.9346          0.0623         0.6312 0.4913
+ gyro         lr_extended   split_matched            0.9481                  0.9586          0.0225         0.6177 0.3857
+ gyro         lr_extended    split_pooled            0.9500                  0.9611          0.0176         0.6179 0.3857
+ gyro    max_entropy_knn9 e18_full_pooled            0.9618                  0.9327          0.1237         0.6510 0.6937
+ gyro    max_entropy_knn9   split_matched            0.9653                  0.9404          0.1130         0.6302 0.6919
+ gyro    max_entropy_knn9    split_pooled            0.9664                  0.9408          0.1116         0.6302 0.6919
+ gyro  max_entropy_proto4 e18_full_pooled            0.9673                  0.9431          0.1103         0.6509 0.6814
+ gyro  max_entropy_proto4   split_matched            0.9650                  0.9433          0.1113         0.6307 0.6719
+ gyro  max_entropy_proto4    split_pooled            0.9669                  0.9462          0.1046         0.6308 0.6719
+ gyro            selected e18_full_pooled            0.9219                  0.9128          0.0586         0.6266 0.4943
+ gyro            selected   split_matched            0.9489                  0.9473          0.0240         0.6160 0.4035
+ gyro            selected    split_pooled            0.9505                  0.9488          0.0199         0.6169 0.4035
+
+E19 MATCHED MINUS POOLED: same fitted models, 95% target
+ mode            detector  known_acceptance  known_macro_acceptance  unknown_recall  open_macro_f1
+accel entropy_conditional           -0.0008                 -0.0007         -0.0008         0.0003
+accel         hgb_compact            0.0002                  0.0004          0.0159         0.0010
+accel        hgb_extended           -0.0014                 -0.0027          0.0010        -0.0024
+accel             knn_raw           -0.0032                 -0.0115          0.0020        -0.0096
+accel          lr_compact           -0.0024                 -0.0030          0.0123         0.0006
+accel         lr_extended           -0.0011                 -0.0017          0.0051         0.0001
+accel    max_entropy_knn9           -0.0032                 -0.0020          0.0096         0.0004
+accel  max_entropy_proto4           -0.0033                 -0.0040          0.0072         0.0002
+accel            selected           -0.0019                 -0.0012          0.0093         0.0004
+ full entropy_conditional           -0.0008                 -0.0019         -0.0013        -0.0007
+ full         hgb_compact           -0.0024                 -0.0061          0.0132        -0.0013
+ full        hgb_extended           -0.0046                 -0.0060          0.0235        -0.0011
+ full             knn_raw           -0.0033                 -0.0179          0.0036        -0.0144
+ full          lr_compact           -0.0008                 -0.0035          0.0063        -0.0003
+ full         lr_extended           -0.0022                 -0.0038          0.0046        -0.0008
+ full    max_entropy_knn9           -0.0052                 -0.0069          0.0165        -0.0026
+ full  max_entropy_proto4           -0.0037                 -0.0034          0.0201        -0.0010
+ full            selected           -0.0020                 -0.0025          0.0064        -0.0009
+ gyro entropy_conditional           -0.0008                 -0.0004          0.0131         0.0002
+ gyro         hgb_compact           -0.0008                 -0.0040          0.0077        -0.0009
+ gyro        hgb_extended           -0.0004                 -0.0007          0.0004        -0.0007
+ gyro             knn_raw           -0.0043                 -0.0170          0.0228        -0.0063
+ gyro          lr_compact           -0.0024                 -0.0025          0.0012        -0.0011
+ gyro         lr_extended           -0.0019                 -0.0025          0.0049        -0.0002
+ gyro    max_entropy_knn9           -0.0011                 -0.0004          0.0014         0.0001
+ gyro  max_entropy_proto4           -0.0019                 -0.0029          0.0067        -0.0000
+ gyro            selected           -0.0016                 -0.0015          0.0041        -0.0010
+
+E19 ELIGIBLE AT ANY REGISTERED TARGET (observed KA>=.95, macro KA>=.90)
+ target mode           detector                   policy  known_acceptance  known_macro_acceptance  unknown_recall  open_macro_f1  auroc
+   0.90 full max_entropy_proto4 ensemble_adjusted_median            0.9534                  0.9110          0.3089         0.7785 0.7429
+   0.90 full   max_entropy_knn9 ensemble_adjusted_median            0.9529                  0.9074          0.2989         0.7755 0.7930
+   0.95 full   max_entropy_knn9            split_matched            0.9508                  0.9090          0.2695         0.7605 0.7826
+   0.95 full max_entropy_proto4            split_matched            0.9503                  0.9151          0.2616         0.7611 0.7289
+   0.95 full   max_entropy_knn9             split_pooled            0.9560                  0.9159          0.2530         0.7632 0.7826
+   0.95 full            knn_raw      ensemble_bonferroni            0.9878                  0.9284          0.2469         0.7564 0.8070
+   0.95 full   max_entropy_knn9      ensemble_bonferroni            0.9621                  0.9212          0.2453         0.7762 0.7443
+   0.95 full max_entropy_proto4             split_pooled            0.9540                  0.9185          0.2415         0.7622 0.7289
+ target  mode           detector                   policy  known_acceptance  known_macro_acceptance  unknown_recall  open_macro_f1  auroc
+   0.95 accel max_entropy_proto4      ensemble_bonferroni            0.9515                  0.9007          0.2987         0.7405 0.7187
+   0.95 accel           selected      ensemble_bonferroni            0.9539                  0.9115          0.2918         0.7414 0.7162
+   0.95 accel            knn_raw      ensemble_bonferroni            0.9863                  0.9241          0.2528         0.7265 0.8044
+   0.95 accel max_entropy_proto4 ensemble_adjusted_median            0.9692                  0.9236          0.2452         0.7464 0.7415
+   0.95 accel   max_entropy_knn9 ensemble_adjusted_median            0.9706                  0.9215          0.2392         0.7460 0.7832
+   0.95 accel           selected ensemble_adjusted_median            0.9704                  0.9317          0.2361         0.7451 0.7597
+   0.98 accel        hgb_compact          e18_full_pooled            0.9501                  0.9243          0.2289         0.7221 0.6877
+   0.98 accel   max_entropy_knn9          e18_full_pooled            0.9741                  0.9354          0.2156         0.7378 0.7727
+ target mode            detector                   policy  known_acceptance  known_macro_acceptance  unknown_recall  open_macro_f1  auroc
+   0.90 gyro             knn_raw      ensemble_bonferroni            0.9680                  0.9259          0.1448         0.6304 0.7314
+   0.90 gyro  max_entropy_proto4      ensemble_bonferroni            0.9500                  0.9182          0.1406         0.6447 0.6643
+   0.90 gyro    max_entropy_knn9      ensemble_bonferroni            0.9523                  0.9198          0.1403         0.6440 0.6736
+   0.90 gyro entropy_conditional ensemble_adjusted_median            0.9551                  0.9355          0.1346         0.6526 0.6123
+   0.95 gyro entropy_conditional            split_matched            0.9514                  0.9319          0.1334         0.6344 0.6022
+   0.90 gyro             knn_raw ensemble_adjusted_median            0.9573                  0.9153          0.1333         0.6249 0.7189
+   0.95 gyro    max_entropy_knn9          e18_full_pooled            0.9618                  0.9327          0.1237         0.6510 0.6937
+   0.95 gyro entropy_conditional             split_pooled            0.9522                  0.9323          0.1202         0.6341 0.6022
+Test rows: 8748; LOCO summaries: 4860; paired comparisons: 2916
+E19 OFFICIAL TEST: COMPLETE

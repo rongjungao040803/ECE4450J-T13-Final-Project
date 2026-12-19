@@ -1,0 +1,62 @@
+{
+  "classifier": "Frozen Part A logistic regression",
+  "normalization": "Known OOF empirical CDF",
+  "aggregation": [
+    "mean",
+    "max"
+  ],
+  "combinations": [
+    [
+      "msp",
+      "knn"
+    ],
+    [
+      "msp",
+      "ocsvm"
+    ],
+    [
+      "knn",
+      "ocsvm"
+    ],
+    [
+      "msp",
+      "knn",
+      "ocsvm"
+    ],
+    [
+      "entropy",
+      "knn"
+    ],
+    [
+      "mahalanobis",
+      "knn"
+    ],
+    [
+      "entropy",
+      "mahalanobis"
+    ],
+    [
+      "entropy",
+      "mahalanobis",
+      "knn"
+    ],
+    [
+      "entropy",
+      "mahalanobis",
+      "ocsvm"
+    ],
+    [
+      "entropy",
+      "mahalanobis",
+      "knn",
+      "ocsvm"
+    ]
+  ],
+  "targets": [
+    0.9,
+    0.95,
+    0.98
+  ],
+  "selection": "Fixed exploratory comparisons",
+  "test_used_for_calibration": false
+}

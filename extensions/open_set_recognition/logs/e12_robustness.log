@@ -1,0 +1,93 @@
+  Robustness LOCO 01
+    10/38 conditions
+    20/38 conditions
+    30/38 conditions
+    38/38 conditions
+    LOCO elapsed 39.5s
+  Robustness LOCO 02
+    10/38 conditions
+    20/38 conditions
+    30/38 conditions
+    38/38 conditions
+    LOCO elapsed 40.8s
+  Robustness LOCO 03
+    10/38 conditions
+    20/38 conditions
+    30/38 conditions
+    38/38 conditions
+    LOCO elapsed 25.9s
+  Robustness LOCO 04
+    10/38 conditions
+    20/38 conditions
+    30/38 conditions
+    38/38 conditions
+    LOCO elapsed 35.0s
+  Robustness LOCO 05
+    10/38 conditions
+    20/38 conditions
+    30/38 conditions
+    38/38 conditions
+    LOCO elapsed 23.2s
+  Robustness LOCO 06
+    10/38 conditions
+    20/38 conditions
+    30/38 conditions
+    38/38 conditions
+    LOCO elapsed 34.2s
+  Robustness LOCO 07
+    10/38 conditions
+    20/38 conditions
+    30/38 conditions
+    38/38 conditions
+    LOCO elapsed 28.3s
+  Robustness LOCO 08
+    10/38 conditions
+    20/38 conditions
+    30/38 conditions
+    38/38 conditions
+    LOCO elapsed 44.6s
+  Robustness LOCO 09
+    10/38 conditions
+    20/38 conditions
+    30/38 conditions
+    38/38 conditions
+    LOCO elapsed 45.8s
+  Robustness LOCO 10
+    10/38 conditions
+    20/38 conditions
+    30/38 conditions
+    38/38 conditions
+    LOCO elapsed 44.7s
+  Robustness LOCO 11
+    10/38 conditions
+    20/38 conditions
+    30/38 conditions
+    38/38 conditions
+    LOCO elapsed 28.0s
+  Robustness LOCO 12
+    10/38 conditions
+    20/38 conditions
+    30/38 conditions
+    38/38 conditions
+    LOCO elapsed 45.0s
+
+BATCHED TIMING (median of 3, then mean across available LOCO folds)
+                               seconds  secondary_scored  windows
+detector            execution                                    
+best_actual_cascade eager       0.5579           3162.00   3162.0
+                    lazy        0.4663            750.25   3162.0
+selected_cascade    eager       0.5548           3162.00   3162.0
+                    lazy        0.4659            750.25   3162.0
+
+E12 ROBUSTNESS OPEN MACRO F1
+condition                     accelerometer_mask    clean gaussian_noise                            gyroscope_mask random_mask                  
+severity                                0.614973 0.000000       0.050000 0.100000 0.200000 0.500000       0.379679    0.100000 0.250000 0.500000
+detector                                                                                                                                        
+best_actual_cascade                       0.1337   0.7710         0.7725   0.7711   0.7673   0.7246         0.6319      0.7446   0.6952   0.5439
+e8_knn_conditional_percentile             0.1324   0.7699         0.7708   0.7694   0.7636   0.6661         0.6337      0.7419   0.6933   0.5561
+entropy_conditional                       0.1952   0.7763         0.7781   0.7773   0.7745   0.7524         0.6280      0.7529   0.7062   0.5554
+pca_128_raw                               0.3209   0.7498         0.7515   0.7501   0.7453   0.7138         0.6289      0.7396   0.7201   0.6777
+selected_cascade                          0.1337   0.7710         0.7725   0.7711   0.7673   0.7246         0.6319      0.7446   0.6952   0.5439
+selected_fusion                           0.1763   0.7697         0.7706   0.7694   0.7649   0.7148         0.6254      0.7423   0.6987   0.5800
+selected_single                           0.1455   0.7594         0.7604   0.7592   0.7539   0.6702         0.6239      0.7317   0.6820   0.5424
+E12 ROBUSTNESS AND TIMING: COMPLETE

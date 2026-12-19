@@ -1,0 +1,137 @@
+
+FEATURE GROUPS
+family
+accelerometer    345
+gyroscope        213
+other              3
+Name: count, dtype: int64
+
+OTHER OR COMBINED FEATURES
+ index              feature family
+   558 angle(X,gravityMean)  other
+   559 angle(Y,gravityMean)  other
+   560 angle(Z,gravityMean)  other
+
+LOCO 01
+  Clean score reproduction: PASS
+  All 38 conditions completed in 478.56s
+
+LOCO 02
+  Clean score reproduction: PASS
+  All 38 conditions completed in 477.63s
+
+LOCO 03
+  Clean score reproduction: PASS
+  All 38 conditions completed in 477.60s
+
+LOCO 04
+  Clean score reproduction: PASS
+  All 38 conditions completed in 478.25s
+
+LOCO 05
+  Clean score reproduction: PASS
+  All 38 conditions completed in 478.66s
+
+LOCO 06
+  Clean score reproduction: PASS
+  All 38 conditions completed in 478.90s
+
+LOCO 07
+  Clean score reproduction: PASS
+  All 38 conditions completed in 480.10s
+
+LOCO 08
+  Clean score reproduction: PASS
+  All 38 conditions completed in 483.02s
+
+LOCO 09
+  Clean score reproduction: PASS
+  All 38 conditions completed in 485.12s
+
+LOCO 10
+  Clean score reproduction: PASS
+  All 38 conditions completed in 480.28s
+
+LOCO 11
+  Clean score reproduction: PASS
+  All 38 conditions completed in 480.70s
+
+LOCO 12
+  Clean score reproduction: PASS
+  All 38 conditions completed in 481.04s
+
+CLEAN REFERENCE RESULTS
+                     detector  known_acceptance  unknown_recall  known_macro_f1  known_only_macro_f1  open_macro_f1  closed_known_accuracy  accepted_known_accuracy  auroc
+                      entropy            0.9452          0.2095          0.8189               0.8462         0.7604                 0.9436                   0.9666 0.6359
+entropy_mahalanobis_ocsvm_max            0.9592          0.2883          0.8246               0.8471         0.7721                 0.9436                   0.9561 0.7943
+          entropy_regularized            0.9505          0.2320          0.8305               0.8576         0.7748                 0.9436                   0.9638 0.6278
+                  mahalanobis            0.9804          0.1966          0.8167               0.8422         0.7628                 0.9436                   0.9472 0.8040
+                          msp            0.9473          0.1649          0.8215               0.8501         0.7620                 0.9436                   0.9656 0.6289
+                        ocsvm            0.9650          0.1600          0.8234               0.8497         0.7666                 0.9436                   0.9486 0.7040
+
+PRIMARY ROBUSTNESS RESULTS
+         condition  severity                      detector  known_acceptance  unknown_recall  open_macro_f1  open_macro_f1_delta  closed_known_accuracy  auroc
+accelerometer_mask    0.6150                       entropy            0.3904          0.8119         0.1932              -0.5673                 0.5399 0.6427
+accelerometer_mask    0.6150 entropy_mahalanobis_ocsvm_max            0.4536          0.8574         0.2087              -0.5635                 0.5399 0.7070
+accelerometer_mask    0.6150           entropy_regularized            0.3532          0.8475         0.1851              -0.5897                 0.5399 0.6361
+accelerometer_mask    0.6150                   mahalanobis            0.8673          0.2305         0.2954              -0.4675                 0.5399 0.6400
+accelerometer_mask    0.6150                           msp            0.5620          0.7180         0.2538              -0.5082                 0.5399 0.6471
+accelerometer_mask    0.6150                         ocsvm            0.9724          0.0882         0.3250              -0.4416                 0.5399 0.7873
+             clean    0.0000                       entropy            0.9452          0.2095         0.7604               0.0000                 0.9436 0.6359
+             clean    0.0000 entropy_mahalanobis_ocsvm_max            0.9592          0.2883         0.7721               0.0000                 0.9436 0.7943
+             clean    0.0000           entropy_regularized            0.9505          0.2320         0.7748               0.0000                 0.9436 0.6278
+             clean    0.0000                   mahalanobis            0.9804          0.1966         0.7628               0.0000                 0.9436 0.8040
+             clean    0.0000                           msp            0.9473          0.1649         0.7620               0.0000                 0.9436 0.6289
+             clean    0.0000                         ocsvm            0.9650          0.1600         0.7666               0.0000                 0.9436 0.7040
+    gaussian_noise    0.0500                       entropy            0.9454          0.2085         0.7607               0.0002                 0.9430 0.6362
+    gaussian_noise    0.0500 entropy_mahalanobis_ocsvm_max            0.9583          0.2939         0.7745               0.0024                 0.9430 0.7984
+    gaussian_noise    0.0500           entropy_regularized            0.9507          0.2337         0.7762               0.0014                 0.9430 0.6286
+    gaussian_noise    0.0500                   mahalanobis            0.9726          0.2507         0.7584              -0.0044                 0.9430 0.8039
+    gaussian_noise    0.0500                           msp            0.9475          0.1647         0.7615              -0.0005                 0.9430 0.6291
+    gaussian_noise    0.0500                         ocsvm            0.9643          0.1604         0.7679               0.0012                 0.9430 0.7012
+    gaussian_noise    0.1000                       entropy            0.9453          0.2097         0.7597              -0.0007                 0.9414 0.6364
+    gaussian_noise    0.1000 entropy_mahalanobis_ocsvm_max            0.9539          0.3277         0.7731               0.0009                 0.9414 0.8040
+    gaussian_noise    0.1000           entropy_regularized            0.9502          0.2334         0.7758               0.0011                 0.9414 0.6283
+    gaussian_noise    0.1000                   mahalanobis            0.9149          0.4756         0.7085              -0.0544                 0.9414 0.8027
+    gaussian_noise    0.1000                           msp            0.9469          0.1661         0.7612              -0.0008                 0.9414 0.6291
+    gaussian_noise    0.1000                         ocsvm            0.9621          0.1620         0.7666               0.0000                 0.9414 0.6927
+    gaussian_noise    0.2000                       entropy            0.9436          0.2112         0.7583              -0.0022                 0.9368 0.6367
+    gaussian_noise    0.2000 entropy_mahalanobis_ocsvm_max            0.2453          0.9144         0.1901              -0.5821                 0.9368 0.8000
+    gaussian_noise    0.2000           entropy_regularized            0.9479          0.2353         0.7744              -0.0003                 0.9368 0.6265
+    gaussian_noise    0.2000                   mahalanobis            0.0000          1.0000         0.0121              -0.7508                 0.9368 0.7837
+    gaussian_noise    0.2000                           msp            0.9452          0.1694         0.7579              -0.0042                 0.9368 0.6292
+    gaussian_noise    0.2000                         ocsvm            0.9491          0.1747         0.7620              -0.0046                 0.9368 0.6553
+    gaussian_noise    0.5000                       entropy            0.9347          0.2136         0.7393              -0.0211                 0.9098 0.6363
+    gaussian_noise    0.5000 entropy_mahalanobis_ocsvm_max            0.0000          1.0000         0.0121              -0.7601                 0.9098 0.5831
+    gaussian_noise    0.5000           entropy_regularized            0.9375          0.2288         0.7526              -0.0222                 0.9098 0.6164
+    gaussian_noise    0.5000                   mahalanobis            0.0000          1.0000         0.0121              -0.7508                 0.9098 0.6240
+    gaussian_noise    0.5000                           msp            0.9365          0.1628         0.7393              -0.0227                 0.9098 0.6278
+    gaussian_noise    0.5000                         ocsvm            0.4813          0.4259         0.5688              -0.1978                 0.9098 0.4454
+    gyroscope_mask    0.3797                       entropy            0.8921          0.3367         0.6024              -0.1580                 0.8356 0.7004
+    gyroscope_mask    0.3797 entropy_mahalanobis_ocsvm_max            0.9283          0.3549         0.6240              -0.1481                 0.8356 0.7852
+    gyroscope_mask    0.3797           entropy_regularized            0.8935          0.3599         0.6246              -0.1502                 0.8356 0.6908
+    gyroscope_mask    0.3797                   mahalanobis            0.9853          0.1838         0.6325              -0.1303                 0.8356 0.8170
+    gyroscope_mask    0.3797                           msp            0.9187          0.2584         0.6284              -0.1336                 0.8356 0.6925
+    gyroscope_mask    0.3797                         ocsvm            0.9715          0.1457         0.6359              -0.1307                 0.8356 0.7383
+       random_mask    0.1000                       entropy            0.9314          0.2328         0.7306              -0.0298                 0.9292 0.6579
+       random_mask    0.1000 entropy_mahalanobis_ocsvm_max            0.2409          0.9616         0.1766              -0.5955                 0.9292 0.7683
+       random_mask    0.1000           entropy_regularized            0.9288          0.2468         0.7491              -0.0256                 0.9292 0.6397
+       random_mask    0.1000                   mahalanobis            0.0651          0.9887         0.0632              -0.6997                 0.9292 0.7393
+       random_mask    0.1000                           msp            0.9392          0.1761         0.7400              -0.0220                 0.9292 0.6492
+       random_mask    0.1000                         ocsvm            0.9651          0.1698         0.7536              -0.0131                 0.9292 0.7284
+       random_mask    0.2500                       entropy            0.8972          0.2921         0.6741              -0.0863                 0.9065 0.6837
+       random_mask    0.2500 entropy_mahalanobis_ocsvm_max            0.0195          0.9994         0.0289              -0.7432                 0.9065 0.7660
+       random_mask    0.2500           entropy_regularized            0.8982          0.3146         0.6992              -0.0755                 0.9065 0.6676
+       random_mask    0.2500                   mahalanobis            0.0008          1.0000         0.0127              -0.7501                 0.9065 0.7509
+       random_mask    0.2500                           msp            0.9176          0.2012         0.7042              -0.0578                 0.9065 0.6713
+       random_mask    0.2500                         ocsvm            0.9660          0.1784         0.7270              -0.0397                 0.9065 0.7757
+       random_mask    0.5000                       entropy            0.7579          0.4923         0.5241              -0.2364                 0.8721 0.6917
+       random_mask    0.5000 entropy_mahalanobis_ocsvm_max            0.0015          1.0000         0.0134              -0.7588                 0.8721 0.7700
+       random_mask    0.5000           entropy_regularized            0.7295          0.5450         0.5500              -0.2247                 0.8721 0.6970
+       random_mask    0.5000                   mahalanobis            0.0000          1.0000         0.0121              -0.7508                 0.8721 0.7449
+       random_mask    0.5000                           msp            0.8492          0.3407         0.6009              -0.1611                 0.8721 0.6831
+       random_mask    0.5000                         ocsvm            0.9682          0.1660         0.6814              -0.0852                 0.8721 0.8090
+
+Total evaluation configurations: 8208
+Total elapsed seconds: 5759.92
+E6: COMPLETE

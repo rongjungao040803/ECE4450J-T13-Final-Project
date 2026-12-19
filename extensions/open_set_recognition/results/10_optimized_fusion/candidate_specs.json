@@ -1,0 +1,556 @@
+{
+  "msp_raw": {
+    "components": [
+      "msp"
+    ],
+    "rank": "raw",
+    "combine": "mean"
+  },
+  "msp_conditional": {
+    "components": [
+      "msp"
+    ],
+    "rank": "conditional",
+    "combine": "mean"
+  },
+  "entropy_raw": {
+    "components": [
+      "entropy"
+    ],
+    "rank": "raw",
+    "combine": "mean"
+  },
+  "entropy_conditional": {
+    "components": [
+      "entropy"
+    ],
+    "rank": "conditional",
+    "combine": "mean"
+  },
+  "knn_raw": {
+    "components": [
+      "knn"
+    ],
+    "rank": "raw",
+    "combine": "mean"
+  },
+  "knn_conditional": {
+    "components": [
+      "knn"
+    ],
+    "rank": "conditional",
+    "combine": "mean"
+  },
+  "pca_128_raw": {
+    "components": [
+      "pca_128"
+    ],
+    "rank": "raw",
+    "combine": "mean"
+  },
+  "pca_128_conditional": {
+    "components": [
+      "pca_128"
+    ],
+    "rank": "conditional",
+    "combine": "mean"
+  },
+  "pca_256_raw": {
+    "components": [
+      "pca_256"
+    ],
+    "rank": "raw",
+    "combine": "mean"
+  },
+  "pca_256_conditional": {
+    "components": [
+      "pca_256"
+    ],
+    "rank": "conditional",
+    "combine": "mean"
+  },
+  "ridge_add_0.50_raw": {
+    "components": [
+      "ridge_add_0.50"
+    ],
+    "rank": "raw",
+    "combine": "mean"
+  },
+  "ridge_add_0.50_conditional": {
+    "components": [
+      "ridge_add_0.50"
+    ],
+    "rank": "conditional",
+    "combine": "mean"
+  },
+  "entropy+knn_global_mean": {
+    "components": [
+      "entropy",
+      "knn"
+    ],
+    "rank": "global",
+    "combine": "mean"
+  },
+  "entropy+knn_global_max": {
+    "components": [
+      "entropy",
+      "knn"
+    ],
+    "rank": "global",
+    "combine": "max"
+  },
+  "entropy+knn_conditional_mean": {
+    "components": [
+      "entropy",
+      "knn"
+    ],
+    "rank": "conditional",
+    "combine": "mean"
+  },
+  "entropy+knn_conditional_max": {
+    "components": [
+      "entropy",
+      "knn"
+    ],
+    "rank": "conditional",
+    "combine": "max"
+  },
+  "entropy+pca_128_global_mean": {
+    "components": [
+      "entropy",
+      "pca_128"
+    ],
+    "rank": "global",
+    "combine": "mean"
+  },
+  "entropy+pca_128_global_max": {
+    "components": [
+      "entropy",
+      "pca_128"
+    ],
+    "rank": "global",
+    "combine": "max"
+  },
+  "entropy+pca_128_conditional_mean": {
+    "components": [
+      "entropy",
+      "pca_128"
+    ],
+    "rank": "conditional",
+    "combine": "mean"
+  },
+  "entropy+pca_128_conditional_max": {
+    "components": [
+      "entropy",
+      "pca_128"
+    ],
+    "rank": "conditional",
+    "combine": "max"
+  },
+  "knn+pca_128_global_mean": {
+    "components": [
+      "knn",
+      "pca_128"
+    ],
+    "rank": "global",
+    "combine": "mean"
+  },
+  "knn+pca_128_global_max": {
+    "components": [
+      "knn",
+      "pca_128"
+    ],
+    "rank": "global",
+    "combine": "max"
+  },
+  "knn+pca_128_conditional_mean": {
+    "components": [
+      "knn",
+      "pca_128"
+    ],
+    "rank": "conditional",
+    "combine": "mean"
+  },
+  "knn+pca_128_conditional_max": {
+    "components": [
+      "knn",
+      "pca_128"
+    ],
+    "rank": "conditional",
+    "combine": "max"
+  },
+  "entropy+pca_256_global_mean": {
+    "components": [
+      "entropy",
+      "pca_256"
+    ],
+    "rank": "global",
+    "combine": "mean"
+  },
+  "entropy+pca_256_global_max": {
+    "components": [
+      "entropy",
+      "pca_256"
+    ],
+    "rank": "global",
+    "combine": "max"
+  },
+  "entropy+pca_256_conditional_mean": {
+    "components": [
+      "entropy",
+      "pca_256"
+    ],
+    "rank": "conditional",
+    "combine": "mean"
+  },
+  "entropy+pca_256_conditional_max": {
+    "components": [
+      "entropy",
+      "pca_256"
+    ],
+    "rank": "conditional",
+    "combine": "max"
+  },
+  "knn+pca_256_global_mean": {
+    "components": [
+      "knn",
+      "pca_256"
+    ],
+    "rank": "global",
+    "combine": "mean"
+  },
+  "knn+pca_256_global_max": {
+    "components": [
+      "knn",
+      "pca_256"
+    ],
+    "rank": "global",
+    "combine": "max"
+  },
+  "knn+pca_256_conditional_mean": {
+    "components": [
+      "knn",
+      "pca_256"
+    ],
+    "rank": "conditional",
+    "combine": "mean"
+  },
+  "knn+pca_256_conditional_max": {
+    "components": [
+      "knn",
+      "pca_256"
+    ],
+    "rank": "conditional",
+    "combine": "max"
+  },
+  "entropy+ridge_add_0.50_global_mean": {
+    "components": [
+      "entropy",
+      "ridge_add_0.50"
+    ],
+    "rank": "global",
+    "combine": "mean"
+  },
+  "entropy+ridge_add_0.50_global_max": {
+    "components": [
+      "entropy",
+      "ridge_add_0.50"
+    ],
+    "rank": "global",
+    "combine": "max"
+  },
+  "entropy+ridge_add_0.50_conditional_mean": {
+    "components": [
+      "entropy",
+      "ridge_add_0.50"
+    ],
+    "rank": "conditional",
+    "combine": "mean"
+  },
+  "entropy+ridge_add_0.50_conditional_max": {
+    "components": [
+      "entropy",
+      "ridge_add_0.50"
+    ],
+    "rank": "conditional",
+    "combine": "max"
+  },
+  "knn+ridge_add_0.50_global_mean": {
+    "components": [
+      "knn",
+      "ridge_add_0.50"
+    ],
+    "rank": "global",
+    "combine": "mean"
+  },
+  "knn+ridge_add_0.50_global_max": {
+    "components": [
+      "knn",
+      "ridge_add_0.50"
+    ],
+    "rank": "global",
+    "combine": "max"
+  },
+  "knn+ridge_add_0.50_conditional_mean": {
+    "components": [
+      "knn",
+      "ridge_add_0.50"
+    ],
+    "rank": "conditional",
+    "combine": "mean"
+  },
+  "knn+ridge_add_0.50_conditional_max": {
+    "components": [
+      "knn",
+      "ridge_add_0.50"
+    ],
+    "rank": "conditional",
+    "combine": "max"
+  },
+  "entropy+knn+pca_128_global_mean": {
+    "components": [
+      "entropy",
+      "knn",
+      "pca_128"
+    ],
+    "rank": "global",
+    "combine": "mean"
+  },
+  "entropy+knn+pca_128_global_max": {
+    "components": [
+      "entropy",
+      "knn",
+      "pca_128"
+    ],
+    "rank": "global",
+    "combine": "max"
+  },
+  "entropy+knn+pca_128_global_median": {
+    "components": [
+      "entropy",
+      "knn",
+      "pca_128"
+    ],
+    "rank": "global",
+    "combine": "median"
+  },
+  "entropy+knn+pca_128_global_knn_weighted": {
+    "components": [
+      "entropy",
+      "knn",
+      "pca_128"
+    ],
+    "rank": "global",
+    "combine": "knn_weighted",
+    "weights": [
+      0.25,
+      0.5,
+      0.25
+    ]
+  },
+  "entropy+knn+pca_128_conditional_mean": {
+    "components": [
+      "entropy",
+      "knn",
+      "pca_128"
+    ],
+    "rank": "conditional",
+    "combine": "mean"
+  },
+  "entropy+knn+pca_128_conditional_max": {
+    "components": [
+      "entropy",
+      "knn",
+      "pca_128"
+    ],
+    "rank": "conditional",
+    "combine": "max"
+  },
+  "entropy+knn+pca_128_conditional_median": {
+    "components": [
+      "entropy",
+      "knn",
+      "pca_128"
+    ],
+    "rank": "conditional",
+    "combine": "median"
+  },
+  "entropy+knn+pca_128_conditional_knn_weighted": {
+    "components": [
+      "entropy",
+      "knn",
+      "pca_128"
+    ],
+    "rank": "conditional",
+    "combine": "knn_weighted",
+    "weights": [
+      0.25,
+      0.5,
+      0.25
+    ]
+  },
+  "entropy+knn+pca_256_global_mean": {
+    "components": [
+      "entropy",
+      "knn",
+      "pca_256"
+    ],
+    "rank": "global",
+    "combine": "mean"
+  },
+  "entropy+knn+pca_256_global_max": {
+    "components": [
+      "entropy",
+      "knn",
+      "pca_256"
+    ],
+    "rank": "global",
+    "combine": "max"
+  },
+  "entropy+knn+pca_256_global_median": {
+    "components": [
+      "entropy",
+      "knn",
+      "pca_256"
+    ],
+    "rank": "global",
+    "combine": "median"
+  },
+  "entropy+knn+pca_256_global_knn_weighted": {
+    "components": [
+      "entropy",
+      "knn",
+      "pca_256"
+    ],
+    "rank": "global",
+    "combine": "knn_weighted",
+    "weights": [
+      0.25,
+      0.5,
+      0.25
+    ]
+  },
+  "entropy+knn+pca_256_conditional_mean": {
+    "components": [
+      "entropy",
+      "knn",
+      "pca_256"
+    ],
+    "rank": "conditional",
+    "combine": "mean"
+  },
+  "entropy+knn+pca_256_conditional_max": {
+    "components": [
+      "entropy",
+      "knn",
+      "pca_256"
+    ],
+    "rank": "conditional",
+    "combine": "max"
+  },
+  "entropy+knn+pca_256_conditional_median": {
+    "components": [
+      "entropy",
+      "knn",
+      "pca_256"
+    ],
+    "rank": "conditional",
+    "combine": "median"
+  },
+  "entropy+knn+pca_256_conditional_knn_weighted": {
+    "components": [
+      "entropy",
+      "knn",
+      "pca_256"
+    ],
+    "rank": "conditional",
+    "combine": "knn_weighted",
+    "weights": [
+      0.25,
+      0.5,
+      0.25
+    ]
+  },
+  "entropy+knn+ridge_add_0.50_global_mean": {
+    "components": [
+      "entropy",
+      "knn",
+      "ridge_add_0.50"
+    ],
+    "rank": "global",
+    "combine": "mean"
+  },
+  "entropy+knn+ridge_add_0.50_global_max": {
+    "components": [
+      "entropy",
+      "knn",
+      "ridge_add_0.50"
+    ],
+    "rank": "global",
+    "combine": "max"
+  },
+  "entropy+knn+ridge_add_0.50_global_median": {
+    "components": [
+      "entropy",
+      "knn",
+      "ridge_add_0.50"
+    ],
+    "rank": "global",
+    "combine": "median"
+  },
+  "entropy+knn+ridge_add_0.50_global_knn_weighted": {
+    "components": [
+      "entropy",
+      "knn",
+      "ridge_add_0.50"
+    ],
+    "rank": "global",
+    "combine": "knn_weighted",
+    "weights": [
+      0.25,
+      0.5,
+      0.25
+    ]
+  },
+  "entropy+knn+ridge_add_0.50_conditional_mean": {
+    "components": [
+      "entropy",
+      "knn",
+      "ridge_add_0.50"
+    ],
+    "rank": "conditional",
+    "combine": "mean"
+  },
+  "entropy+knn+ridge_add_0.50_conditional_max": {
+    "components": [
+      "entropy",
+      "knn",
+      "ridge_add_0.50"
+    ],
+    "rank": "conditional",
+    "combine": "max"
+  },
+  "entropy+knn+ridge_add_0.50_conditional_median": {
+    "components": [
+      "entropy",
+      "knn",
+      "ridge_add_0.50"
+    ],
+    "rank": "conditional",
+    "combine": "median"
+  },
+  "entropy+knn+ridge_add_0.50_conditional_knn_weighted": {
+    "components": [
+      "entropy",
+      "knn",
+      "ridge_add_0.50"
+    ],
+    "rank": "conditional",
+    "combine": "knn_weighted",
+    "weights": [
+      0.25,
+      0.5,
+      0.25
+    ]
+  }
+}

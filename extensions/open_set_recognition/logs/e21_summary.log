@@ -1,0 +1,235 @@
+
+HISTORICAL PARITY: PASS; max absolute difference 1.1102230246251565e-16
+CONFUSION-COUNT METRIC PARITY: PASS
+COVERAGE: 21 historical tables passed; E20 skipped
+
+FULL CORE: best F1 at 95%
+                                          method  target  known_acceptance  known_macro_acceptance  unknown_recall  open_macro_f1  auroc
+                     E17_SVM_proto_04_radius_max    0.95            0.9679                  0.9523          0.1998         0.7846 0.6679
+                         E14_SVM_knn_entropy_max    0.95            0.9667                  0.9289          0.3060         0.7841 0.7834
+                        E17_SVM_proto_04_raw_max    0.95            0.9638                  0.9481          0.2354         0.7840 0.7128
+                          E18_max_entropy_proto4    0.95            0.9409                  0.9064          0.3506         0.7825 0.7531
+                      E15_svm_max_confidence_pca    0.95            0.9631                  0.9444          0.2381         0.7823 0.7074
+            E12_always_entropy_rank_knn_rank_max    0.95            0.9658                  0.9275          0.3061         0.7817 0.7860
+                              E12_S2_knn_entropy    0.95            0.9716                  0.9310          0.3071         0.7806 0.8270
+                       E15_lr_max_confidence_pca    0.95            0.9617                  0.9296          0.2839         0.7793 0.7744
+                            E18_max_entropy_knn9    0.95            0.9427                  0.9053          0.3317         0.7779 0.7743
+E19_entropy_conditional_ensemble_adjusted_median    0.95            0.9701                  0.9443          0.1699         0.7776 0.6541
+                         E12_entropy_conditional    0.95            0.9506                  0.9259          0.2259         0.7763 0.6497
+                              E12_S1_entropy_knn    0.95            0.9644                  0.9371          0.2483         0.7762 0.6759
+
+FULL CORE: highest eligible recall at any registered target
+                                         method  target  known_acceptance  known_macro_acceptance  unknown_recall  open_macro_f1  auroc
+E19_max_entropy_proto4_ensemble_adjusted_median    0.90            0.9534                  0.9110          0.3089         0.7785 0.7429
+                             E12_S2_knn_entropy    0.95            0.9716                  0.9310          0.3071         0.7806 0.8270
+           E12_always_entropy_rank_knn_rank_max    0.95            0.9658                  0.9275          0.3061         0.7817 0.7860
+                        E14_SVM_knn_entropy_max    0.95            0.9667                  0.9289          0.3060         0.7841 0.7834
+  E19_max_entropy_knn9_ensemble_adjusted_median    0.90            0.9529                  0.9074          0.2989         0.7755 0.7930
+                      E15_lr_max_confidence_pca    0.95            0.9617                  0.9296          0.2839         0.7793 0.7744
+              E12_e8_knn_conditional_percentile    0.95            0.9765                  0.9387          0.2819         0.7699 0.8258
+                                E12_pca_128_raw    0.95            0.9774                  0.9043          0.2569         0.7498 0.8109
+                            E12_selected_fusion    0.95            0.9718                  0.9274          0.2520         0.7697 0.8147
+                             E12_S1_entropy_knn    0.95            0.9644                  0.9371          0.2483         0.7762 0.6759
+                E19_knn_raw_ensemble_bonferroni    0.95            0.9878                  0.9284          0.2469         0.7564 0.8070
+                     E15_svm_max_confidence_pca    0.95            0.9631                  0.9444          0.2381         0.7823 0.7074
+
+FULL ALL HISTORICAL: highest eligible recall
+experiment                                        configuration  target  known_acceptance  known_macro_acceptance  unknown_recall  open_macro_f1
+       E19 full | max_entropy_proto4 | ensemble_adjusted_median    0.90            0.9534                  0.9110          0.3089         0.7785
+       E12                                       S2_knn_entropy    0.95            0.9716                  0.9310          0.3071         0.7806
+       E14                            lr | knn+lr_entropy | max    0.95            0.9656                  0.9289          0.3062         0.7826
+       E12                     always_entropy_rank_knn_rank_max    0.95            0.9658                  0.9275          0.3061         0.7817
+       E14                           svm | knn+lr_entropy | max    0.95            0.9667                  0.9289          0.3060         0.7841
+       E14              lr | knn+mlp_entropy | rescue_0.25_0.95    0.95            0.9608                  0.9281          0.3044         0.7768
+       E14                           lr | knn+mlp_entropy | max    0.95            0.9651                  0.9294          0.3029         0.7800
+       E14                          svm | knn+mlp_entropy | max    0.95            0.9652                  0.9286          0.3016         0.7821
+
+FULL ALL HISTORICAL: highest F1 at 95%
+experiment                                 configuration  target  known_acceptance  known_macro_acceptance  unknown_recall  open_macro_f1
+       E17 full | svm | proto_04_radius | confidence_max    0.95            0.9679                  0.9523          0.1998         0.7846
+       E14                    svm | knn+lr_entropy | max    0.95            0.9667                  0.9289          0.3060         0.7841
+       E17    full | svm | proto_04_raw | confidence_max    0.95            0.9638                  0.9481          0.2354         0.7840
+       E17 full | svm | proto_01_radius | confidence_max    0.95            0.9680                  0.9542          0.1766         0.7835
+       E17          full | svm | knn_01 | confidence_max    0.95            0.9667                  0.9468          0.2113         0.7835
+       E17    full | svm | proto_32_raw | confidence_max    0.95            0.9653                  0.9479          0.2088         0.7832
+       E17    full | svm | proto_16_raw | confidence_max    0.95            0.9652                  0.9479          0.2142         0.7831
+       E17    full | svm | proto_08_raw | confidence_max    0.95            0.9652                  0.9482          0.2048         0.7827
+
+ACCEL CORE: best F1 at 95%
+                                          method  target  known_acceptance  known_macro_acceptance  unknown_recall  open_macro_f1  auroc
+                      E15_svm_max_confidence_pca    0.95            0.9563                  0.9428          0.2453         0.7464 0.6895
+ E19_max_entropy_proto4_ensemble_adjusted_median    0.95            0.9692                  0.9236          0.2452         0.7464 0.7415
+                        E17_SVM_proto_04_raw_max    0.95            0.9562                  0.9460          0.2357         0.7464 0.6883
+   E19_max_entropy_knn9_ensemble_adjusted_median    0.95            0.9706                  0.9215          0.2392         0.7460 0.7832
+                     E17_SVM_proto_04_radius_max    0.95            0.9610                  0.9466          0.1551         0.7408 0.6330
+      E19_max_entropy_proto4_ensemble_bonferroni    0.95            0.9515                  0.9007          0.2987         0.7405 0.7187
+                            E18_max_entropy_knn9    0.95            0.9459                  0.8849          0.3426         0.7377 0.7727
+                       E15_lr_max_confidence_pca    0.95            0.9583                  0.9132          0.3104         0.7372 0.7750
+E19_entropy_conditional_ensemble_adjusted_median    0.95            0.9698                  0.9204          0.1849         0.7370 0.6301
+                                    E18_selected    0.95            0.9413                  0.8907          0.3283         0.7335 0.7448
+                          E18_max_entropy_proto4    0.95            0.9417                  0.8809          0.2989         0.7330 0.7306
+                 E19_knn_raw_ensemble_bonferroni    0.95            0.9863                  0.9241          0.2528         0.7265 0.8044
+
+ACCEL CORE: highest eligible recall at any registered target
+                                          method  target  known_acceptance  known_macro_acceptance  unknown_recall  open_macro_f1  auroc
+                       E15_lr_max_confidence_pca    0.95            0.9583                  0.9132          0.3104         0.7372 0.7750
+      E19_max_entropy_proto4_ensemble_bonferroni    0.95            0.9515                  0.9007          0.2987         0.7405 0.7187
+                 E19_knn_raw_ensemble_bonferroni    0.95            0.9863                  0.9241          0.2528         0.7265 0.8044
+                      E15_svm_max_confidence_pca    0.95            0.9563                  0.9428          0.2453         0.7464 0.6895
+ E19_max_entropy_proto4_ensemble_adjusted_median    0.95            0.9692                  0.9236          0.2452         0.7464 0.7415
+   E19_max_entropy_knn9_ensemble_adjusted_median    0.95            0.9706                  0.9215          0.2392         0.7460 0.7832
+                        E17_SVM_proto_04_raw_max    0.95            0.9562                  0.9460          0.2357         0.7464 0.6883
+                       E15_lr_max_confidence_pca    0.98            0.9798                  0.9470          0.2170         0.7368 0.7750
+                            E18_max_entropy_knn9    0.98            0.9741                  0.9354          0.2156         0.7378 0.7727
+                                    E18_selected    0.98            0.9708                  0.9410          0.2149         0.7366 0.7448
+E19_entropy_conditional_ensemble_adjusted_median    0.95            0.9698                  0.9204          0.1849         0.7370 0.6301
+      E19_max_entropy_proto4_ensemble_bonferroni    0.98            0.9743                  0.9360          0.1753         0.7390 0.7187
+
+ACCEL ALL HISTORICAL: highest eligible recall
+experiment                                    configuration  target  known_acceptance  known_macro_acceptance  unknown_recall  open_macro_f1
+       E15      accel_only_expert | lr | max_confidence_pca    0.95            0.9583                  0.9132          0.3104         0.7372
+       E17       accel | lr | proto_01_raw | confidence_max    0.95            0.9583                  0.9132          0.3104         0.7372
+       E17       accel | lr | proto_08_raw | confidence_max    0.95            0.9594                  0.9176          0.3068         0.7383
+       E17       accel | lr | proto_04_raw | confidence_max    0.95            0.9580                  0.9165          0.3064         0.7388
+       E17       accel | lr | proto_32_raw | confidence_max    0.95            0.9604                  0.9187          0.3049         0.7382
+       E17       accel | lr | proto_16_raw | confidence_max    0.95            0.9601                  0.9178          0.3025         0.7386
+       E19 accel | max_entropy_proto4 | ensemble_bonferroni    0.95            0.9515                  0.9007          0.2987         0.7405
+       E17             accel | lr | knn_01 | confidence_max    0.95            0.9613                  0.9168          0.2982         0.7377
+
+ACCEL ALL HISTORICAL: highest F1 at 95%
+experiment                                         configuration  target  known_acceptance  known_macro_acceptance  unknown_recall  open_macro_f1
+       E17           accel | svm | proto_32_raw | confidence_max    0.95            0.9590                  0.9446          0.2320         0.7469
+       E17           accel | svm | proto_16_raw | confidence_max    0.95            0.9586                  0.9444          0.2340         0.7466
+       E17                 accel | svm | knn_01 | confidence_max    0.95            0.9597                  0.9472          0.2206         0.7465
+       E15          accel_only_expert | svm | max_confidence_pca    0.95            0.9563                  0.9428          0.2453         0.7464
+       E17           accel | svm | proto_01_raw | confidence_max    0.95            0.9563                  0.9428          0.2453         0.7464
+       E19 accel | max_entropy_proto4 | ensemble_adjusted_median    0.95            0.9692                  0.9236          0.2452         0.7464
+       E17           accel | svm | proto_04_raw | confidence_max    0.95            0.9562                  0.9460          0.2357         0.7464
+       E17        accel | svm | proto_01_radius | confidence_max    0.95            0.9611                  0.9541          0.2096         0.7464
+
+GYRO CORE: best F1 at 95%
+                                          method  target  known_acceptance  known_macro_acceptance  unknown_recall  open_macro_f1  auroc
+                  E15_svm_conditional_confidence    0.95            0.9548                  0.9450          0.0796         0.6640 0.4943
+                     E17_SVM_proto_04_radius_max    0.95            0.9756                  0.9658          0.0446         0.6623 0.5985
+                        E17_SVM_proto_04_raw_max    0.95            0.9640                  0.9528          0.0626         0.6614 0.6363
+                      E15_svm_max_confidence_pca    0.95            0.9637                  0.9498          0.0612         0.6606 0.6320
+E19_entropy_conditional_ensemble_adjusted_median    0.95            0.9813                  0.9719          0.0698         0.6524 0.6123
+                            E18_max_entropy_knn9    0.95            0.9618                  0.9327          0.1237         0.6510 0.6937
+                          E18_max_entropy_proto4    0.95            0.9673                  0.9431          0.1103         0.6509 0.6814
+ E19_max_entropy_proto4_ensemble_adjusted_median    0.95            0.9888                  0.9743          0.0710         0.6480 0.6837
+   E19_max_entropy_knn9_ensemble_adjusted_median    0.95            0.9884                  0.9709          0.0719         0.6473 0.7062
+      E19_max_entropy_proto4_ensemble_bonferroni    0.95            0.9768                  0.9549          0.1007         0.6470 0.6643
+                 E19_knn_raw_ensemble_bonferroni    0.95            0.9846                  0.9616          0.0673         0.6399 0.7314
+                       E15_lr_max_confidence_pca    0.95            0.9708                  0.9487          0.0948         0.6395 0.6780
+
+GYRO CORE: highest eligible recall at any registered target
+                                          method  target  known_acceptance  known_macro_acceptance  unknown_recall  open_macro_f1  auroc
+                 E19_knn_raw_ensemble_bonferroni    0.90            0.9680                  0.9259          0.1448         0.6304 0.7314
+      E19_max_entropy_proto4_ensemble_bonferroni    0.90            0.9500                  0.9182          0.1406         0.6447 0.6643
+E19_entropy_conditional_ensemble_adjusted_median    0.90            0.9551                  0.9355          0.1346         0.6526 0.6123
+                            E18_max_entropy_knn9    0.95            0.9618                  0.9327          0.1237         0.6510 0.6937
+ E19_max_entropy_proto4_ensemble_adjusted_median    0.90            0.9667                  0.9417          0.1169         0.6491 0.6837
+   E19_max_entropy_knn9_ensemble_adjusted_median    0.90            0.9657                  0.9363          0.1144         0.6475 0.7062
+                          E18_max_entropy_proto4    0.95            0.9673                  0.9431          0.1103         0.6509 0.6814
+                       E15_mlp_global_confidence    0.95            0.9624                  0.9407          0.1102         0.6307 0.6057
+      E19_max_entropy_proto4_ensemble_bonferroni    0.95            0.9768                  0.9549          0.1007         0.6470 0.6643
+                       E15_lr_max_confidence_pca    0.95            0.9708                  0.9487          0.0948         0.6395 0.6780
+                  E15_svm_conditional_confidence    0.95            0.9548                  0.9450          0.0796         0.6640 0.4943
+   E19_max_entropy_knn9_ensemble_adjusted_median    0.95            0.9884                  0.9709          0.0719         0.6473 0.7062
+
+GYRO ALL HISTORICAL: highest eligible recall
+experiment                                                               configuration  target  known_acceptance  known_macro_acceptance  unknown_recall  open_macro_f1
+       E19                                        gyro | knn_raw | ensemble_bonferroni    0.90            0.9680                  0.9259          0.1448         0.6304
+       E19                             gyro | max_entropy_proto4 | ensemble_bonferroni    0.90            0.9500                  0.9182          0.1406         0.6447
+       E19                               gyro | max_entropy_knn9 | ensemble_bonferroni    0.90            0.9523                  0.9198          0.1403         0.6440
+       E19                       gyro | entropy_conditional | ensemble_adjusted_median    0.90            0.9551                  0.9355          0.1346         0.6526
+       E19                                   gyro | knn_raw | ensemble_adjusted_median    0.90            0.9573                  0.9153          0.1333         0.6249
+       E19                                   gyro | max_entropy_knn9 | e18_full_pooled    0.95            0.9618                  0.9327          0.1237         0.6510
+       E18                                                     gyro | max_entropy_knn9    0.95            0.9618                  0.9327          0.1237         0.6510
+       E16 accelerometer_mask | augmented | availability | lr | conditional_confidence    0.95            0.9614                  0.9480          0.1177         0.6277
+
+GYRO ALL HISTORICAL: highest F1 at 95%
+experiment                                   configuration  target  known_acceptance  known_macro_acceptance  unknown_recall  open_macro_f1
+       E15 gyro_only_expert | svm | conditional_confidence    0.95            0.9548                  0.9450          0.0796         0.6640
+       E17            gyro | svm | knn_01 | confidence_max    0.95            0.9647                  0.9532          0.0670         0.6626
+       E17   gyro | svm | proto_04_radius | confidence_max    0.95            0.9756                  0.9658          0.0446         0.6623
+       E17      gyro | svm | proto_32_raw | confidence_max    0.95            0.9641                  0.9533          0.0662         0.6623
+       E17      gyro | svm | proto_16_raw | confidence_max    0.95            0.9643                  0.9533          0.0643         0.6622
+       E17            gyro | svm | knn_09 | confidence_max    0.95            0.9645                  0.9513          0.0657         0.6620
+       E17   gyro | svm | proto_32_radius | confidence_max    0.95            0.9682                  0.9619          0.0526         0.6618
+       E17   gyro | svm | proto_08_radius | confidence_max    0.95            0.9713                  0.9635          0.0498         0.6617
+
+PAIRED SUBJECT BOOTSTRAP (exploratory; delta vs named same-mode reference)
+ mode                                          method  target                      reference  reference_target         metric   delta  lower_95  upper_95
+ full                              E12_S2_knn_entropy    0.95                         Part_A              0.95 unknown_recall  0.1423    0.1061    0.1869
+ full                              E12_S2_knn_entropy    0.95                         Part_A              0.95  open_macro_f1  0.0186    0.0116    0.0252
+ full                              E12_S2_knn_entropy    0.95        E14_SVM_knn_entropy_max              0.95 unknown_recall  0.0012   -0.0294    0.0361
+ full                              E12_S2_knn_entropy    0.95        E14_SVM_knn_entropy_max              0.95  open_macro_f1 -0.0034   -0.0160    0.0101
+ full                         E14_SVM_knn_entropy_max    0.95                         Part_A              0.95 unknown_recall  0.1411    0.0916    0.1832
+ full                         E14_SVM_knn_entropy_max    0.95                         Part_A              0.95  open_macro_f1  0.0221    0.0115    0.0323
+ full                     E17_SVM_proto_04_radius_max    0.95                         Part_A              0.95 unknown_recall  0.0349   -0.0154    0.0757
+ full                     E17_SVM_proto_04_radius_max    0.95                         Part_A              0.95  open_macro_f1  0.0226    0.0091    0.0364
+ full                     E17_SVM_proto_04_radius_max    0.95        E14_SVM_knn_entropy_max              0.95 unknown_recall -0.1061   -0.1430   -0.0620
+ full                     E17_SVM_proto_04_radius_max    0.95        E14_SVM_knn_entropy_max              0.95  open_macro_f1  0.0005   -0.0042    0.0083
+accel                     E17_SVM_proto_04_radius_max    0.95     E15_svm_max_confidence_pca              0.95 unknown_recall -0.0902   -0.1260   -0.0561
+accel                     E17_SVM_proto_04_radius_max    0.95     E15_svm_max_confidence_pca              0.95  open_macro_f1 -0.0056   -0.0094   -0.0005
+ gyro                     E17_SVM_proto_04_radius_max    0.95 E15_svm_conditional_confidence              0.95 unknown_recall -0.0350   -0.0545   -0.0206
+ gyro                     E17_SVM_proto_04_radius_max    0.95 E15_svm_conditional_confidence              0.95  open_macro_f1 -0.0017   -0.0062    0.0026
+ full                          E18_max_entropy_proto4    0.95                         Part_A              0.95 unknown_recall  0.1857    0.1425    0.2280
+ full                          E18_max_entropy_proto4    0.95                         Part_A              0.95  open_macro_f1  0.0205    0.0154    0.0258
+ full                          E18_max_entropy_proto4    0.95        E14_SVM_knn_entropy_max              0.95 unknown_recall  0.0446    0.0035    0.0928
+ full                          E18_max_entropy_proto4    0.95        E14_SVM_knn_entropy_max              0.95  open_macro_f1 -0.0016   -0.0097    0.0055
+ full E19_max_entropy_proto4_ensemble_adjusted_median    0.90                         Part_A              0.95 unknown_recall  0.1440    0.0900    0.1963
+ full E19_max_entropy_proto4_ensemble_adjusted_median    0.90                         Part_A              0.95  open_macro_f1  0.0164    0.0085    0.0262
+ full E19_max_entropy_proto4_ensemble_adjusted_median    0.90        E14_SVM_knn_entropy_max              0.95 unknown_recall  0.0029   -0.0241    0.0336
+ full E19_max_entropy_proto4_ensemble_adjusted_median    0.90        E14_SVM_knn_entropy_max              0.95  open_macro_f1 -0.0056   -0.0188    0.0075
+ full E19_max_entropy_proto4_ensemble_adjusted_median    0.95                         Part_A              0.95 unknown_recall  0.0149   -0.0285    0.0597
+ full E19_max_entropy_proto4_ensemble_adjusted_median    0.95                         Part_A              0.95  open_macro_f1  0.0141    0.0054    0.0238
+ full E19_max_entropy_proto4_ensemble_adjusted_median    0.95        E14_SVM_knn_entropy_max              0.95 unknown_recall -0.1262   -0.1556   -0.0871
+ full E19_max_entropy_proto4_ensemble_adjusted_median    0.95        E14_SVM_knn_entropy_max              0.95  open_macro_f1 -0.0079   -0.0216    0.0069
+ full                 E19_knn_raw_ensemble_bonferroni    0.90                         Part_A              0.95 unknown_recall  0.2049    0.1428    0.2695
+ full                 E19_knn_raw_ensemble_bonferroni    0.90                         Part_A              0.95  open_macro_f1 -0.0493   -0.0850   -0.0222
+ full                 E19_knn_raw_ensemble_bonferroni    0.90        E14_SVM_knn_entropy_max              0.95 unknown_recall  0.0638    0.0187    0.1242
+ full                 E19_knn_raw_ensemble_bonferroni    0.90        E14_SVM_knn_entropy_max              0.95  open_macro_f1 -0.0714   -0.1101   -0.0367
+ full                 E19_knn_raw_ensemble_bonferroni    0.95                         Part_A              0.95 unknown_recall  0.0820    0.0193    0.1568
+ full                 E19_knn_raw_ensemble_bonferroni    0.95                         Part_A              0.95  open_macro_f1 -0.0056   -0.0213    0.0107
+ full                 E19_knn_raw_ensemble_bonferroni    0.95        E14_SVM_knn_entropy_max              0.95 unknown_recall -0.0591   -0.1090    0.0154
+ full                 E19_knn_raw_ensemble_bonferroni    0.95        E14_SVM_knn_entropy_max              0.95  open_macro_f1 -0.0277   -0.0498   -0.0042
+accel                          E18_max_entropy_proto4    0.95     E15_svm_max_confidence_pca              0.95 unknown_recall  0.0536    0.0122    0.0987
+accel                          E18_max_entropy_proto4    0.95     E15_svm_max_confidence_pca              0.95  open_macro_f1 -0.0135   -0.0373    0.0094
+accel E19_max_entropy_proto4_ensemble_adjusted_median    0.90     E15_svm_max_confidence_pca              0.95 unknown_recall  0.1043    0.0743    0.1347
+accel E19_max_entropy_proto4_ensemble_adjusted_median    0.90     E15_svm_max_confidence_pca              0.95  open_macro_f1 -0.0041   -0.0271    0.0162
+accel E19_max_entropy_proto4_ensemble_adjusted_median    0.95     E15_svm_max_confidence_pca              0.95 unknown_recall -0.0001   -0.0424    0.0372
+accel E19_max_entropy_proto4_ensemble_adjusted_median    0.95     E15_svm_max_confidence_pca              0.95  open_macro_f1 -0.0000   -0.0187    0.0206
+accel                 E19_knn_raw_ensemble_bonferroni    0.90     E15_svm_max_confidence_pca              0.95 unknown_recall  0.1610    0.1156    0.2093
+accel                 E19_knn_raw_ensemble_bonferroni    0.90     E15_svm_max_confidence_pca              0.95  open_macro_f1 -0.0606   -0.1033   -0.0244
+accel                 E19_knn_raw_ensemble_bonferroni    0.95     E15_svm_max_confidence_pca              0.95 unknown_recall  0.0074   -0.0271    0.0591
+accel                 E19_knn_raw_ensemble_bonferroni    0.95     E15_svm_max_confidence_pca              0.95  open_macro_f1 -0.0199   -0.0443    0.0080
+ gyro                          E18_max_entropy_proto4    0.95 E15_svm_conditional_confidence              0.95 unknown_recall  0.0306   -0.0082    0.0706
+ gyro                          E18_max_entropy_proto4    0.95 E15_svm_conditional_confidence              0.95  open_macro_f1 -0.0131   -0.0358    0.0055
+ gyro E19_max_entropy_proto4_ensemble_adjusted_median    0.90 E15_svm_conditional_confidence              0.95 unknown_recall  0.0373    0.0021    0.0722
+ gyro E19_max_entropy_proto4_ensemble_adjusted_median    0.90 E15_svm_conditional_confidence              0.95  open_macro_f1 -0.0150   -0.0340    0.0008
+ gyro E19_max_entropy_proto4_ensemble_adjusted_median    0.95 E15_svm_conditional_confidence              0.95 unknown_recall -0.0086   -0.0471    0.0260
+ gyro E19_max_entropy_proto4_ensemble_adjusted_median    0.95 E15_svm_conditional_confidence              0.95  open_macro_f1 -0.0161   -0.0366    0.0019
+ gyro                 E19_knn_raw_ensemble_bonferroni    0.90 E15_svm_conditional_confidence              0.95 unknown_recall  0.0651    0.0019    0.1469
+ gyro                 E19_knn_raw_ensemble_bonferroni    0.90 E15_svm_conditional_confidence              0.95  open_macro_f1 -0.0336   -0.0553   -0.0129
+ gyro                 E19_knn_raw_ensemble_bonferroni    0.95 E15_svm_conditional_confidence              0.95 unknown_recall -0.0123   -0.0558    0.0405
+ gyro                 E19_knn_raw_ensemble_bonferroni    0.95 E15_svm_conditional_confidence              0.95  open_macro_f1 -0.0241   -0.0441   -0.0050
+
+EVIDENCE INDEX
+                             label  status  rows
+                  multiple_unknown PRESENT    18
+       original_feature_corruption PRESENT   180
+                    pca_corruption PRESENT   135
+                  final_corruption PRESENT   150
+                cascade_corruption PRESENT   190
+                   cascade_runtime PRESENT    48
+                    sensor_experts PRESENT   378
+              augmented_corruption PRESENT   600
+                 expert_vs_unified PRESENT    20
+prototype_geometry_runtime_storage PRESENT    36
+          learned_proxy_validation PRESENT    24
+                calibration_effect PRESENT    81
+     cascade_timing_family_summary PRESENT    11
+Core operating points: 141; LOCO records: 1692; historical catalog rows: 2517; subject bootstrap draws: 2000
+E21 FINAL COMPARATIVE EVALUATION: COMPLETE

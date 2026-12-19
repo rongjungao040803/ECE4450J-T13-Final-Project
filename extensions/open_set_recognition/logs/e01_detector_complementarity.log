@@ -1,0 +1,67 @@
+Starting baseline verification and detector analysis
+Test samples: 3162
+Test subjects: 9
+LOCO 01: Walking
+LOCO 02: Walking Upstairs
+LOCO 03: Walking Downstairs
+LOCO 04: Sitting
+LOCO 05: Standing
+LOCO 06: Laying
+LOCO 07: Stand to Sit
+LOCO 08: Sit to Stand
+LOCO 09: Sit to Lie
+LOCO 10: Lie to Sit
+LOCO 11: Stand to Lie
+LOCO 12: Lie to Stand
+
+================================================================================
+E0: RECOMPUTED BASELINE METRICS
+================================================================================
+method  target  known_acceptance  unknown_recall  known_macro_f1  open_macro_f1  auroc
+     A    0.90            0.9001          0.2517          0.7902         0.7361 0.6289
+     A    0.95            0.9473          0.1649          0.8215         0.7620 0.6289
+     A    0.98            0.9767          0.1093          0.8300         0.7677 0.6289
+     B    0.90            0.9335          0.5793          0.5546         0.5264 0.8607
+     B    0.95            0.9737          0.3935          0.7305         0.6867 0.8607
+     B    0.98            0.9914          0.2147          0.7897         0.7392 0.8607
+     C    0.90            0.9409          0.2092          0.7013         0.6562 0.7040
+     C    0.95            0.9650          0.1600          0.6976         0.6513 0.7040
+     C    0.98            0.9860          0.1103          0.6902         0.6422 0.7040
+
+================================================================================
+E1: PRIMARY DETECTOR COMBINATIONS
+================================================================================
+combination  target  known_acceptance  unknown_recall
+   ABC_1of3    0.95            0.8998          0.4958
+     A+B_OR    0.95            0.9277          0.4667
+     B+C_OR    0.95            0.9441          0.4284
+     A+C_OR    0.95            0.9159          0.3056
+   ABC_2of3    0.95            0.9880          0.2091
+    B+C_AND    0.95            0.9946          0.1251
+    A+B_AND    0.95            0.9932          0.0916
+    A+C_AND    0.95            0.9963          0.0193
+   ABC_3of3    0.95            0.9981          0.0135
+
+================================================================================
+E1: UNKNOWN RECALL BY ACTIVITY (%)
+================================================================================
+method                                A       B      C  ABC_union  union_gain_over_best  missed_by_all
+unknown_class activity                                                                                
+1             Walking             13.91    0.00   2.62      16.13                  2.22          83.87
+2             Walking Upstairs    39.92    4.03   0.42      42.25                  2.34          57.75
+3             Walking Downstairs   9.29    0.24  20.48      27.62                  7.14          72.38
+4             Sitting              3.35    0.79   5.12       8.07                  2.95          91.93
+5             Standing             1.44    0.36   6.12       7.55                  1.44          92.45
+6             Laying               7.34  100.00  96.70     100.00                  0.00           0.00
+7             Stand to Sit        56.52   82.61   8.70      86.96                  4.35          13.04
+8             Sit to Stand        30.00   80.00  10.00      90.00                 10.00          10.00
+9             Sit to Lie           6.25   43.75   6.25      43.75                  0.00          56.25
+10            Lie to Sit           0.00   56.00   0.00      56.00                  0.00          44.00
+11            Stand to Lie        22.45   67.35  24.49      79.59                 12.24          20.41
+12            Lie to Stand         7.41   37.04  11.11      37.04                  0.00          62.96
+
+Mean missed-by-all rate: 50.42 %
+
+All sample alignment assertions passed.
+E0 metric recomputation: COMPLETE
+E1 detector complementarity: COMPLETE

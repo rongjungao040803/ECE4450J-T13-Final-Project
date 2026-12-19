@@ -1,0 +1,24 @@
+{
+  "methods": [
+    "original_A",
+    "original_B",
+    "knn_global",
+    "knn_conditional",
+    "knn_regularized",
+    "knn_balanced_global",
+    "knn_balanced_regularized",
+    "knn_conditional_percentile"
+  ],
+  "targets": [
+    0.9,
+    0.95,
+    0.98
+  ],
+  "minimum_class_support": 30,
+  "shrinkage_strength": 100,
+  "classifier_for_new_methods": "Frozen Part A logistic regression",
+  "calibration_data": "Known training OOF only",
+  "balanced_definition": "Equal total weight per true known activity",
+  "conditional_assignment": "Predicted activity, never true test activity",
+  "test_role": "Exploratory comparison"
+}

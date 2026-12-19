@@ -1,0 +1,159 @@
+{
+  "configurations": {
+    "1": {
+      "lr_C": 0.1,
+      "mlp": "mlp128_64",
+      "svm": "svm10"
+    },
+    "10": {
+      "lr_C": 1.0,
+      "mlp": "mlp64",
+      "svm": "svm10"
+    },
+    "11": {
+      "lr_C": 0.1,
+      "mlp": "mlp128_64",
+      "svm": "svm1"
+    },
+    "12": {
+      "lr_C": 0.1,
+      "mlp": "mlp128_64",
+      "svm": "svm10"
+    },
+    "2": {
+      "lr_C": 0.1,
+      "mlp": "mlp128_64",
+      "svm": "svm10"
+    },
+    "3": {
+      "lr_C": 0.1,
+      "mlp": "mlp128_64",
+      "svm": "svm10"
+    },
+    "4": {
+      "lr_C": 1.0,
+      "mlp": "mlp64",
+      "svm": "svm10"
+    },
+    "5": {
+      "lr_C": 1.0,
+      "mlp": "mlp64",
+      "svm": "svm10"
+    },
+    "6": {
+      "lr_C": 1.0,
+      "mlp": "mlp128_64",
+      "svm": "svm10"
+    },
+    "7": {
+      "lr_C": 0.01,
+      "mlp": "mlp128_64",
+      "svm": "svm1"
+    },
+    "8": {
+      "lr_C": 0.1,
+      "mlp": "mlp64",
+      "svm": "svm10"
+    },
+    "9": {
+      "lr_C": 1.0,
+      "mlp": "mlp128_64",
+      "svm": "svm1"
+    }
+  },
+  "counts": {
+    "accelerometer": 348,
+    "both": 2,
+    "gyroscope": 211
+  },
+  "detectors": {
+    "conditional_confidence": [
+      "confidence"
+    ],
+    "conditional_embedding": [
+      "embedding"
+    ],
+    "conditional_pca": [
+      "pca"
+    ],
+    "global_confidence": [
+      "confidence"
+    ],
+    "global_embedding": [
+      "embedding"
+    ],
+    "global_pca": [
+      "pca"
+    ],
+    "max_confidence_embedding": [
+      "confidence",
+      "embedding"
+    ],
+    "max_confidence_pca": [
+      "confidence",
+      "pca"
+    ]
+  },
+  "e13_freeze_sha256": "41d256977864c2a7fda6951fe9ea0b0965bef98a8923c68cc855ebcc9408c977",
+  "experiment": "matched sensor experts; fixed known-availability routing",
+  "folds": 3,
+  "lr_source_models_sha256": {
+    "unknown_01_final.joblib": "0d9602c6a36533fbf83876014b601cc1b820fe3732e82334e0c9fecfcb09c8ce",
+    "unknown_02_final.joblib": "900f5a02adcb1f1654a4c801f2ad2fea0c411940e2d767730dea15ce0381cfbb",
+    "unknown_03_final.joblib": "fb2af0cca99784b5235c0cf299366bf6631d854410c688b5755ef3412e29bbdf",
+    "unknown_04_final.joblib": "8ce0f441cf073381bc625652eab407548a1d3de94f8b467f48e257ac4ffc3454",
+    "unknown_05_final.joblib": "7ca272386e6e841419713be71865e07195db39e8cee9c9f4aca3c3c8c7e95944",
+    "unknown_06_final.joblib": "f4a3aeb83d5da4448445d16e8111335baf80541142e100726c111ac320f48744",
+    "unknown_07_final.joblib": "0339b5d396588469328b0136c5eb43c4ff70081cad2d0ee43a408597d05f20c8",
+    "unknown_08_final.joblib": "72b69b0e395bcdd97fc394a0824b290a3e01564a27c87d093af8ad7f1675a37b",
+    "unknown_09_final.joblib": "6e7d85da1ff4f1f09e550f32e872dc0275b1acb7b122b11d87e2a54303bcc9ca",
+    "unknown_10_final.joblib": "8331b826fc7f67f4880d766ce7f687c637fbe68ebeb92b5b673320f3d0c0dee7",
+    "unknown_11_final.joblib": "78745c864b7aae9c7c66209d670e375fb4ecfc16f4948c20ee3a672811de82d6",
+    "unknown_12_final.joblib": "887d1bb0eeab38f0a3f8ac60b4b2e72c20eed27287309cc793f5b79dcc8b0bb6"
+  },
+  "mapping_sha256": "802d0560d737c647e5094632286be0adbc571c7031837dcfbe11ae0da8deb061",
+  "note": "E13 selected MLP/SVM hyperparameters and original LR C fixed per LOCO. Same hyperparameters and grouped folds in each feature mode. All scalers and geometric references fit on known fit rows only. Official Test previously examined; comparison is exploratory.",
+  "scenarios": {
+    "accel_only_expert": [
+      "expert_accel",
+      "expert_accel"
+    ],
+    "accel_only_frozen": [
+      "full_clean",
+      "full_accel"
+    ],
+    "accel_only_recalibrated": [
+      "full_accel",
+      "full_accel"
+    ],
+    "clean_full": [
+      "full_clean",
+      "full_clean"
+    ],
+    "gyro_only_expert": [
+      "expert_gyro",
+      "expert_gyro"
+    ],
+    "gyro_only_frozen": [
+      "full_clean",
+      "full_gyro"
+    ],
+    "gyro_only_recalibrated": [
+      "full_gyro",
+      "full_gyro"
+    ]
+  },
+  "seed": 42,
+  "shrinkage": 100,
+  "source_sha256": "4e7b21169149b5c743df8c5e45327aef98e0ce78a80ed7555a8c1242380208b8",
+  "targets": [
+    0.9,
+    0.95,
+    0.98
+  ],
+  "train_sha256": {
+    "X_train.txt": "f1a592003951d20aa10000c46896e1f3e43ae010a5dbc5a055032f74706e21be",
+    "subject_id_train.txt": "9293a09bf1581c2f04a87b793fd551fce60e862bdd97f4932326fab039ae87da",
+    "y_train.txt": "d7b324ab77967687c49bf8d894e6ea440896bb50642ad4ab5ab9323731170dc0"
+  }
+}

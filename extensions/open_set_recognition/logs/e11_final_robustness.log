@@ -1,0 +1,127 @@
+E11: 38 conditions x 12 LOCO folds; fixed 95% target
+Original B classifier robustness available: False
+LOCO 01
+  Clean score and E8/E10 metric reproduction: PASS
+  10/38 conditions
+  20/38 conditions
+  30/38 conditions
+  38/38 conditions
+  LOCO elapsed: 31.2s
+LOCO 02
+  Clean score and E8/E10 metric reproduction: PASS
+  10/38 conditions
+  20/38 conditions
+  30/38 conditions
+  38/38 conditions
+  LOCO elapsed: 31.2s
+LOCO 03
+  Clean score and E8/E10 metric reproduction: PASS
+  10/38 conditions
+  20/38 conditions
+  30/38 conditions
+  38/38 conditions
+  LOCO elapsed: 20.7s
+LOCO 04
+  Clean score and E8/E10 metric reproduction: PASS
+  10/38 conditions
+  20/38 conditions
+  30/38 conditions
+  38/38 conditions
+  LOCO elapsed: 30.3s
+LOCO 05
+  Clean score and E8/E10 metric reproduction: PASS
+  10/38 conditions
+  20/38 conditions
+  30/38 conditions
+  38/38 conditions
+  LOCO elapsed: 19.8s
+LOCO 06
+  Clean score and E8/E10 metric reproduction: PASS
+  10/38 conditions
+  20/38 conditions
+  30/38 conditions
+  38/38 conditions
+  LOCO elapsed: 34.2s
+LOCO 07
+  Clean score and E8/E10 metric reproduction: PASS
+  10/38 conditions
+  20/38 conditions
+  30/38 conditions
+  38/38 conditions
+  LOCO elapsed: 39.8s
+LOCO 08
+  Clean score and E8/E10 metric reproduction: PASS
+  10/38 conditions
+  20/38 conditions
+  30/38 conditions
+  38/38 conditions
+  LOCO elapsed: 47.3s
+LOCO 09
+  Clean score and E8/E10 metric reproduction: PASS
+  10/38 conditions
+  20/38 conditions
+  30/38 conditions
+  38/38 conditions
+  LOCO elapsed: 35.3s
+LOCO 10
+  Clean score and E8/E10 metric reproduction: PASS
+  10/38 conditions
+  20/38 conditions
+  30/38 conditions
+  38/38 conditions
+  LOCO elapsed: 34.8s
+LOCO 11
+  Clean score and E8/E10 metric reproduction: PASS
+  10/38 conditions
+  20/38 conditions
+  30/38 conditions
+  38/38 conditions
+  LOCO elapsed: 22.4s
+LOCO 12
+  Clean score and E8/E10 metric reproduction: PASS
+  10/38 conditions
+  20/38 conditions
+  30/38 conditions
+  38/38 conditions
+  LOCO elapsed: 34.8s
+
+E11 OPEN-SET MACRO-F1 COMPARISON
+condition                     accelerometer_mask    clean gaussian_noise                   gyroscope_mask random_mask                  
+severity                                0.614973 0.000000       0.100000 0.200000 0.500000       0.379679    0.100000 0.250000 0.500000
+detector                                                                                                                               
+e10_balanced                              0.2719   0.7610         0.7620   0.7577   0.6828         0.6317      0.7348   0.6759   0.5909
+e10_recall                                0.2686   0.7606         0.7611   0.7552   0.5542         0.6265      0.7193   0.6404   0.5394
+e3_entropy_regularized                    0.1851   0.7748         0.7758   0.7744   0.7526         0.6246      0.7491   0.6992   0.5500
+e4_three_detector_max                     0.2087   0.7721         0.7731   0.1901   0.0121         0.6240      0.1766   0.0289   0.0134
+e8_knn_conditional_percentile             0.1324   0.7699         0.7694   0.7636   0.6661         0.6337      0.7419   0.6933   0.5561
+entropy_conditional                       0.1952   0.7763         0.7773   0.7745   0.7524         0.6280      0.7529   0.7062   0.5554
+entropy_raw                               0.1932   0.7604         0.7597   0.7583   0.7393         0.6024      0.7306   0.6741   0.5241
+knn_conditional                           0.1342   0.7386         0.7366   0.7274   0.6241         0.5896      0.7037   0.6502   0.5173
+knn_raw                                   0.2132   0.6940         0.6911   0.6780   0.5721         0.5439      0.6255   0.5291   0.4541
+msp_raw                                   0.2538   0.7620         0.7612   0.7579   0.7393         0.6284      0.7400   0.7042   0.6009
+ocsvm_A_gate                              0.3250   0.7666         0.7666   0.7620   0.5688         0.6359      0.7536   0.7270   0.6814
+original_mahalanobis_A_gate               0.2954   0.7628         0.7085   0.0121   0.0121         0.6325      0.0632   0.0127   0.0121
+pca_128_raw                               0.3209   0.7498         0.7501   0.7453   0.7138         0.6289      0.7396   0.7201   0.6777
+pca_256_raw                               0.3217   0.7626         0.7627   0.7574   0.5988         0.6344      0.7156   0.6039   0.5526
+ridge_add_0.50_raw                        0.3216   0.7613         0.7599   0.7464   0.0551         0.6319      0.6476   0.4780   0.4028
+
+E11 CLEAN SUMMARY (95% TARGET)
+                     detector  known_acceptance  known_macro_acceptance  unknown_recall  known_macro_f1  known_only_macro_f1  open_macro_f1  auroc
+          entropy_conditional            0.9506                  0.9259          0.2259          0.8315               0.8589         0.7763 0.6497
+       e3_entropy_regularized            0.9505                     NaN          0.2320          0.8305               0.8576         0.7748 0.6278
+        e4_three_detector_max            0.9592                     NaN          0.2883          0.8246               0.8471         0.7721 0.7943
+e8_knn_conditional_percentile            0.9765                  0.9387          0.2819          0.8225               0.8481         0.7699 0.8258
+                 ocsvm_A_gate            0.9650                     NaN          0.1600          0.8234               0.8497         0.7666 0.7040
+  original_mahalanobis_A_gate            0.9804                     NaN          0.1966          0.8167               0.8422         0.7628 0.8040
+                  pca_256_raw            0.9820                  0.9446          0.1947          0.8171               0.8429         0.7626 0.8075
+                      msp_raw            0.9473                  0.8838          0.1649          0.8215               0.8501         0.7620 0.6289
+           ridge_add_0.50_raw            0.9814                  0.9364          0.2097          0.8151               0.8405         0.7613 0.8064
+                 e10_balanced            0.9599                  0.9357          0.1388          0.8224               0.8539         0.7610 0.5894
+                   e10_recall            0.9600                  0.9329          0.1530          0.8215               0.8529         0.7606 0.5941
+                  entropy_raw            0.9452                  0.8684          0.2095          0.8189               0.8462         0.7604 0.6359
+                  pca_128_raw            0.9774                  0.9043          0.2569          0.8016               0.8264         0.7498 0.8109
+              knn_conditional            0.9757                  0.9016          0.2814          0.7886               0.8143         0.7386 0.8251
+                      knn_raw            0.9737                  0.7989          0.3935          0.7384               0.7592         0.6940 0.8607
+New evaluations: 5016; reused E6 evaluations: 1824
+Total elapsed seconds: 381.85
+E11: COMPLETE

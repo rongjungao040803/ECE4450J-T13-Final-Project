@@ -1,0 +1,105 @@
+method,unknown_class,unknown_activity,predicted_activity,count,fraction_of_unknown
+A,1,Walking,Walking Upstairs,314,0.6330645161290323
+A,1,Walking,Walking Downstairs,113,0.22782258064516128
+B,1,Walking,Walking Upstairs,347,0.6995967741935484
+B,1,Walking,Walking Downstairs,149,0.3004032258064516
+C,1,Walking,Walking Upstairs,186,0.375
+C,1,Walking,Walking Downstairs,296,0.5967741935483871
+C,1,Walking,Lie to Stand,1,0.0020161290322580645
+A,2,Walking Upstairs,Walking,198,0.42038216560509556
+A,2,Walking Upstairs,Walking Downstairs,79,0.16772823779193205
+A,2,Walking Upstairs,Stand to Sit,3,0.006369426751592357
+A,2,Walking Upstairs,Stand to Lie,3,0.006369426751592357
+B,2,Walking Upstairs,Walking,236,0.5010615711252654
+B,2,Walking Upstairs,Walking Downstairs,143,0.3036093418259023
+B,2,Walking Upstairs,Stand to Sit,57,0.12101910828025478
+B,2,Walking Upstairs,Stand to Lie,16,0.03397027600849257
+C,2,Walking Upstairs,Walking,151,0.3205944798301486
+C,2,Walking Upstairs,Walking Downstairs,126,0.267515923566879
+C,2,Walking Upstairs,Stand to Sit,169,0.35881104033970274
+C,2,Walking Upstairs,Stand to Lie,22,0.04670912951167728
+C,2,Walking Upstairs,Lie to Stand,1,0.0021231422505307855
+A,3,Walking Downstairs,Walking,103,0.24523809523809523
+A,3,Walking Downstairs,Walking Upstairs,278,0.6619047619047619
+B,3,Walking Downstairs,Walking,137,0.3261904761904762
+B,3,Walking Downstairs,Walking Upstairs,282,0.6714285714285714
+C,3,Walking Downstairs,Walking,255,0.6071428571428571
+C,3,Walking Downstairs,Walking Upstairs,79,0.1880952380952381
+A,4,Sitting,Walking Upstairs,2,0.003937007874015748
+A,4,Sitting,Standing,485,0.9547244094488189
+A,4,Sitting,Laying,4,0.007874015748031496
+B,4,Sitting,Walking Upstairs,2,0.003937007874015748
+B,4,Sitting,Standing,493,0.9704724409448819
+B,4,Sitting,Laying,6,0.011811023622047244
+B,4,Sitting,Stand to Sit,1,0.001968503937007874
+B,4,Sitting,Sit to Stand,1,0.001968503937007874
+B,4,Sitting,Sit to Lie,1,0.001968503937007874
+C,4,Sitting,Standing,275,0.5413385826771654
+C,4,Sitting,Laying,199,0.39173228346456695
+C,4,Sitting,Sit to Stand,2,0.003937007874015748
+C,4,Sitting,Sit to Lie,3,0.005905511811023622
+C,4,Sitting,Stand to Lie,1,0.001968503937007874
+C,4,Sitting,Lie to Stand,2,0.003937007874015748
+A,5,Standing,Walking,4,0.007194244604316547
+A,5,Standing,Sitting,543,0.9766187050359713
+A,5,Standing,Stand to Sit,1,0.0017985611510791368
+B,5,Standing,Walking,4,0.007194244604316547
+B,5,Standing,Sitting,546,0.9820143884892086
+B,5,Standing,Stand to Sit,4,0.007194244604316547
+C,5,Standing,Sitting,498,0.89568345323741
+C,5,Standing,Laying,13,0.023381294964028777
+C,5,Standing,Stand to Sit,8,0.014388489208633094
+C,5,Standing,Stand to Lie,2,0.0035971223021582736
+C,5,Standing,Lie to Stand,1,0.0017985611510791368
+A,6,Laying,Walking Upstairs,1,0.001834862385321101
+A,6,Laying,Sitting,453,0.8311926605504587
+A,6,Laying,Lie to Sit,24,0.044036697247706424
+A,6,Laying,Lie to Stand,27,0.04954128440366973
+C,6,Laying,Lie to Sit,4,0.007339449541284404
+C,6,Laying,Lie to Stand,14,0.025688073394495414
+A,7,Stand to Sit,Walking Upstairs,7,0.30434782608695654
+A,7,Stand to Sit,Sitting,1,0.043478260869565216
+A,7,Stand to Sit,Standing,2,0.08695652173913043
+B,7,Stand to Sit,Walking Upstairs,2,0.08695652173913043
+B,7,Stand to Sit,Standing,1,0.043478260869565216
+B,7,Stand to Sit,Sit to Lie,1,0.043478260869565216
+C,7,Stand to Sit,Sit to Lie,4,0.17391304347826086
+C,7,Stand to Sit,Stand to Lie,10,0.43478260869565216
+C,7,Stand to Sit,Lie to Stand,7,0.30434782608695654
+A,8,Sit to Stand,Sitting,1,0.1
+A,8,Sit to Stand,Stand to Sit,6,0.6
+B,8,Sit to Stand,Stand to Sit,2,0.2
+C,8,Sit to Stand,Stand to Sit,3,0.3
+C,8,Sit to Stand,Sit to Lie,1,0.1
+C,8,Sit to Stand,Lie to Sit,3,0.3
+C,8,Sit to Stand,Stand to Lie,1,0.1
+C,8,Sit to Stand,Lie to Stand,1,0.1
+A,9,Sit to Lie,Sitting,1,0.03125
+A,9,Sit to Lie,Stand to Lie,29,0.90625
+B,9,Sit to Lie,Sitting,1,0.03125
+B,9,Sit to Lie,Stand to Lie,17,0.53125
+C,9,Sit to Lie,Stand to Sit,2,0.0625
+C,9,Sit to Lie,Stand to Lie,28,0.875
+A,10,Lie to Sit,Stand to Lie,1,0.04
+A,10,Lie to Sit,Lie to Stand,24,0.96
+B,10,Lie to Sit,Lie to Stand,11,0.44
+C,10,Lie to Sit,Lie to Stand,25,1.0
+A,11,Stand to Lie,Walking,1,0.02040816326530612
+A,11,Stand to Lie,Walking Upstairs,1,0.02040816326530612
+A,11,Stand to Lie,Sitting,1,0.02040816326530612
+A,11,Stand to Lie,Stand to Sit,1,0.02040816326530612
+A,11,Stand to Lie,Sit to Lie,34,0.6938775510204082
+B,11,Stand to Lie,Walking,2,0.04081632653061224
+B,11,Stand to Lie,Walking Upstairs,2,0.04081632653061224
+B,11,Stand to Lie,Sitting,1,0.02040816326530612
+B,11,Stand to Lie,Stand to Sit,1,0.02040816326530612
+B,11,Stand to Lie,Sit to Lie,10,0.20408163265306123
+C,11,Stand to Lie,Stand to Sit,5,0.10204081632653061
+C,11,Stand to Lie,Sit to Lie,26,0.5306122448979592
+C,11,Stand to Lie,Lie to Stand,6,0.12244897959183673
+A,12,Lie to Stand,Lie to Sit,24,0.8888888888888888
+A,12,Lie to Stand,Stand to Lie,1,0.037037037037037035
+B,12,Lie to Stand,Lie to Sit,17,0.6296296296296297
+C,12,Lie to Stand,Stand to Sit,1,0.037037037037037035
+C,12,Lie to Stand,Lie to Sit,21,0.7777777777777778
+C,12,Lie to Stand,Stand to Lie,2,0.07407407407407407

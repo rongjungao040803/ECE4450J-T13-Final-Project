@@ -1,0 +1,202 @@
+
+LOCO 01
+  original_A                    KA=0.9437 UR=0.1391 F1=0.7452
+  original_B                    KA=0.9685 UR=0.0000 F1=0.6905
+  knn_global                    KA=0.9685 UR=0.0000 F1=0.6894
+  knn_conditional               KA=0.9707 UR=0.0000 F1=0.7246
+  knn_regularized               KA=0.9692 UR=0.0000 F1=0.7251
+  knn_balanced_global           KA=0.9970 UR=0.0000 F1=0.7426
+  knn_balanced_regularized      KA=0.9929 UR=0.0000 F1=0.7418
+  knn_conditional_percentile    KA=0.9707 UR=0.0000 F1=0.7344
+
+LOCO 02
+  original_A                    KA=0.9528 UR=0.3992 F1=0.7750
+  original_B                    KA=0.9688 UR=0.0403 F1=0.6145
+  knn_global                    KA=0.9688 UR=0.0403 F1=0.6464
+  knn_conditional               KA=0.9699 UR=0.1550 F1=0.7001
+  knn_regularized               KA=0.9699 UR=0.1295 F1=0.7068
+  knn_balanced_global           KA=0.9970 UR=0.0000 F1=0.7160
+  knn_balanced_regularized      KA=0.9922 UR=0.0064 F1=0.7208
+  knn_conditional_percentile    KA=0.9710 UR=0.1571 F1=0.7333
+
+LOCO 03
+  original_A                    KA=0.9464 UR=0.0929 F1=0.7496
+  original_B                    KA=0.9781 UR=0.0024 F1=0.6056
+  knn_global                    KA=0.9781 UR=0.0024 F1=0.6109
+  knn_conditional               KA=0.9719 UR=0.0405 F1=0.6671
+  knn_regularized               KA=0.9737 UR=0.0357 F1=0.6715
+  knn_balanced_global           KA=0.9978 UR=0.0000 F1=0.7233
+  knn_balanced_regularized      KA=0.9978 UR=0.0000 F1=0.7318
+  knn_conditional_percentile    KA=0.9767 UR=0.0405 F1=0.7347
+
+LOCO 04
+  original_A                    KA=0.9461 UR=0.0335 F1=0.7363
+  original_B                    KA=0.9789 UR=0.0079 F1=0.6264
+  knn_global                    KA=0.9789 UR=0.0079 F1=0.6427
+  knn_conditional               KA=0.9800 UR=0.1417 F1=0.7171
+  knn_regularized               KA=0.9815 UR=0.1181 F1=0.7243
+  knn_balanced_global           KA=0.9966 UR=0.0000 F1=0.7214
+  knn_balanced_regularized      KA=0.9955 UR=0.0276 F1=0.7259
+  knn_conditional_percentile    KA=0.9819 UR=0.1339 F1=0.7405
+
+LOCO 05
+  original_A                    KA=0.9490 UR=0.0144 F1=0.7349
+  original_B                    KA=0.9816 UR=0.0036 F1=0.6985
+  knn_global                    KA=0.9816 UR=0.0036 F1=0.6968
+  knn_conditional               KA=0.9839 UR=0.0396 F1=0.7270
+  knn_regularized               KA=0.9820 UR=0.0252 F1=0.7258
+  knn_balanced_global           KA=0.9977 UR=0.0000 F1=0.7407
+  knn_balanced_regularized      KA=0.9965 UR=0.0036 F1=0.7396
+  knn_conditional_percentile    KA=0.9847 UR=0.0306 F1=0.7426
+
+LOCO 06
+  original_A                    KA=0.9442 UR=0.0734 F1=0.7019
+  original_B                    KA=0.9736 UR=1.0000 F1=0.7363
+  knn_global                    KA=0.9736 UR=1.0000 F1=0.7501
+  knn_conditional               KA=0.9748 UR=0.9541 F1=0.7864
+  knn_regularized               KA=0.9767 UR=1.0000 F1=0.8111
+  knn_balanced_global           KA=0.9977 UR=0.5156 F1=0.7881
+  knn_balanced_regularized      KA=0.9958 UR=0.8807 F1=0.8056
+  knn_conditional_percentile    KA=0.9778 UR=0.9890 F1=0.8282
+
+LOCO 07
+  original_A                    KA=0.9484 UR=0.5652 F1=0.7891
+  original_B                    KA=0.9710 UR=0.8261 F1=0.6348
+  knn_global                    KA=0.9710 UR=0.8261 F1=0.6454
+  knn_conditional               KA=0.9748 UR=0.6957 F1=0.7290
+  knn_regularized               KA=0.9748 UR=0.6957 F1=0.7224
+  knn_balanced_global           KA=0.9987 UR=0.0000 F1=0.7695
+  knn_balanced_regularized      KA=0.9984 UR=0.0435 F1=0.7748
+  knn_conditional_percentile    KA=0.9783 UR=0.6957 F1=0.8001
+
+LOCO 08
+  original_A                    KA=0.9404 UR=0.3000 F1=0.7566
+  original_B                    KA=0.9711 UR=0.8000 F1=0.7199
+  knn_global                    KA=0.9711 UR=0.8000 F1=0.7196
+  knn_conditional               KA=0.9724 UR=0.6000 F1=0.7743
+  knn_regularized               KA=0.9727 UR=0.9000 F1=0.7698
+  knn_balanced_global           KA=0.9971 UR=0.4000 F1=0.7933
+  knn_balanced_regularized      KA=0.9886 UR=0.5000 F1=0.7836
+  knn_conditional_percentile    KA=0.9737 UR=0.8000 F1=0.7764
+
+LOCO 09
+  original_A                    KA=0.9498 UR=0.0625 F1=0.7952
+  original_B                    KA=0.9716 UR=0.4375 F1=0.7232
+  knn_global                    KA=0.9716 UR=0.4375 F1=0.7329
+  knn_conditional               KA=0.9754 UR=0.0625 F1=0.7611
+  knn_regularized               KA=0.9754 UR=0.1250 F1=0.7719
+  knn_balanced_global           KA=0.9987 UR=0.0312 F1=0.7996
+  knn_balanced_regularized      KA=0.9955 UR=0.0312 F1=0.8036
+  knn_conditional_percentile    KA=0.9760 UR=0.0938 F1=0.8016
+
+LOCO 10
+  original_A                    KA=0.9519 UR=0.0000 F1=0.7841
+  original_B                    KA=0.9745 UR=0.5600 F1=0.7393
+  knn_global                    KA=0.9745 UR=0.5600 F1=0.7446
+  knn_conditional               KA=0.9745 UR=0.0000 F1=0.7603
+  knn_regularized               KA=0.9739 UR=0.2000 F1=0.7778
+  knn_balanced_global           KA=0.9978 UR=0.0000 F1=0.7768
+  knn_balanced_regularized      KA=0.9930 UR=0.0000 F1=0.7801
+  knn_conditional_percentile    KA=0.9751 UR=0.0000 F1=0.7715
+
+LOCO 11
+  original_A                    KA=0.9496 UR=0.2245 F1=0.7955
+  original_B                    KA=0.9698 UR=0.6735 F1=0.6688
+  knn_global                    KA=0.9698 UR=0.6735 F1=0.6650
+  knn_conditional               KA=0.9740 UR=0.1837 F1=0.7213
+  knn_regularized               KA=0.9727 UR=0.2857 F1=0.7502
+  knn_balanced_global           KA=0.9981 UR=0.0612 F1=0.7784
+  knn_balanced_regularized      KA=0.9961 UR=0.0612 F1=0.7846
+  knn_conditional_percentile    KA=0.9759 UR=0.1837 F1=0.7798
+
+LOCO 12
+  original_A                    KA=0.9448 UR=0.0741 F1=0.7808
+  original_B                    KA=0.9764 UR=0.3704 F1=0.7822
+  knn_global                    KA=0.9764 UR=0.3704 F1=0.7840
+  knn_conditional               KA=0.9738 UR=0.1111 F1=0.7859
+  knn_regularized               KA=0.9738 UR=0.2593 F1=0.7989
+  knn_balanced_global           KA=0.9955 UR=0.1852 F1=0.8054
+  knn_balanced_regularized      KA=0.9872 UR=0.1111 F1=0.7942
+  knn_conditional_percentile    KA=0.9764 UR=0.2593 F1=0.7956
+
+PRIMARY E8 RESULTS
+                    method  target  oof_acceptance  oof_macro_acceptance  known_acceptance  known_macro_acceptance  unknown_recall  known_macro_f1  known_only_macro_f1  open_macro_f1  accepted_known_accuracy  auroc
+knn_conditional_percentile    0.95          0.9500                0.8868            0.9765                  0.9387          0.2819          0.8225               0.8481         0.7699                   0.9518 0.8258
+  knn_balanced_regularized    0.95          0.9875                0.9510            0.9941                  0.9690          0.1388          0.8239               0.8534         0.7655                   0.9471 0.8640
+       knn_balanced_global    0.95          0.9930                0.9511            0.9975                  0.9690          0.0994          0.8217               0.8507         0.7629                   0.9447 0.8607
+                original_A    0.95          0.9500                0.8773            0.9473                  0.8838          0.1649          0.8215               0.8501         0.7620                   0.9656 0.6289
+           knn_regularized    0.95          0.9500                0.8054            0.9747                  0.8900          0.3145          0.7963               0.8206         0.7463                   0.9529 0.8640
+           knn_conditional    0.95          0.9500                0.8675            0.9747                  0.9088          0.2487          0.7888               0.8161         0.7378                   0.9516 0.7884
+                knn_global    0.95          0.9500                0.6527            0.9737                  0.7989          0.3935          0.7384               0.7592         0.6940                   0.9518 0.8607
+                original_B    0.95          0.9500                0.6527            0.9737                  0.7989          0.3935          0.7305               0.7538         0.6867                   0.9488 0.8607
+
+KNOWN CLASS ERROR ANALYSIS
+    method  known_class  acceptance  recognition  class_f1  known_rejected  known_misclassified  false_positive_known  false_positive_unknown
+knn_global            1      1.0000       0.9941    0.9406               0                   32                   312                     392
+knn_global            2      0.9985       0.9438    0.9075               8                  283                   187                     656
+knn_global            3      0.9959       0.9426    0.9371              19                  246                    47                     314
+knn_global            4      0.9903       0.8848    0.8929              54                  590                   159                     547
+knn_global            5      0.9989       0.9729    0.9102               7                  159                   622                     494
+knn_global            6      0.9720       0.9655    0.9811             168                   39                     7                       8
+knn_global            7      0.7075       0.5850    0.6504              74                   31                    32                      23
+knn_global            8      0.3182       0.3182    0.4202              75                    0                     0                       0
+knn_global            9      0.6989       0.5199    0.5842             106                   63                    81                      10
+knn_global           10      0.6909       0.4982    0.5756              85                   53                    39                      17
+knn_global           11      0.6234       0.4434    0.5291             203                   97                    98                      21
+knn_global           12      0.5926       0.4444    0.5322             121                   44                    53                      11
+original_A            1      0.9890       0.9846    0.9536              60                   24                   165                     306
+original_A            2      0.9274       0.9050    0.8977             376                  116                    93                     603
+original_A            3      0.9342       0.9039    0.9284             304                  140                    24                     192
+original_A            4      0.9200       0.8475    0.8468             447                  405                   130                    1000
+original_A            5      0.9696       0.9526    0.9119             186                  104                   461                     487
+original_A            6      0.9840       0.9726    0.9848              96                   68                    11                       4
+original_A            7      0.7945       0.6680    0.7636              52                   32                    10                      11
+original_A            8      0.9455       0.9455    0.9713               6                    0                     0                       0
+original_A            9      0.7812       0.5653    0.6118              77                   76                    65                      34
+original_A           10      0.8145       0.6473    0.6815              51                   46                    31                      48
+original_A           11      0.8182       0.6660    0.6946              98                   82                   101                      34
+original_A           12      0.7273       0.5758    0.6125              81                   45                    47                      51
+original_B            1      1.0000       0.9918    0.9378               0                   45                   336                     379
+original_B            2      0.9985       0.9419    0.9055               8                  293                   211                     635
+original_B            3      0.9959       0.9359    0.9349              19                  277                    49                     292
+original_B            4      0.9903       0.8846    0.8885              54                  591                   209                     548
+original_B            5      0.9989       0.9644    0.9067               7                  211                   609                     494
+original_B            6      0.9720       0.9675    0.9822             168                   27                     8                       6
+original_B            7      0.7075       0.5968    0.6361              74                   28                    32                      65
+original_B            8      0.3182       0.3182    0.4158              75                    0                     1                       1
+original_B            9      0.6989       0.5284    0.5804             106                   60                    90                      12
+original_B           10      0.6909       0.4945    0.5614              85                   54                    48                      17
+original_B           11      0.6234       0.4304    0.5133             203                  104                    96                      33
+original_B           12      0.5926       0.4141    0.5026             121                   53                    54                      11
+
+RESULTS AT ALL TARGETS
+                    method  target  oof_acceptance  oof_macro_acceptance  known_acceptance  known_macro_acceptance  unknown_recall  known_macro_f1  known_only_macro_f1  open_macro_f1  accepted_known_accuracy  auroc
+       knn_balanced_global    0.90          0.9867                0.9013            0.9947                  0.9449          0.1527          0.8131               0.8399         0.7573                   0.9457 0.8607
+       knn_balanced_global    0.95          0.9930                0.9511            0.9975                  0.9690          0.0994          0.8217               0.8507         0.7629                   0.9447 0.8607
+       knn_balanced_global    0.98          0.9969                0.9814            0.9987                  0.9822          0.0374          0.8226               0.8550         0.7587                   0.9441 0.8607
+  knn_balanced_regularized    0.90          0.9748                0.9011            0.9865                  0.9404          0.1968          0.8159               0.8422         0.7599                   0.9499 0.8600
+  knn_balanced_regularized    0.95          0.9875                0.9510            0.9941                  0.9690          0.1388          0.8239               0.8534         0.7655                   0.9471 0.8640
+  knn_balanced_regularized    0.98          0.9960                0.9812            0.9983                  0.9809          0.0820          0.8245               0.8561         0.7639                   0.9446 0.8762
+           knn_conditional    0.90          0.8999                0.8119            0.9467                  0.8674          0.3160          0.7583               0.7836         0.7117                   0.9544 0.7591
+           knn_conditional    0.95          0.9500                0.8675            0.9747                  0.9088          0.2487          0.7888               0.8161         0.7378                   0.9516 0.7884
+           knn_conditional    0.98          0.9799                0.9163            0.9901                  0.9421          0.1906          0.8069               0.8357         0.7532                   0.9489 0.8291
+knn_conditional_percentile    0.90          0.8999                0.8016            0.9510                  0.8924          0.3433          0.8077               0.8313         0.7576                   0.9549 0.8258
+knn_conditional_percentile    0.95          0.9500                0.8868            0.9765                  0.9387          0.2819          0.8225               0.8481         0.7699                   0.9518 0.8258
+knn_conditional_percentile    0.98          0.9799                0.9393            0.9909                  0.9649          0.2123          0.8285               0.8563         0.7742                   0.9490 0.8258
+                knn_global    0.90          0.8999                0.4974            0.9335                  0.5743          0.5793          0.5611               0.5752         0.5323                   0.9607 0.8607
+                knn_global    0.95          0.9500                0.6527            0.9737                  0.7989          0.3935          0.7384               0.7592         0.6940                   0.9518 0.8607
+                knn_global    0.98          0.9799                0.8431            0.9914                  0.9134          0.2147          0.7989               0.8244         0.7476                   0.9467 0.8607
+           knn_regularized    0.90          0.8999                0.6382            0.9485                  0.7924          0.4143          0.7392               0.7602         0.6949                   0.9556 0.8600
+           knn_regularized    0.95          0.9500                0.8054            0.9747                  0.8900          0.3145          0.7963               0.8206         0.7463                   0.9529 0.8640
+           knn_regularized    0.98          0.9799                0.9010            0.9901                  0.9432          0.2179          0.8169               0.8432         0.7633                   0.9490 0.8762
+                original_A    0.90          0.8999                0.7792            0.9001                  0.7892          0.2517          0.7902               0.8150         0.7361                   0.9781 0.6289
+                original_A    0.95          0.9500                0.8773            0.9473                  0.8838          0.1649          0.8215               0.8501         0.7620                   0.9656 0.6289
+                original_A    0.98          0.9799                0.9462            0.9767                  0.9460          0.1093          0.8300               0.8608         0.7677                   0.9543 0.6289
+                original_B    0.90          0.8999                0.4974            0.9335                  0.5743          0.5793          0.5546               0.5699         0.5264                   0.9574 0.8607
+                original_B    0.95          0.9500                0.6527            0.9737                  0.7989          0.3935          0.7305               0.7538         0.6867                   0.9488 0.8607
+                original_B    0.98          0.9799                0.8431            0.9914                  0.9134          0.2147          0.7897               0.8186         0.7392                   0.9437 0.8607
+
+Baseline reproduction: PASS
+Evaluation rows: 288
+Elapsed seconds: 7.19
+E8: COMPLETE

@@ -1,0 +1,9 @@
+experiment,expected_rows,actual_rows,passed
+E0,108,108,True
+E1,324,324,True
+E2,180,180,True
+E3,540,540,True
+E4.1,216,216,True
+E4.2,900,900,True
+E5,144,144,True
+E6,8208,8208,True

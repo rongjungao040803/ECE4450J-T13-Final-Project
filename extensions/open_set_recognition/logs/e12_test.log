@@ -1,0 +1,47 @@
+  Official LOCO 01
+    Existing E8/E10 anchor parity: PASS
+  Official LOCO 02
+    Existing E8/E10 anchor parity: PASS
+  Official LOCO 03
+    Existing E8/E10 anchor parity: PASS
+  Official LOCO 04
+    Existing E8/E10 anchor parity: PASS
+  Official LOCO 05
+    Existing E8/E10 anchor parity: PASS
+  Official LOCO 06
+    Existing E8/E10 anchor parity: PASS
+  Official LOCO 07
+    Existing E8/E10 anchor parity: PASS
+  Official LOCO 08
+    Existing E8/E10 anchor parity: PASS
+  Official LOCO 09
+    Existing E8/E10 anchor parity: PASS
+  Official LOCO 10
+    Existing E8/E10 anchor parity: PASS
+  Official LOCO 11
+    Existing E8/E10 anchor parity: PASS
+  Official LOCO 12
+    Existing E8/E10 anchor parity: PASS
+
+E12 OFFICIAL TEST (95% TARGET)
+                         detector  known_acceptance  known_macro_acceptance  unknown_recall  open_macro_f1  secondary_invocation
+                          knn_raw            0.9737                  0.7989          0.3935         0.6940                0.0000
+                   S2_knn_entropy            0.9716                  0.9310          0.3071         0.7806                0.2076
+ always_entropy_rank_knn_rank_max            0.9658                  0.9275          0.3061         0.7817                1.0000
+     always_knn_rank_pca_rank_max            0.9802                  0.9345          0.2856         0.7698                1.0000
+                       S4_knn_pca            0.9806                  0.9283          0.2847         0.7684                0.1193
+    e8_knn_conditional_percentile            0.9765                  0.9387          0.2819         0.7699                0.0000
+                   S3_entropy_pca            0.9574                  0.8959          0.2731         0.7745                0.1383
+always_entropy_rank_pca_rank_mean            0.9584                  0.8769          0.2692         0.7652                1.0000
+    always_knn_rank_pca_rank_mean            0.9799                  0.9286          0.2611         0.7689                1.0000
+                      pca_128_raw            0.9774                  0.9043          0.2569         0.7498                0.0000
+                  selected_fusion            0.9718                  0.9274          0.2520         0.7697                1.0000
+                   S1_entropy_knn            0.9644                  0.9371          0.2483         0.7762                0.3897
+always_entropy_rank_knn_rank_mean            0.9727                  0.9458          0.2351         0.7795                1.0000
+ always_entropy_rank_pca_rank_max            0.9694                  0.9342          0.2341         0.7726                1.0000
+              entropy_conditional            0.9506                  0.9259          0.2259         0.7763                0.0000
+              best_actual_cascade            0.9702                  0.9319          0.2179         0.7710                0.2373
+                 selected_cascade            0.9702                  0.9319          0.2179         0.7710                0.2373
+                  selected_single            0.9719                  0.9332          0.2020         0.7594                0.0000
+                          msp_raw            0.9473                  0.8838          0.1649         0.7620                0.0000
+E12 OFFICIAL TEST: COMPLETE

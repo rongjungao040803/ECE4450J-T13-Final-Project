@@ -1,0 +1,9 @@
+E12 DEVELOPMENT: 66 pairs, 3x(3 inner+1 outer) fits per pair; 47 candidates
+Official Test is not accessed in development.
+  pair 01/66: (1, 2)
+    nested fold 1/3: 3483 known fit/calibration, 2730 evaluation windows
+    nested fold 2/3: 3693 known fit/calibration, 2554 evaluation windows
+    nested fold 3/3: 3760 known fit/calibration, 2483 evaluation windows
+    checkpoint saved in 10.5s
+Pairs complete: 1/66; new this run: 1
+E12 DEVELOPMENT CHECKPOINT: COMPLETE. Resume with --phase develop (without --max-pairs).

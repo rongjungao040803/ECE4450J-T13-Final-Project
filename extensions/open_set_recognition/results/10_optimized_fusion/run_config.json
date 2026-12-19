@@ -1,0 +1,127 @@
+{
+  "baseline_ref": "e6063df",
+  "notebook_sha256": "9720d0fd27e41fbc43abe4fd19602d4e2d0a81d5e167ec57f0a3d452a8e92ab5",
+  "settings_sha256": "3c44cbfcdcddf03ad256f3c6cb5a619e08895ad52365e2737c38c4dac956dfc9",
+  "script_sha256": "b04f1e56e2c75fa102d9c25157e0753441d02f4f0a5f0abbe9ae85e7ca0fe17b",
+  "train_sha256": {
+    "X_train.txt": "f1a592003951d20aa10000c46896e1f3e43ae010a5dbc5a055032f74706e21be",
+    "subject_id_train.txt": "9293a09bf1581c2f04a87b793fd551fce60e862bdd97f4932326fab039ae87da",
+    "y_train.txt": "d7b324ab77967687c49bf8d894e6ea440896bb50642ad4ab5ab9323731170dc0"
+  },
+  "pair_count": 24,
+  "pairs": [
+    [
+      1,
+      2
+    ],
+    [
+      1,
+      6
+    ],
+    [
+      1,
+      7
+    ],
+    [
+      1,
+      8
+    ],
+    [
+      2,
+      3
+    ],
+    [
+      2,
+      8
+    ],
+    [
+      2,
+      9
+    ],
+    [
+      3,
+      4
+    ],
+    [
+      3,
+      9
+    ],
+    [
+      3,
+      10
+    ],
+    [
+      4,
+      5
+    ],
+    [
+      4,
+      10
+    ],
+    [
+      4,
+      11
+    ],
+    [
+      5,
+      6
+    ],
+    [
+      5,
+      11
+    ],
+    [
+      5,
+      12
+    ],
+    [
+      6,
+      7
+    ],
+    [
+      6,
+      12
+    ],
+    [
+      7,
+      8
+    ],
+    [
+      7,
+      12
+    ],
+    [
+      8,
+      9
+    ],
+    [
+      9,
+      10
+    ],
+    [
+      10,
+      11
+    ],
+    [
+      11,
+      12
+    ]
+  ],
+  "candidates": 64,
+  "seed": 42,
+  "proxy_lr_C": 0.1,
+  "primary_target": 0.95,
+  "targets": [
+    0.9,
+    0.95,
+    0.98
+  ],
+  "support_min": 30,
+  "shrinkage_strength": 100,
+  "geometry": "PCA full 256 then 128/256, pooled residual LedoitWolf; additive ridge 0.50 * mean diagonal",
+  "calibration": "proxy: known rows in other OOF folds; official: all known OOF rows",
+  "balanced": "maximize mean proxy open_macro_f1, known_acceptance>=.94, known_macro_acceptance>=.90",
+  "recall": "maximize mean proxy unknown_recall, same constraints plus F1>=MSP-.01 and macro acceptance>=MSP-.02",
+  "fallback": "msp_raw if no feasible candidate",
+  "note": "Historic component families/settings exploratory; proxy LR fixed C=.1, final LR frozen E2 per-LOCO C"
+}

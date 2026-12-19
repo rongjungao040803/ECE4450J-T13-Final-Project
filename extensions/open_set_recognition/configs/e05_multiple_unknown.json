@@ -1,0 +1,37 @@
+{
+  "experiment": "leave_two_activities_out",
+  "random_seed": 42,
+  "n_group_folds": 3,
+  "targets": [0.90, 0.95, 0.98],
+  "primary_target": 0.95,
+  "logistic_regression_C": [0.01, 0.1, 1.0, 10.0],
+  "max_iter": 2000,
+  "pairs": [
+    {"classes": [2, 3], "group": "similar_dynamic"},
+    {"classes": [4, 5], "group": "similar_static"},
+    {"classes": [1, 6], "group": "dissimilar_basic"},
+    {"classes": [7, 8], "group": "opposite_transition"},
+    {"classes": [9, 10], "group": "opposite_transition"},
+    {"classes": [11, 12], "group": "opposite_transition"},
+    {"classes": [1, 7], "group": "mixed"},
+    {"classes": [6, 12], "group": "related_mixed"}
+  ],
+  "detectors": [
+    "msp",
+    "entropy",
+    "entropy_regularized",
+    "mahalanobis",
+    "ocsvm",
+    "entropy_mahalanobis_ocsvm_max"
+  ],
+  "ocsvm": {
+    "kernel": "rbf",
+    "gamma": "scale",
+    "nu": 0.05
+  },
+  "calibration": {
+    "minimum_class_support": 30,
+    "shrinkage_strength": 100,
+    "epsilon": 1e-8
+  }
+}

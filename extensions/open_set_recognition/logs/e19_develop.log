@@ -1,0 +1,446 @@
+DEVELOP LOCO 02: exact E18 subject groups
+    full proxy 01: inner banks complete
+    full proxy 03: inner banks complete
+    full proxy 04: inner banks complete
+    full proxy 05: inner banks complete
+    full proxy 06: inner banks complete
+    full proxy 07: inner banks complete
+    full proxy 08: inner banks complete
+    full proxy 09: inner banks complete
+    full proxy 10: inner banks complete
+    full proxy 11: inner banks complete
+    full proxy 12: inner banks complete
+    full: E18 calibration and raw reference parity PASS
+    accel proxy 01: inner banks complete
+    accel proxy 03: inner banks complete
+    accel proxy 04: inner banks complete
+    accel proxy 05: inner banks complete
+    accel proxy 06: inner banks complete
+    accel proxy 07: inner banks complete
+    accel proxy 08: inner banks complete
+    accel proxy 09: inner banks complete
+    accel proxy 10: inner banks complete
+    accel proxy 11: inner banks complete
+    accel proxy 12: inner banks complete
+    accel: E18 calibration and raw reference parity PASS
+    gyro proxy 01: inner banks complete
+    gyro proxy 03: inner banks complete
+    gyro proxy 04: inner banks complete
+    gyro proxy 05: inner banks complete
+    gyro proxy 06: inner banks complete
+    gyro proxy 07: inner banks complete
+    gyro proxy 08: inner banks complete
+    gyro proxy 09: inner banks complete
+    gyro proxy 10: inner banks complete
+    gyro proxy 11: inner banks complete
+    gyro proxy 12: inner banks complete
+    gyro: E18 calibration and raw reference parity PASS
+  LOCO 02: checkpoint saved in 50.4s
+DEVELOP LOCO 03: exact E18 subject groups
+    full proxy 01: inner banks complete
+    full proxy 02: inner banks complete
+    full proxy 04: inner banks complete
+    full proxy 05: inner banks complete
+    full proxy 06: inner banks complete
+    full proxy 07: inner banks complete
+    full proxy 08: inner banks complete
+    full proxy 09: inner banks complete
+    full proxy 10: inner banks complete
+    full proxy 11: inner banks complete
+    full proxy 12: inner banks complete
+    full: E18 calibration and raw reference parity PASS
+    accel proxy 01: inner banks complete
+    accel proxy 02: inner banks complete
+    accel proxy 04: inner banks complete
+    accel proxy 05: inner banks complete
+    accel proxy 06: inner banks complete
+    accel proxy 07: inner banks complete
+    accel proxy 08: inner banks complete
+    accel proxy 09: inner banks complete
+    accel proxy 10: inner banks complete
+    accel proxy 11: inner banks complete
+    accel proxy 12: inner banks complete
+    accel: E18 calibration and raw reference parity PASS
+    gyro proxy 01: inner banks complete
+    gyro proxy 02: inner banks complete
+    gyro proxy 04: inner banks complete
+    gyro proxy 05: inner banks complete
+    gyro proxy 06: inner banks complete
+    gyro proxy 07: inner banks complete
+    gyro proxy 08: inner banks complete
+    gyro proxy 09: inner banks complete
+    gyro proxy 10: inner banks complete
+    gyro proxy 11: inner banks complete
+    gyro proxy 12: inner banks complete
+    gyro: E18 calibration and raw reference parity PASS
+  LOCO 03: checkpoint saved in 45.3s
+DEVELOP LOCO 04: exact E18 subject groups
+    full proxy 01: inner banks complete
+    full proxy 02: inner banks complete
+    full proxy 03: inner banks complete
+    full proxy 05: inner banks complete
+    full proxy 06: inner banks complete
+    full proxy 07: inner banks complete
+    full proxy 08: inner banks complete
+    full proxy 09: inner banks complete
+    full proxy 10: inner banks complete
+    full proxy 11: inner banks complete
+    full proxy 12: inner banks complete
+    full: E18 calibration and raw reference parity PASS
+    accel proxy 01: inner banks complete
+    accel proxy 02: inner banks complete
+    accel proxy 03: inner banks complete
+    accel proxy 05: inner banks complete
+    accel proxy 06: inner banks complete
+    accel proxy 07: inner banks complete
+    accel proxy 08: inner banks complete
+    accel proxy 09: inner banks complete
+    accel proxy 10: inner banks complete
+    accel proxy 11: inner banks complete
+    accel proxy 12: inner banks complete
+    accel: E18 calibration and raw reference parity PASS
+    gyro proxy 01: inner banks complete
+    gyro proxy 02: inner banks complete
+    gyro proxy 03: inner banks complete
+    gyro proxy 05: inner banks complete
+    gyro proxy 06: inner banks complete
+    gyro proxy 07: inner banks complete
+    gyro proxy 08: inner banks complete
+    gyro proxy 09: inner banks complete
+    gyro proxy 10: inner banks complete
+    gyro proxy 11: inner banks complete
+    gyro proxy 12: inner banks complete
+    gyro: E18 calibration and raw reference parity PASS
+  LOCO 04: checkpoint saved in 39.4s
+DEVELOP LOCO 05: exact E18 subject groups
+    full proxy 01: inner banks complete
+    full proxy 02: inner banks complete
+    full proxy 03: inner banks complete
+    full proxy 04: inner banks complete
+    full proxy 06: inner banks complete
+    full proxy 07: inner banks complete
+    full proxy 08: inner banks complete
+    full proxy 09: inner banks complete
+    full proxy 10: inner banks complete
+    full proxy 11: inner banks complete
+    full proxy 12: inner banks complete
+    full: E18 calibration and raw reference parity PASS
+    accel proxy 01: inner banks complete
+    accel proxy 02: inner banks complete
+    accel proxy 03: inner banks complete
+    accel proxy 04: inner banks complete
+    accel proxy 06: inner banks complete
+    accel proxy 07: inner banks complete
+    accel proxy 08: inner banks complete
+    accel proxy 09: inner banks complete
+    accel proxy 10: inner banks complete
+    accel proxy 11: inner banks complete
+    accel proxy 12: inner banks complete
+    accel: E18 calibration and raw reference parity PASS
+    gyro proxy 01: inner banks complete
+    gyro proxy 02: inner banks complete
+    gyro proxy 03: inner banks complete
+    gyro proxy 04: inner banks complete
+    gyro proxy 06: inner banks complete
+    gyro proxy 07: inner banks complete
+    gyro proxy 08: inner banks complete
+    gyro proxy 09: inner banks complete
+    gyro proxy 10: inner banks complete
+    gyro proxy 11: inner banks complete
+    gyro proxy 12: inner banks complete
+    gyro: E18 calibration and raw reference parity PASS
+  LOCO 05: checkpoint saved in 39.0s
+DEVELOP LOCO 06: exact E18 subject groups
+    full proxy 01: inner banks complete
+    full proxy 02: inner banks complete
+    full proxy 03: inner banks complete
+    full proxy 04: inner banks complete
+    full proxy 05: inner banks complete
+    full proxy 07: inner banks complete
+    full proxy 08: inner banks complete
+    full proxy 09: inner banks complete
+    full proxy 10: inner banks complete
+    full proxy 11: inner banks complete
+    full proxy 12: inner banks complete
+    full: E18 calibration and raw reference parity PASS
+    accel proxy 01: inner banks complete
+    accel proxy 02: inner banks complete
+    accel proxy 03: inner banks complete
+    accel proxy 04: inner banks complete
+    accel proxy 05: inner banks complete
+    accel proxy 07: inner banks complete
+    accel proxy 08: inner banks complete
+    accel proxy 09: inner banks complete
+    accel proxy 10: inner banks complete
+    accel proxy 11: inner banks complete
+    accel proxy 12: inner banks complete
+    accel: E18 calibration and raw reference parity PASS
+    gyro proxy 01: inner banks complete
+    gyro proxy 02: inner banks complete
+    gyro proxy 03: inner banks complete
+    gyro proxy 04: inner banks complete
+    gyro proxy 05: inner banks complete
+    gyro proxy 07: inner banks complete
+    gyro proxy 08: inner banks complete
+    gyro proxy 09: inner banks complete
+    gyro proxy 10: inner banks complete
+    gyro proxy 11: inner banks complete
+    gyro proxy 12: inner banks complete
+    gyro: E18 calibration and raw reference parity PASS
+  LOCO 06: checkpoint saved in 44.2s
+DEVELOP LOCO 07: exact E18 subject groups
+    full proxy 01: inner banks complete
+    full proxy 02: inner banks complete
+    full proxy 03: inner banks complete
+    full proxy 04: inner banks complete
+    full proxy 05: inner banks complete
+    full proxy 06: inner banks complete
+    full proxy 08: inner banks complete
+    full proxy 09: inner banks complete
+    full proxy 10: inner banks complete
+    full proxy 11: inner banks complete
+    full proxy 12: inner banks complete
+    full: E18 calibration and raw reference parity PASS
+    accel proxy 01: inner banks complete
+    accel proxy 02: inner banks complete
+    accel proxy 03: inner banks complete
+    accel proxy 04: inner banks complete
+    accel proxy 05: inner banks complete
+    accel proxy 06: inner banks complete
+    accel proxy 08: inner banks complete
+    accel proxy 09: inner banks complete
+    accel proxy 10: inner banks complete
+    accel proxy 11: inner banks complete
+    accel proxy 12: inner banks complete
+    accel: E18 calibration and raw reference parity PASS
+    gyro proxy 01: inner banks complete
+    gyro proxy 02: inner banks complete
+    gyro proxy 03: inner banks complete
+    gyro proxy 04: inner banks complete
+    gyro proxy 05: inner banks complete
+    gyro proxy 06: inner banks complete
+    gyro proxy 08: inner banks complete
+    gyro proxy 09: inner banks complete
+    gyro proxy 10: inner banks complete
+    gyro proxy 11: inner banks complete
+    gyro proxy 12: inner banks complete
+    gyro: E18 calibration and raw reference parity PASS
+  LOCO 07: checkpoint saved in 52.0s
+DEVELOP LOCO 08: exact E18 subject groups
+    full proxy 01: inner banks complete
+    full proxy 02: inner banks complete
+    full proxy 03: inner banks complete
+    full proxy 04: inner banks complete
+    full proxy 05: inner banks complete
+    full proxy 06: inner banks complete
+    full proxy 07: inner banks complete
+    full proxy 09: inner banks complete
+    full proxy 10: inner banks complete
+    full proxy 11: inner banks complete
+    full proxy 12: inner banks complete
+    full: E18 calibration and raw reference parity PASS
+    accel proxy 01: inner banks complete
+    accel proxy 02: inner banks complete
+    accel proxy 03: inner banks complete
+    accel proxy 04: inner banks complete
+    accel proxy 05: inner banks complete
+    accel proxy 06: inner banks complete
+    accel proxy 07: inner banks complete
+    accel proxy 09: inner banks complete
+    accel proxy 10: inner banks complete
+    accel proxy 11: inner banks complete
+    accel proxy 12: inner banks complete
+    accel: E18 calibration and raw reference parity PASS
+    gyro proxy 01: inner banks complete
+    gyro proxy 02: inner banks complete
+    gyro proxy 03: inner banks complete
+    gyro proxy 04: inner banks complete
+    gyro proxy 05: inner banks complete
+    gyro proxy 06: inner banks complete
+    gyro proxy 07: inner banks complete
+    gyro proxy 09: inner banks complete
+    gyro proxy 10: inner banks complete
+    gyro proxy 11: inner banks complete
+    gyro proxy 12: inner banks complete
+    gyro: E18 calibration and raw reference parity PASS
+  LOCO 08: checkpoint saved in 52.6s
+DEVELOP LOCO 09: exact E18 subject groups
+    full proxy 01: inner banks complete
+    full proxy 02: inner banks complete
+    full proxy 03: inner banks complete
+    full proxy 04: inner banks complete
+    full proxy 05: inner banks complete
+    full proxy 06: inner banks complete
+    full proxy 07: inner banks complete
+    full proxy 08: inner banks complete
+    full proxy 10: inner banks complete
+    full proxy 11: inner banks complete
+    full proxy 12: inner banks complete
+    full: E18 calibration and raw reference parity PASS
+    accel proxy 01: inner banks complete
+    accel proxy 02: inner banks complete
+    accel proxy 03: inner banks complete
+    accel proxy 04: inner banks complete
+    accel proxy 05: inner banks complete
+    accel proxy 06: inner banks complete
+    accel proxy 07: inner banks complete
+    accel proxy 08: inner banks complete
+    accel proxy 10: inner banks complete
+    accel proxy 11: inner banks complete
+    accel proxy 12: inner banks complete
+    accel: E18 calibration and raw reference parity PASS
+    gyro proxy 01: inner banks complete
+    gyro proxy 02: inner banks complete
+    gyro proxy 03: inner banks complete
+    gyro proxy 04: inner banks complete
+    gyro proxy 05: inner banks complete
+    gyro proxy 06: inner banks complete
+    gyro proxy 07: inner banks complete
+    gyro proxy 08: inner banks complete
+    gyro proxy 10: inner banks complete
+    gyro proxy 11: inner banks complete
+    gyro proxy 12: inner banks complete
+    gyro: E18 calibration and raw reference parity PASS
+  LOCO 09: checkpoint saved in 52.2s
+DEVELOP LOCO 10: exact E18 subject groups
+    full proxy 01: inner banks complete
+    full proxy 02: inner banks complete
+    full proxy 03: inner banks complete
+    full proxy 04: inner banks complete
+    full proxy 05: inner banks complete
+    full proxy 06: inner banks complete
+    full proxy 07: inner banks complete
+    full proxy 08: inner banks complete
+    full proxy 09: inner banks complete
+    full proxy 11: inner banks complete
+    full proxy 12: inner banks complete
+    full: E18 calibration and raw reference parity PASS
+    accel proxy 01: inner banks complete
+    accel proxy 02: inner banks complete
+    accel proxy 03: inner banks complete
+    accel proxy 04: inner banks complete
+    accel proxy 05: inner banks complete
+    accel proxy 06: inner banks complete
+    accel proxy 07: inner banks complete
+    accel proxy 08: inner banks complete
+    accel proxy 09: inner banks complete
+    accel proxy 11: inner banks complete
+    accel proxy 12: inner banks complete
+    accel: E18 calibration and raw reference parity PASS
+    gyro proxy 01: inner banks complete
+    gyro proxy 02: inner banks complete
+    gyro proxy 03: inner banks complete
+    gyro proxy 04: inner banks complete
+    gyro proxy 05: inner banks complete
+    gyro proxy 06: inner banks complete
+    gyro proxy 07: inner banks complete
+    gyro proxy 08: inner banks complete
+    gyro proxy 09: inner banks complete
+    gyro proxy 11: inner banks complete
+    gyro proxy 12: inner banks complete
+    gyro: E18 calibration and raw reference parity PASS
+  LOCO 10: checkpoint saved in 54.2s
+DEVELOP LOCO 11: exact E18 subject groups
+    full proxy 01: inner banks complete
+    full proxy 02: inner banks complete
+    full proxy 03: inner banks complete
+    full proxy 04: inner banks complete
+    full proxy 05: inner banks complete
+    full proxy 06: inner banks complete
+    full proxy 07: inner banks complete
+    full proxy 08: inner banks complete
+    full proxy 09: inner banks complete
+    full proxy 10: inner banks complete
+    full proxy 12: inner banks complete
+    full: E18 calibration and raw reference parity PASS
+    accel proxy 01: inner banks complete
+    accel proxy 02: inner banks complete
+    accel proxy 03: inner banks complete
+    accel proxy 04: inner banks complete
+    accel proxy 05: inner banks complete
+    accel proxy 06: inner banks complete
+    accel proxy 07: inner banks complete
+    accel proxy 08: inner banks complete
+    accel proxy 09: inner banks complete
+    accel proxy 10: inner banks complete
+    accel proxy 12: inner banks complete
+    accel: E18 calibration and raw reference parity PASS
+    gyro proxy 01: inner banks complete
+    gyro proxy 02: inner banks complete
+    gyro proxy 03: inner banks complete
+    gyro proxy 04: inner banks complete
+    gyro proxy 05: inner banks complete
+    gyro proxy 06: inner banks complete
+    gyro proxy 07: inner banks complete
+    gyro proxy 08: inner banks complete
+    gyro proxy 09: inner banks complete
+    gyro proxy 10: inner banks complete
+    gyro proxy 12: inner banks complete
+    gyro: E18 calibration and raw reference parity PASS
+  LOCO 11: checkpoint saved in 54.0s
+DEVELOP LOCO 12: exact E18 subject groups
+    full proxy 01: inner banks complete
+    full proxy 02: inner banks complete
+    full proxy 03: inner banks complete
+    full proxy 04: inner banks complete
+    full proxy 05: inner banks complete
+    full proxy 06: inner banks complete
+    full proxy 07: inner banks complete
+    full proxy 08: inner banks complete
+    full proxy 09: inner banks complete
+    full proxy 10: inner banks complete
+    full proxy 11: inner banks complete
+    full: E18 calibration and raw reference parity PASS
+    accel proxy 01: inner banks complete
+    accel proxy 02: inner banks complete
+    accel proxy 03: inner banks complete
+    accel proxy 04: inner banks complete
+    accel proxy 05: inner banks complete
+    accel proxy 06: inner banks complete
+    accel proxy 07: inner banks complete
+    accel proxy 08: inner banks complete
+    accel proxy 09: inner banks complete
+    accel proxy 10: inner banks complete
+    accel proxy 11: inner banks complete
+    accel: E18 calibration and raw reference parity PASS
+    gyro proxy 01: inner banks complete
+    gyro proxy 02: inner banks complete
+    gyro proxy 03: inner banks complete
+    gyro proxy 04: inner banks complete
+    gyro proxy 05: inner banks complete
+    gyro proxy 06: inner banks complete
+    gyro proxy 07: inner banks complete
+    gyro proxy 08: inner banks complete
+    gyro proxy 09: inner banks complete
+    gyro proxy 10: inner banks complete
+    gyro proxy 11: inner banks complete
+    gyro: E18 calibration and raw reference parity PASS
+  LOCO 12: checkpoint saved in 52.7s
+Development checkpoints: 12/12
+Maximum E18 calibration difference: 0.0
+ mode            detector  target  pooled_cal_abs_error  matched_cal_abs_error  pooled_cal_acceptance  matched_cal_acceptance  pooled_cal_macro_acceptance  matched_cal_macro_acceptance
+accel entropy_conditional    0.95                0.0120                 0.0002                 0.9501                  0.9499                       0.9059                        0.9050
+accel         hgb_compact    0.95                0.0156                 0.0016                 0.9504                  0.9515                       0.9286                        0.9269
+accel        hgb_extended    0.95                0.0137                 0.0009                 0.9504                  0.9506                       0.9290                        0.9275
+accel             knn_raw    0.95                0.0128                 0.0002                 0.9501                  0.9498                       0.7893                        0.7797
+accel          lr_compact    0.95                0.0144                 0.0002                 0.9501                  0.9498                       0.9591                        0.9578
+accel         lr_extended    0.95                0.0140                 0.0002                 0.9501                  0.9498                       0.9665                        0.9666
+accel    max_entropy_knn9    0.95                0.0185                 0.0002                 0.9503                  0.9498                       0.9100                        0.9052
+accel  max_entropy_proto4    0.95                0.0166                 0.0002                 0.9503                  0.9499                       0.9123                        0.9076
+ full entropy_conditional    0.95                0.0111                 0.0002                 0.9502                  0.9499                       0.9052                        0.9046
+ full         hgb_compact    0.95                0.0188                 0.0003                 0.9504                  0.9500                       0.9276                        0.9237
+ full        hgb_extended    0.95                0.0163                 0.0004                 0.9502                  0.9501                       0.9290                        0.9275
+ full             knn_raw    0.95                0.0153                 0.0002                 0.9502                  0.9498                       0.8079                        0.7893
+ full          lr_compact    0.95                0.0157                 0.0002                 0.9501                  0.9498                       0.9523                        0.9484
+ full         lr_extended    0.95                0.0151                 0.0002                 0.9502                  0.9498                       0.9638                        0.9598
+ full    max_entropy_knn9    0.95                0.0190                 0.0002                 0.9503                  0.9498                       0.9144                        0.9114
+ full  max_entropy_proto4    0.95                0.0180                 0.0002                 0.9503                  0.9499                       0.9147                        0.9130
+ gyro entropy_conditional    0.95                0.0073                 0.0002                 0.9501                  0.9499                       0.9034                        0.9039
+ gyro         hgb_compact    0.95                0.0143                 0.0007                 0.9504                  0.9504                       0.9343                        0.9322
+ gyro        hgb_extended    0.95                0.0148                 0.0007                 0.9504                  0.9505                       0.9375                        0.9377
+ gyro             knn_raw    0.95                0.0201                 0.0002                 0.9503                  0.9498                       0.9342                        0.9199
+ gyro          lr_compact    0.95                0.0164                 0.0002                 0.9503                  0.9498                       0.9509                        0.9490
+ gyro         lr_extended    0.95                0.0152                 0.0002                 0.9502                  0.9498                       0.9573                        0.9564
+ gyro    max_entropy_knn9    0.95                0.0158                 0.0002                 0.9502                  0.9499                       0.9218                        0.9159
+ gyro  max_entropy_proto4    0.95                0.0152                 0.0002                 0.9503                  0.9499                       0.9199                        0.9163
+E19 DEVELOPMENT FREEZE: PASS
